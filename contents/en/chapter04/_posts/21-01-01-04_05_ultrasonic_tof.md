@@ -189,6 +189,38 @@ The ultrasonic module is the one Capstone A should not start without. The ToF bo
 
 1. $$d = 0.995~\mathrm{m} \approx 99.5~\mathrm{cm}$$; $$5800 \times 0.01715 = 99.5$$. 2. $$2320 \times 0.01715 \approx 39.8~\mathrm{cm}$$. 3. 5 V with no divider; $$5 \times 2/3 \approx 3.33~\mathrm{V}$$ with the divider. 4. Both ship at `0x29` and answer together; hold one in reset with XSHUT, readdress the other, then release. 5. $$t = 2 \times 0.80 / 349 \approx 4.58~\mathrm{ms} = 4585~\mu\mathrm{s}$$, and $$4585 \times 0.01715 \approx 78.6~\mathrm{cm}$$, about 1.4 cm short.
 
+
+## Try it in the browser: RoverKit assembly and obstacle-avoidance sim
+
+[RoverKit](https://roverkit.vercel.app/#parts) (Dilum Sanjaya) is a browser app: a ten-step 3D assembly guide for a 4WD robot car, plus a 3×3 m driving simulator. The UI has a Vietnamese setting. Treat it as a supplementary lab, not a substitute for the Capstone A kit.
+
+### Parts, mapped to the course
+
+- **Brain:** Arduino UNO R3 or ESP32-WROOM-32 with an expansion board. The course default brain is the ESP32 (lesson 02-01). The 5 V bench board on hand is an Arduino Mega 2560; UNO sketches are largely portable because they share the Arduino API, differing mainly in pin count and memory.
+- **Driver:** L9110S. The course prefers the TB6612 (Chapter 05). L9110S is weaker and runs hotter when four TT motors pull together.
+- **Motors and wheels:** four TT gear motors and 65 mm wheels, driven as left/right pairs (skid-steer). Capstone A is two driven wheels plus a caster, not four driven wheels.
+- **Sensor:** an HC-SR04 on an SG90 servo that looks right, then left. That matches this lesson: the module is a 5 V part, and on an ESP32 the Echo line still needs the $$1~\mathrm{k}\Omega$$ / $$2~\mathrm{k}\Omega$$ divider.
+- **Power and frame:** two 18650 cells, an LED with a 220 Ω resistor, a 5 V buzzer through an NPN transistor, and three decks on M3 standoffs (the multi-deck layout in lesson 06-01).
+
+### How Auto mode decides
+
+In the simulator, drive with WASD, then switch on Auto. The car goes forward and measures the distance ahead. If an obstacle is closer than about 22 cm, or if the reading barely changes for about 1.5 s (the car is stuck), it stops, turns the LED on, and beeps. The servo looks right (about 20°), measures, looks left (about 160°), measures, then returns to centre. Firmware compares the two readings and turns toward the side with more room. If both sides are tight (under about 18 cm), it backs up and scans again. This is an open-loop sense–decide–act cycle: with no encoder or IMU, the car does not know whether it actually turned far enough or whether a wheel slipped.
+
+The page also shows a program flow chart; click a box to see the matching code.
+
+### How to use it with this lesson
+
+1. Open [RoverKit](https://roverkit.vercel.app/#parts) and switch the language if you want Vietnamese.
+2. Walk through the ten assembly steps and find the HC-SR04, the servo, the Echo divider, and the driver.
+3. In the simulator, place a few obstacles, drive manually, then turn on Auto. Compare the roughly 22 cm stop threshold with the bench readings you just took.
+4. Watch the beam width: a target off to one side can be seen early, which is the same $$15^\circ$$ opening angle described above.
+
+The real ESP32 car is driven over a Wi-Fi WebSocket (`ws://192.168.4.1:81/`). The public HTTPS site blocks `ws://` connections, so a real-car session has to run the app locally (`npm run dev`). As of 2026-11-26 the project had no public source repository.
+
+### Limits to keep in view
+
+RoverKit is an intro tool, not the Capstone A control model. L9110S is weaker than the driver the course uses. The four-wheel skid-steer chassis has no encoders, so the closed-loop odometry in lessons 04-03 and 05-06 cannot be done on this kit. There is no IMU either. Use it to learn the wiring, the assembly order, and the avoidance logic; on the course robot, measure the encoders, check wheel direction, and keep the power tree as in Chapter 07.
+
 ## Further reading
 
 - [HC-SR04 datasheet (SparkFun mirror)](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf) — TRIG width, the echo, and the 5 V supply.

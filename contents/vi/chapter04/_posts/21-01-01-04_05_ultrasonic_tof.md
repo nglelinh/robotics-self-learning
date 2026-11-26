@@ -187,6 +187,38 @@ Cảm biến siêu âm HC-SR04 là lựa chọn tối thiểu cần có trước
 4. Cả hai đều có địa chỉ mặc định `0x29` nên trả lời đè lên nhau; dùng chân `XSHUT` để giữ một chip ở trạng thái reset, đổi địa chỉ chip còn lại rồi bật lại chip đầu.
 5. $$t = 2 \times 0{,}80 / 349 \approx 4{,}58~\mathrm{ms} = 4585~\mu\mathrm{s}$$; nhân với 0,01715 cho $$78{,}6~\mathrm{cm}$$, ngắn hơn thực tế khoảng 1,4 cm.
 
+
+## Thực hành thêm: RoverKit — lắp xe và mô phỏng tránh vật cản
+
+[RoverKit](https://roverkit.vercel.app/#parts) (Dilum Sanjaya) là ứng dụng chạy trên trình duyệt: hướng dẫn lắp một xe robot 4 bánh qua mười bước dựng 3D, rồi cho chạy thử trong sân mô phỏng 3×3 m. Giao diện có tiếng Việt. Đây là bài tập bổ sung, không thay bộ kit Capstone A.
+
+### Linh kiện trên xe, đối chiếu với khóa học
+
+- **Bộ não:** Arduino UNO R3 hoặc ESP32-WROOM-32 kèm board mở rộng. Bộ não mặc định của khóa học là ESP32 (bài 02-01). Trên bàn lab, mạch 5 V cầm tay là Arduino Mega 2560; mã viết cho UNO gần như chạy được vì cùng API Arduino, chỉ khác số chân và bộ nhớ.
+- **Driver:** L9110S. Khóa học ưu tiên TB6612 (Chương 05): L9110S yếu hơn, dễ nóng và sụt áp khi bốn động cơ TT cùng kéo.
+- **Động cơ và bánh:** bốn động cơ giảm tốc TT, bánh 65 mm, điều khiển theo cặp trái/phải (skid-steer). Capstone A dùng hai bánh chủ động và một bánh caster, không phải bốn bánh dẫn động.
+- **Cảm biến:** HC-SR04 gắn trên servo SG90 để quay sang phải rồi sang trái. Đúng bài này: module nguồn 5 V, và với ESP32 bắt buộc có cầu chia áp Echo $$1~\mathrm{k}\Omega$$ / $$2~\mathrm{k}\Omega$$.
+- **Nguồn và khung:** hai pin 18650, LED với điện trở 220 Ω, còi 5 V qua transistor NPN, ba tầng đế với trụ đồng M3 (kiến trúc phân tầng ở bài 06-01).
+
+### Chế độ Auto hoạt động như thế nào
+
+Trong sân mô phỏng, lái thủ công bằng WASD, rồi bật Auto. Xe đi thẳng và đo khoảng cách phía trước. Khi vật cản gần hơn khoảng 22 cm, hoặc khi số đo gần như không đổi trong khoảng 1,5 s (xe bị kẹt), xe dừng, bật LED và kêu một tiếng. Servo quay sang phải (khoảng 20°), đo, rồi quay sang trái (khoảng 160°), đo, rồi về giữa. Firmware so hai số đo và rẽ về phía có nhiều chỗ hơn. Nếu cả hai phía đều chật (dưới khoảng 18 cm), xe lùi rồi quét lại. Đây là vòng cảm nhận–quyết định–hành động hở (open-loop): không có encoder hay IMU, nên xe không biết mình đã quay đủ góc hay đã trượt bánh.
+
+Trên trang có sơ đồ luồng chương trình; bấm từng ô để xem đoạn mã tương ứng.
+
+### Cách dùng kèm bài này
+
+1. Mở [RoverKit](https://roverkit.vercel.app/#parts), chọn tiếng Việt nếu muốn.
+2. Đi hết mười bước lắp 3D để xem HC-SR04, servo, cầu chia áp và driver nằm ở đâu.
+3. Vào phần mô phỏng, đặt vài vật cản, lái bằng tay rồi bật Auto. Đối chiếu ngưỡng dừng khoảng 22 cm với số đo bạn vừa làm trên bàn lab.
+4. Chú ý góc mở của chùm siêu âm: tia trong mô phỏng cũng có bề rộng, nên một vật lệch bên có thể bị "thấy" sớm — đúng như góc mở khoảng $$15^\circ$$ đã nói ở trên.
+
+Firmware cho xe thật bản ESP32 điều khiển qua Wi-Fi WebSocket (`ws://192.168.4.1:81/`). Trang HTTPS công khai chặn kết nối `ws://`, nên muốn lái xe thật phải chạy app trên máy (`npm run dev`). Tại thời điểm 26/11/2026, dự án chưa công bố repo công khai.
+
+### Giới hạn cần nhớ
+
+RoverKit là công cụ nhập môn, không phải mô hình điều khiển của Capstone A. L9110S yếu hơn driver khóa học dùng. Bốn bánh skid-steer không có encoder nên không làm được odometry vòng kín ở bài 04-03 và 05-06. Cũng không có IMU. Dùng để hiểu mạch, thứ tự lắp và logic tránh vật cản; khi chuyển sang xe thật của khóa học, hãy đo encoder, kiểm tra chiều bánh và giữ mạch nguồn như Chương 07.
+
 ## Đọc thêm
 
 - [Datasheet HC-SR04 (bản SparkFun)](https://cdn.sparkfun.com/datasheets/Sensors/Proximity/HCSR04.pdf) — thông số xung `TRIG`, `ECHO` và nguồn 5 V.
