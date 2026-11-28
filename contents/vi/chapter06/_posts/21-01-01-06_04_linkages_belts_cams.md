@@ -195,6 +195,14 @@ Các video ngắn (Facebook Reel) dưới đây của Hoàng Quân (Cơ điện 
 4. Hành trình mỗi vòng là $$x = \pi \times 20 \approx 62.8$$ mm; một phần tư vòng tương ứng khoảng 15,7 mm.
 5. Trong đoạn dừng, con đội đứng yên dù cam vẫn đang quay. Capstone A không cần cơ cấu cam.
 
+## Thực hành thêm: Teardown — mô phỏng cơ cấu 3D
+
+[Teardown](https://github.com/elvarofficial/teardown) (elvarofficial, giấy phép MIT) là skill mã nguồn mở cho Claude Code: mô tả một máy bằng lời, nhận về một file HTML chạy offline (khoảng 800 KB, three.js). Máy tự tháo rồi lắp lại; bấm vào bộ phận thì phần đang làm việc mở ra, kèm bảng số liệu chạy theo chuyển động. Tư thế được tính từ kích thước thật và một đầu vào duy nhất, ví dụ góc trục khuỷu, hành trình hoặc gió. Repo có sẵn động cơ V8, càng đáp Cessna 337 (thanh răng–bánh răng) và chân đi bộ Strandbeest 20 chân. Cài bằng `npx skills add elvarofficial/teardown -g -a claude-code`, rồi trong thư mục đã cài chạy `npm install && npx playwright install chromium` (cần Node.js 20 trở lên). Ba ví dụ có sẵn dựng được bằng Node, không cần Claude Code.
+
+1. Dựng ví dụ càng đáp: `node sims/build.mjs cessna-live`. Thanh răng 201 mm ăn bánh 32 răng, module 4 mm, quay đúng 180°. Kiểm tra tay: đường kính vòng chia $$32 \times 4 = 128$$ mm, nửa chu vi $$\pi \times 128 / 2 \approx 201$$ mm — cùng công thức hành trình $$x = \pi d$$ ở trên.
+2. Nhờ Teardown dựng cơ cấu bốn thanh với đúng chiều dài ví dụ (30, 55, 70, 90 mm), hoặc một chân Strandbeest. Đối chiếu góc và hành trình trên bảng số liệu với phép tính tay (điều kiện Grashof, quỹ đạo đầu khâu).
+3. Số trên bảng do mô hình AI viết ra, nên hãy đối chiếu với sách hoặc phép tính của bạn trước khi dùng để dạy.
+
 ## Đọc thêm
 
 - [Four-bar linkage](https://en.wikipedia.org/wiki/Four-bar_linkage) — phân loại maniven – cần lắc và sự thay đổi chuyển động khi đổi khâu cố định.

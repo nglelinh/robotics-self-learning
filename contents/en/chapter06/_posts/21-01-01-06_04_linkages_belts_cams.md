@@ -171,6 +171,14 @@ Prices move. A pulley listing that hides the tooth count is not yet a ratio.
 
 1. $$s + l = 85$$, $$p + q = 85$$. Equality is the change-point case; a full relative turn is only the borderline Grashof linkage, and it can fold flat. Treat it as fragile. Driving the short link still wants to be a crank, and you should lengthen a side link slightly if you need a reliable spinner. 2. $$s + l = 160$$, $$p + q = 105$$. No link can fully rotate. 3. Belt $$i = 48/16 = 3$$, times gearbox 30, so $$i = 90$$. 4. $$x = \pi \times 20 \approx 62.8$$ mm per turn, about 15.7 mm per quarter turn. 5. The follower holds still while the cam turns through that dwell. Capstone A does not need a cam.
 
+## Try it in the browser: Teardown — a 3D mechanism you can take apart
+
+[Teardown](https://github.com/elvarofficial/teardown) (elvarofficial, MIT) is an open-source Claude Code skill: describe a machine in plain words and you get a single offline HTML page (~800 KB, three.js). The machine explodes and reassembles; a click opens the part that is doing the work, and a live data panel follows the motion. Poses come from real dimensions and a single input, such as crank angle, stroke, or wind. The repo ships a V8 engine, Cessna 337 landing gear (rack-and-pinion), and a 20-leg Strandbeest. Install with `npx skills add elvarofficial/teardown -g -a claude-code`, then run `npm install && npx playwright install chromium` once in the installed folder (Node.js 20 or newer). The three official demos can be built with Node alone; Claude Code is only needed for a new machine.
+
+1. Build the landing-gear demo: `node sims/build.mjs cessna-live`. A 201 mm rack turns a 32-tooth, module 4 mm pinion through exactly 180°. Check by hand: pitch diameter $$32 \times 4 = 128$$ mm, half circumference $$\pi \times 128 / 2 \approx 201$$ mm — the same rack-travel formula $$x = \pi d$$ used above.
+2. Ask Teardown to build a four-bar with the worked-example lengths (30, 55, 70, and 90 mm), or a Strandbeest leg. Compare the panel angles and travels with a hand calculation (Grashof, coupler path).
+3. Numbers in the panel come from an AI-written model, so check them against a textbook or your own arithmetic before using them in class.
+
 ## Further reading
 
 - [Four-bar linkage](https://en.wikipedia.org/wiki/Four-bar_linkage) — crank-rocker, and what changes when a different link is grounded.
