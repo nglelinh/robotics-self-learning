@@ -172,6 +172,14 @@ Prices move. Match the shaft to the wheel you bought in Lesson 01 before you pay
 
 1. $$i = 60/15 = 4$$. One motor revolution gives $$360^\circ/4 = 90^\circ$$ at the output, opposite the motor, one external mesh. 2. A simple idler leaves $$i = 4$$ and adds a second reversal, so the output turns the same way as the pinion. 3. Textbook stage: $$i = 1 + 36/12 = 4$$. For the stamped motor, write 48. The stamp includes the whole stack. 4. By $$i^2 = 16$$. 5. Backlash. Those degrees can show up as ticks, or as a pause before ticks move the wheel, so the start of the turn is biased. Record the angle; do not glue the mesh.
 
+## Try it on paper: Berkeley Humanoid Lite — a 3D-printed cycloidal gearbox
+
+[Berkeley Humanoid Lite](https://lite.berkeley-humanoid.org/) (Hybrid Robotics, UC Berkeley) is an open-source, 3D-printed humanoid, 0.8 m tall and 16 kg, with a hardware cost under 5,000 USD at U.S. market prices. The joints use two sizes of 3D-printed cycloidal gearbox actuators (6512 and 5010); the remaining parts are off-the-shelf. Code is MIT; other assets are CC BY-SA 4.0.
+
+1. In a typical single-stage cycloidal reducer, a disc with $$Z$$ lobes and a fixed ring with $$Z+1$$ pins (rollers) has ratio $$i = Z$$: one turn of the eccentric shaft advances the disc by $$1/Z$$ turn. The official [motor-characterization note](https://berkeley-humanoid-lite.gitbook.io/docs/in-depth-contents/motor-characterization) multiplies reflected inertia by $$15^2$$, so both gearbox sizes use $$i = 15$$. Open the 6512/5010 CAD or print files and check whether $$Z$$ is in fact 15.
+2. Order-of-magnitude knee torque: if the stance leg supports nearly the full 16 kg and the horizontal moment arm at the knee is only about 0.15–0.20 m, the static moment is already about $$16 \times 9.81 \times 0.15 \approx 24$$ N·m to about 31 N·m — in the same range as the 0–20 N·m commands used to measure 6512 stiffness in the RSS 2025 paper. This is a paper estimate, not a measurement on the robot.
+3. A 60-hour durability test saw backlash grow from wear. The v1.1.0 notes (2025-09-07) say a planned V2 is exploring off-the-shelf actuators, because the printed cycloidal units are too fragile for high-performance work. The sim-to-real reading is in lesson 10-05; full sources are on the course reference page.
+
 ## Further reading
 
 - [SDP-SI, Elements of Metric Gear Technology](https://www.sdp-si.com/resources/elements-of-metric-gear-technology/index.php) — tooth geometry, ratio, and backlash from a gear catalog that teaches while it sells.

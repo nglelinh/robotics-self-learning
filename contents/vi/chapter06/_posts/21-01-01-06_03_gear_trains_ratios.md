@@ -194,6 +194,14 @@ Giá bán có thể thay đổi theo thời điểm. Hãy kiểm tra đường k
 4. Sai lệch theo hệ số $$i^2 = 16$$.
 5. Đó là độ rơ (backlash). Góc rơ này có thể sinh xung ảo hoặc tạo khoảng trễ trước khi bánh thực sự dịch chuyển, làm sai lệch giai đoạn đầu của cú quay. Cần ghi nhận góc rơ, không đổ keo vào bánh răng để cố khử.
 
+## Thực hành thêm: Berkeley Humanoid Lite — hộp số cycloid in 3D
+
+[Berkeley Humanoid Lite](https://lite.berkeley-humanoid.org/) (Hybrid Robotics, UC Berkeley) là robot hình người mã nguồn mở, in 3D, cao 0,8 m, nặng 16 kg, chi phí phần cứng dưới 5.000 USD theo giá thị trường Mỹ. Khớp dùng hai cỡ actuator hộp số cycloid in 3D (6512 và 5010); linh kiện còn lại mua sẵn trên các sàn thương mại điện tử. Mã nguồn MIT, tài nguyên khác CC BY-SA 4.0.
+
+1. Ở bộ truyền cycloid một cấp điển hình, đĩa có $$Z$$ thùy (lobe) và vành cố định có $$Z+1$$ chốt (pin/roller) thì tỉ số truyền là $$i = Z$$: một vòng trục lệch tâm làm đĩa tiến $$1/Z$$ vòng. [Ghi chú đặc tính động cơ](https://berkeley-humanoid-lite.gitbook.io/docs/in-depth-contents/motor-characterization) nhân quán tính phản hồi với $$15^2$$, tức cả hai cỡ hộp dùng $$i = 15$$. Hãy mở bản CAD hoặc file in 3D của 6512/5010 và kiểm tra xem $$Z$$ có đúng 15 không.
+2. Ước lượng bậc độ lớn cho khớp gối: nếu chân trụ phải chống gần như toàn bộ 16 kg và cánh tay đòn ngang chỉ khoảng 0,15–0,20 m, mô-men tĩnh đã vào khoảng $$16 \times 9{,}81 \times 0{,}15 \approx 24$$ N·m đến khoảng 31 N·m — cùng tầm dải 0–20 N·m dùng khi đo độ cứng actuator 6512 trong bài RSS 2025. Đây là ước lượng trên giấy, không phải số đo trên robot.
+3. Bài kiểm bền 60 giờ cho thấy độ rơ tăng dần do mòn. Ghi chú phát hành v1.1.0 (07/09/2025) cho biết hướng V2 đang xét actuator mua sẵn, vì hộp in 3D còn yếu cho các bài nặng. Phần sim-to-real nằm ở bài 10-05; đủ nguồn ở trang tham khảo của khóa học.
+
 ## Đọc thêm
 
 - [SDP-SI, Elements of Metric Gear Technology](https://www.sdp-si.com/resources/elements-of-metric-gear-technology/index.php) — tài liệu chuyên sâu về hình học răng, tỉ số truyền và độ rơ từ nhà sản xuất bánh răng.
