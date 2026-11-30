@@ -132,6 +132,12 @@ This lesson buys nothing. An SO-100-class arm is an imported kit. With servos an
 4. The serial link drops for 0.5 s while recording. Timeout is 300 ms and still in the firmware. What does the log show, and what would it show if the timeout had been removed? Guidance: zeros after about 300 ms with the timeout; the last nonzero command held for the whole gap without it. Only the first log matches playback.
 5. Paste the README sentence you quoted, then add one clause of your own. Guidance: the quotation is the line on the repository today, not a paraphrase. Your clause should say you are not training this week.
 
+## Try it later: a pick-and-place workcell from SimReady Central
+
+Once you understand a LeRobot dataset on paper and want to see an industrial arm do a grasp-and-place in simulation, use [SimReady Central](https://huggingface.co/spaces/nvidia/simready-central): find a UR or Franka arm and a Robotiq gripper that already carry joints, limits, and drives, then follow [Build a Robot Pick-and-Place Simulation with SimReady Assets](https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place) (UR17G + Robotiq 2F-140 + a beverage can) in Isaac Sim. This does **not** replace a later SO-101 lab, and it is not this week’s assignment.
+
+Isaac Sim has its own hardware floor (RTX 4080, 16 GB VRAM, 32 GB RAM). If your machine is below that, read the asset and its license, or see the [home simulation lab]({% multilang_post_url contents/chapter12/12_08_home_simulation_lab %}). Always check the license on each package; do not assume every asset is CC-BY-4.0.
+
 ## Further reading
 
 - [LeRobot documentation](https://huggingface.co/docs/lerobot/index). Use the index, then the sidebar you actually see. The train step is described there and is not this assignment.

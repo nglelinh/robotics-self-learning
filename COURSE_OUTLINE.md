@@ -305,3 +305,5 @@ Optional advanced: MIT Manipulation (Drake) — not required.
   **VI** Lab tay LeRobot SO-101
 - **VI only** 12-07 Chapter 12 lab checklist (lab)
   **VI** Checklist lab chương 12
+- **EN** 12-08 Home simulation lab (optional)
+  **VI** Phòng lab mô phỏng tại nhà (tùy chọn)

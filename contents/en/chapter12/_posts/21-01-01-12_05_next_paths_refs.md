@@ -154,6 +154,11 @@ The links the course actually uses, gathered so a later month does not depend on
 - [OpenVLA, arXiv:2406.09246](https://arxiv.org/abs/2406.09246) and [openvla.github.io](https://openvla.github.io/)
 - [pi0](https://www.pi.website/blog/pi0)
 
+**Home simulation / Isaac Lab, for later reading, not this month’s path**
+
+- [Home simulation lab]({% multilang_post_url contents/chapter12/12_08_home_simulation_lab %}) — optional lesson: Isaac Sim and Isaac Lab requirements, a Mac or hourly-cloud path, approximate Vietnam GPU price bands (2026-11-30), and a first hardware step of one cycloidal actuator rather than a whole humanoid.
+- [SimReady Central](https://huggingface.co/spaces/nvidia/simready-central) — OpenUSD assets that already carry physics (Alpha, 2,000+ assets). Pick-and-place and sim-to-real notes are in lessons 12-01 and 10-05.
+
 **An open-source humanoid, for later reading, not this month’s path**
 
 - [Berkeley Humanoid Lite](https://lite.berkeley-humanoid.org/) (Hybrid Robotics, UC Berkeley; RSS 2025, [arXiv:2504.17249](https://arxiv.org/abs/2504.17249)) — a 3D-printed open-source humanoid with RL locomotion and zero-shot sim-to-real transfer. It fits branches 3–4 at the top of this lesson, after you have already chosen this month’s path. The cycloidal-ratio check is in lesson 06-03; the sim-to-real reading is in lesson 10-05.

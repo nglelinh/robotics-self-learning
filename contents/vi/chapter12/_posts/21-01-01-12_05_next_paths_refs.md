@@ -166,6 +166,11 @@ Tổng hợp các liên kết cốt lõi của khóa học để tra cứu dài 
 - [OpenVLA, arXiv:2406.09246](https://arxiv.org/abs/2406.09246) và [openvla.github.io](https://openvla.github.io/)
 - [pi0](https://www.pi.website/blog/pi0)
 
+**Mô phỏng nhà / Isaac Lab (đọc sau, không thay kế hoạch tháng tới)**
+
+- [Phòng lab mô phỏng tại nhà]({% multilang_post_url contents/chapter12/12_08_home_simulation_lab %}) — bài tùy chọn: yêu cầu Isaac Sim/Isaac Lab, lối Mac hoặc thuê GPU theo giờ, khung giá card tại Việt Nam (30/11/2026, chỉ là ước lượng), và bước đầu là một actuator cycloid chứ không phải cả robot hình người.
+- [SimReady Central](https://huggingface.co/spaces/nvidia/simready-central) — thư viện asset OpenUSD đã có vật lý (Alpha, hơn 2.000 mẫu). Bài pick-and-place và sim-to-real: 12-01, 10-05.
+
 **Robot hình người mã nguồn mở (đọc sau, không thay kế hoạch tháng tới)**
 
 - [Berkeley Humanoid Lite](https://lite.berkeley-humanoid.org/) (Hybrid Robotics, UC Berkeley; RSS 2025, [arXiv:2504.17249](https://arxiv.org/abs/2504.17249)) — robot hình người in 3D, mã mở, học tăng cường đi bộ và chuyển sim-to-real zero-shot. Phù hợp nhánh 3–4 ở đầu bài, sau khi đã chọn xong hướng tháng này. Bài tập hộp số cycloid ở 06-03; bài đọc sim-to-real ở 10-05.

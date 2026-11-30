@@ -160,6 +160,12 @@ Bài học này không yêu cầu mua thêm thiết bị. Các bộ cánh tay h�
 4. Đường truyền serial bị mất 0,5 s trong lúc ghi mẫu khi watchdog 300 ms trên firmware vẫn bật. Log sẽ ghi nhận hành động nào trong khoảng gián đoạn đó, và điều gì xảy ra nếu bạn đã tắt watchdog? *Gợi ý:* khi còn watchdog, lệnh về 0 sau khoảng 300 ms; nếu tắt watchdog, lệnh cuối khác 0 bị giữ nguyên suốt khoảng trống — chỉ trường hợp đầu khớp đúng hành vi khi phát lại trên phần cứng thật.
 5. Dán câu mô tả README bạn đã trích dẫn và viết thêm một mệnh đề xác nhận phạm vi thực hành tuần này. *Gợi ý:* giữ nguyên văn câu trên kho GitHub kèm ghi chú rằng tuần này không chạy huấn luyện.
 
+## Thực hành thêm: dựng workcell pick-and-place bằng SimReady Central
+
+Khi bạn đã hiểu dataset LeRobot trên giấy và muốn xem một tay máy công nghiệp chạy gắp–đặt trong mô phỏng, hãy dùng [SimReady Central](https://huggingface.co/spaces/nvidia/simready-central): tìm một tay UR hoặc Franka và gripper Robotiq đã có khớp, giới hạn và drive, rồi làm theo bài [Build a Robot Pick-and-Place Simulation with SimReady Assets](https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place) (UR17G + Robotiq 2F-140 + lon nước) trong Isaac Sim. Việc này **không** thay lab SO-101, cũng không phải bài tập tuần này.
+
+Isaac Sim đòi sàn phần cứng riêng (RTX 4080, 16 GB VRAM, 32 GB RAM). Không đủ máy thì đọc asset và license, hoặc xem [phòng lab mô phỏng tại nhà]({% multilang_post_url contents/chapter12/12_08_home_simulation_lab %}). Luôn kiểm license từng gói, không giả định mọi asset đều là CC-BY-4.0.
+
 ## Đọc thêm
 
 - [Tài liệu LeRobot](https://huggingface.co/docs/lerobot/index) — xem mục lục và các trang khái niệm chính (bước `train` chỉ đọc để nắm bức tranh tổng thể).
