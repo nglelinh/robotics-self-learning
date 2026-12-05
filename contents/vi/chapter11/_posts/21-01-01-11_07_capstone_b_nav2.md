@@ -47,7 +47,7 @@ ros2 topic pub /goal_pose geometry_msgs/msg/PoseStamped \
 "{header: {stamp: {sec: 0}, frame_id: 'map'}, pose: {position: {x: 0.2, y: 0.0, z: 0.0}, orientation: {w: 1.0}}}"
 ```
 
-Trong đó `frame_id` là `map`, `orientation: {w: 1.0}` biểu thị góc quay bằng 0, và $x = 0{,}2$ m là mục tiêu ngắn phù hợp cho lần thử đầu. Tùy cấu hình thời gian, dấu thời gian `sec: 0` có thể bị từ chối; khi đó hãy gửi lại bằng nút **Nav2 Goal** trên RViz sau khi kiểm tra đúng `use_sim_time` (`true` trong mô phỏng, `false` trên xe thật).
+Trong đó `frame_id` là `map`, `orientation: {w: 1.0}` biểu thị góc quay bằng 0, và $$x = 0{,}2$$ m là mục tiêu ngắn phù hợp cho lần thử đầu. Tùy cấu hình thời gian, dấu thời gian `sec: 0` có thể bị từ chối; khi đó hãy gửi lại bằng nút **Nav2 Goal** trên RViz sau khi kiểm tra đúng `use_sim_time` (`true` trong mô phỏng, `false` trên xe thật).
 
 Theo dõi lệnh vận tốc trong lúc robot đang hướng về đích:
 

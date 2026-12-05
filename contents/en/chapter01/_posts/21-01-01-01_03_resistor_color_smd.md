@@ -23,7 +23,7 @@ By the end of this lesson you will be able to read a four-band resistor as digit
 
 ## Prerequisites
 
-You need Ohm's law from the first lesson, especially $I = V/R$ and the reason a status LED uses about 180 Ω rather than whatever cylinder was nearest the iron. You need the meter's ohms habit from the previous lesson: unpowered part, red lead in the voltage/ohms jack, not the current jack. No SMD soldering is required. If your kit is all through-hole, the SMD section is still worth reading, because the same codes are printed on the small parts already soldered to an ESP32 board and a TB6612 module.
+You need Ohm's law from the first lesson, especially $$I = V/R$$ and the reason a status LED uses about 180 Ω rather than whatever cylinder was nearest the iron. You need the meter's ohms habit from the previous lesson: unpowered part, red lead in the voltage/ohms jack, not the current jack. No SMD soldering is required. If your kit is all through-hole, the SMD section is still worth reading, because the same codes are printed on the small parts already soldered to an ESP32 board and a TB6612 module.
 
 ## Key ideas: Scientific Notation Encoding, E-Series Values, and Tolerance Propagation
 
@@ -37,7 +37,7 @@ Behind resistor markings lies an elegant engineering numbering system:
 
 ## Why this matters on the diff-drive robot
 
-The 3.3 V lamp on the ESP32 or Pico only works if the cylinder you just inserted is actually near 180 Ω. Brown-black-orange is 10 kΩ, not 1 kΩ, and the lamp then runs at $I = 1.3 / 10000 = 0.13\ \mathrm{mA}$, which looks like a dead GPIO in a lit room. The opposite mistake, a few ohms where you wanted hundreds, dumps the pin.
+The 3.3 V lamp on the ESP32 or Pico only works if the cylinder you just inserted is actually near 180 Ω. Brown-black-orange is 10 kΩ, not 1 kΩ, and the lamp then runs at $$I = 1.3 / 10000 = 0.13\ \mathrm{mA}$$, which looks like a dead GPIO in a lit room. The opposite mistake, a few ohms where you wanted hundreds, dumps the pin.
 
 The same skill shows up off the breadboard. Pull-ups on a button, the series resistor you may later use to tame an HC-SR04 echo, and the tiny parts on a motor-driver module are all resistors with either bands or a printed code. The TB6612 does not become safer because the resistor "looks red." Two TT motors still must not be treated as resistors on a GPIO; identifying a 10 Ω shunt is not an invitation to build one. Read the part, then decide whether it belongs in the circuit at all.
 
@@ -75,11 +75,11 @@ within about ±1%. You do not need a drawer full of five-band parts to finish th
 
 ## SMD codes, including the letter you do not memorize
 
-A three-digit SMD resistor code is the same idea printed in ink. The first two digits are the significant figures. The third is the power of ten. So 103 is $10 \times 10^3 = 10\ \mathrm{k}\Omega$, and 472 is $47 \times 10^2 = 4700\ \Omega = 4.7\ \mathrm{k}\Omega$. A code of 100 is $10 \times 10^0 = 10\ \Omega$, not 100 Ω. The trailing zero is an exponent, not another digit to append.
+A three-digit SMD resistor code is the same idea printed in ink. The first two digits are the significant figures. The third is the power of ten. So 103 is $$10 \times 10^3 = 10\ \mathrm{k}\Omega$$, and 472 is $$47 \times 10^2 = 4700\ \Omega = 4.7\ \mathrm{k}\Omega$$. A code of 100 is $$10 \times 10^0 = 10\ \Omega$$, not 100 Ω. The trailing zero is an exponent, not another digit to append.
 
 When the value is under 10 Ω the letter R stands in for the decimal point. R22 means 0.22 Ω. 4R7 means 4.7 Ω. That R is easy to miss on a dark body, and it matters: a 0.22 Ω part used as an LED resistor from 3.3 V is almost a short.
 
-Four-digit codes extend the same rule to three significant figures: 4701 is $470 \times 10^1 = 4.7\ \mathrm{k}\Omega$. The EIA-96 system is different. It prints two digits plus a letter, and the digits are an index into a table rather than the resistance itself. You will see it on 1% SMD parts. Do not memorize the table. If the code is two digits and a letter, look it up or measure the part. Guessing turns an index of "01" into a one-ohm resistor that is not one ohm.
+Four-digit codes extend the same rule to three significant figures: 4701 is $$470 \times 10^1 = 4.7\ \mathrm{k}\Omega$$. The EIA-96 system is different. It prints two digits plus a letter, and the digits are an index into a table rather than the resistance itself. You will see it on 1% SMD parts. Do not memorize the table. If the code is two digits and a letter, look it up or measure the part. Guessing turns an index of "01" into a one-ohm resistor that is not one ohm.
 
 ![A mixed assortment: bands, bodies, and wattage are not the same thing]({{ site.imgurl }}/wikimedia/resistors_assortment.jpg)
 
@@ -89,19 +89,19 @@ Body size is a hint about power, not about resistance. A 1/4 W through-hole cyli
 
 Decode these before you touch the dial.
 
-1. Brown, black, red, gold → $10 \times 100 = 1\ \mathrm{k}\Omega$, ±5%, window 950 Ω to 1050 Ω.
-2. Brown, blue, orange, gold → $16 \times 1000 = 16\ \mathrm{k}\Omega$, ±5%, window 15.2 kΩ to 16.8 kΩ.
-3. Red, red, brown, gold → $22 \times 10 = 220\ \Omega$, ±5%, window about 209 Ω to 231 Ω. This is the substitute status-lamp resistor when 180 Ω is missing.
-4. SMD 103 → $10 \times 10^3 = 10\ \mathrm{k}\Omega$.
+1. Brown, black, red, gold → $$10 \times 100 = 1\ \mathrm{k}\Omega$$, ±5%, window 950 Ω to 1050 Ω.
+2. Brown, blue, orange, gold → $$16 \times 1000 = 16\ \mathrm{k}\Omega$$, ±5%, window 15.2 kΩ to 16.8 kΩ.
+3. Red, red, brown, gold → $$22 \times 10 = 220\ \Omega$$, ±5%, window about 209 Ω to 231 Ω. This is the substitute status-lamp resistor when 180 Ω is missing.
+4. SMD 103 → $$10 \times 10^3 = 10\ \mathrm{k}\Omega$$.
 5. SMD R22 → 0.22 Ω. The R is the decimal point, not a color.
 
-Now put number 3 in the lamp formula from lesson 1, $V_f = 2.0\ \mathrm{V}$ on a 3.3 V rail:
+Now put number 3 in the lamp formula from lesson 1, $$V_f = 2.0\ \mathrm{V}$$ on a 3.3 V rail:
 
 $$
 I = \frac{3.3 - 2.0}{220} = \frac{1.3}{220} \approx 5.9\ \mathrm{mA}
 $$
 
-Power in that resistor is $P = I^2 R \approx (0.0059)^2 \times 220 \approx 0.008\ \mathrm{W}$, still a small fraction of 1/4 W. The same formula with a misread brown-black-orange (10 kΩ) gives 0.13 mA and a lamp you will call dead. The same formula with R22 gives $I = 1.3 / 0.22 \approx 6\ \mathrm{A}$, which neither the LED nor a GPIO can survive. The code is not a suggestion.
+Power in that resistor is $$P = I^2 R \approx (0.0059)^2 \times 220 \approx 0.008\ \mathrm{W}$$, still a small fraction of 1/4 W. The same formula with a misread brown-black-orange (10 kΩ) gives 0.13 mA and a lamp you will call dead. The same formula with R22 gives $$I = 1.3 / 0.22 \approx 6\ \mathrm{A}$$, which neither the LED nor a GPIO can survive. The code is not a suggestion.
 
 On the meter, expect a 5% part to fall inside its window. A reading 2% low is still a good part. Two effects fool students on the low end. Finger heat on a film resistor shifts the value a little while you pinch the body; hold the leads, not the capsule, or let go and wait a few seconds. On a part under a few ohms, the probes and leads themselves are a few tenths of an ohm. Short the probes, note that offset, and subtract it before you accuse an R22 of being the wrong code. Do not "zero" the meter by measuring a resistor that is still soldered into a live board.
 

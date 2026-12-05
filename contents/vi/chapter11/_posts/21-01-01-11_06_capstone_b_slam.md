@@ -121,7 +121,7 @@ Ghi lại đường dẫn hai tệp `~/tb3_map.yaml` và `~/tb3_map.pgm` vào s�
 
 Nếu chưa có lidar, bỏ qua mục này và ghi rõ vào sổ: `hoãn SLAM thật, ngày, lý do`.
 
-1. Lắp lidar lên khung xe, đo chính xác tọa độ $x$ và $z$ so với `base_link`, cập nhật TF và kiểm tra bằng `ros2 run tf2_ros tf2_echo base_link base_laser` (với LD06) hoặc tên frame của driver A1; tên này phải khớp hoàn toàn với `frame_id` trong `/scan`.
+1. Lắp lidar lên khung xe, đo chính xác tọa độ $$x$$ và $$z$$ so với `base_link`, cập nhật TF và kiểm tra bằng `ros2 run tf2_ros tf2_echo base_link base_laser` (với LD06) hoặc tên frame của driver A1; tên này phải khớp hoàn toàn với `frame_id` trong `/scan`.
 2. Chạy `ros2 topic echo /scan --once` và dán các trường `angle_min`, `angle_max`, `frame_id` vào sổ.
 3. Đảm bảo node odometry đang xuất bản `odom → base_link` và không bật `use_sim_time:=true` (kiểm tra bằng `ros2 param get` hoặc xem tệp launch).
 4. Khởi chạy `ros2 launch slam_toolbox online_async_launch.py`, đẩy chậm xe đi một vòng hành lang và chụp ảnh bản đồ. Nếu hành lang thẳng nhưng bản đồ bị cong, dừng SLAM ngay để sửa dấu encoder trước.

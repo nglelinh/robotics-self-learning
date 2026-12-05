@@ -59,7 +59,7 @@ Trong ROS 2, `diff_drive_controller` áp dụng đúng các công thức hình h
 
 ## Hai sóng vuông lệch pha
 
-Encoder quadrature xuất hai chuỗi sóng vuông A và B lệch nhau khoảng một phần tư chu kỳ ($90^\circ$). Chiều quay được xác định bởi kênh nào chuyển mức trước: theo một quy ước thường dùng (cần kiểm chứng lại trên mạch thực tế), nếu cạnh lên của A xuất hiện khi B đang ở mức thấp thì tính là chiều tiến, còn nếu cạnh lên của B xuất hiện khi A đang ở mức thấp thì tính là chiều lùi. Đảo hai dây A và B sẽ làm đảo dấu bộ đếm.
+Encoder quadrature xuất hai chuỗi sóng vuông A và B lệch nhau khoảng một phần tư chu kỳ ($$90^\circ$$). Chiều quay được xác định bởi kênh nào chuyển mức trước: theo một quy ước thường dùng (cần kiểm chứng lại trên mạch thực tế), nếu cạnh lên của A xuất hiện khi B đang ở mức thấp thì tính là chiều tiến, còn nếu cạnh lên của B xuất hiện khi A đang ở mức thấp thì tính là chiều lùi. Đảo hai dây A và B sẽ làm đảo dấu bộ đếm.
 
 Ngược lại, encoder một kênh chỉ đếm được số xung mà không tự biết chiều quay; việc suy đoán dấu theo lệnh điều khiển động cơ sẽ sai lệch khi bánh bị trôi quán tính hoặc giật ngược lúc phanh.
 
@@ -121,7 +121,7 @@ $$
 \Delta s = \frac{0{,}10 + 0{,}06}{2} = 0{,}08~\mathrm{m}, \qquad \Delta \theta = \frac{0{,}04}{0{,}15} = 0{,}267~\mathrm{rad} \approx 15{,}3^\circ.
 $$
 
-Tâm trục xe dịch chuyển 8 cm và quay khoảng $15{,}3^\circ$ về phía bánh chậm hơn (bánh trái). Công thức chưa tính đến độ trượt của bánh. Nếu chỉ đảo nhầm dây A và B ở encoder bánh phải, sổ ghi sẽ nhận $$\Delta s_r = -0{,}10~\mathrm{m}$$ dù bánh thực tế đi tới, làm sai lệch hoàn toàn cả $$\Delta s$$ lẫn $$\Delta \theta$$.
+Tâm trục xe dịch chuyển 8 cm và quay khoảng $$15{,}3^\circ$$ về phía bánh chậm hơn (bánh trái). Công thức chưa tính đến độ trượt của bánh. Nếu chỉ đảo nhầm dây A và B ở encoder bánh phải, sổ ghi sẽ nhận $$\Delta s_r = -0{,}10~\mathrm{m}$$ dù bánh thực tế đi tới, làm sai lệch hoàn toàn cả $$\Delta s$$ lẫn $$\Delta \theta$$.
 
 ## Lab: quay tay một vòng để đo $$N$$
 

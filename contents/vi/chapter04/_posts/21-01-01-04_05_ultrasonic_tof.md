@@ -68,7 +68,7 @@ $$
 d = \frac{v t}{2}.
 $$
 
-Ở nhiệt độ phòng ($20\,^\circ\mathrm{C}$), lấy $$v \approx 343~\mathrm{m/s}$$. Nếu xung Echo ở mức cao trong $$5{,}8~\mathrm{ms} = 0{,}0058~\mathrm{s}$$, khoảng cách là:
+Ở nhiệt độ phòng ($$20\,^\circ\mathrm{C}$$), lấy $$v \approx 343~\mathrm{m/s}$$. Nếu xung Echo ở mức cao trong $$5{,}8~\mathrm{ms} = 0{,}0058~\mathrm{s}$$, khoảng cách là:
 
 $$
 d = \frac{343 \times 0{,}0058}{2} = 343 \times 0{,}0029 = 0{,}995~\mathrm{m} \approx 99{,}5~\mathrm{cm}.
@@ -82,7 +82,7 @@ $$
 
 Kiểm tra lại với cùng xung trên: $$5800 \times 0{,}01715 = 99{,}5~\mathrm{cm}$$. Mỗi 1 cm tương ứng khoảng $$58~\mu\mathrm{s}$$ độ rộng xung; do đó sai lệch định thời (jitter) cỡ $$100~\mu\mathrm{s}$$ đã làm kết quả lệch khoảng $$1{,}7~\mathrm{cm}$$.
 
-Vận tốc âm trong không khí tăng khoảng $$0{,}6~\mathrm{m/s}$$ cho mỗi độ C. Ở $30\,^\circ\mathrm{C}$, $$v \approx 349~\mathrm{m/s}$$, nên nếu firmware vẫn cố định hệ số 0,01715 thì số đo sẽ ngắn hơn thực tế một chút. Trong bài lab này cứ dùng 343 m/s và ghi chú thêm nhiệt độ phòng cạnh bảng nếu biết.
+Vận tốc âm trong không khí tăng khoảng $$0{,}6~\mathrm{m/s}$$ cho mỗi độ C. Ở $$30\,^\circ\mathrm{C}$$, $$v \approx 349~\mathrm{m/s}$$, nên nếu firmware vẫn cố định hệ số 0,01715 thì số đo sẽ ngắn hơn thực tế một chút. Trong bài lab này cứ dùng 343 m/s và ghi chú thêm nhiệt độ phòng cạnh bảng nếu biết.
 
 ## HC-SR04: xung kích, góc mở và hạ áp Echo
 
@@ -92,13 +92,13 @@ $$
 V_{\mathrm{pin}} = 5 \times \frac{2}{3} \approx 3{,}33~\mathrm{V}.
 $$
 
-Chùm sóng âm có góc mở khoảng $15^\circ$: tại khoảng cách 80 cm, bán kính vùng quét đã đạt $$80 \tan 7{,}5^\circ \approx 10~\mathrm{cm}$$, nên các vật gần bên như chân ghế hay khung cửa có thể phản xạ trước tấm bìa mục tiêu. Bề mặt vải mềm hấp thụ sóng 40 kHz khiến không có tín hiệu phản hồi, còn góc tường có thể gây phản xạ nhiều lần. Khoảng mù tối thiểu khoảng 2 cm. Dù thông số quảng cáo ghi tới 4 m (trong điều kiện tường cứng, phòng yên tĩnh và nguồn 5 V ổn định), trên robot thực tế chỉ nên tin cậy vùng đo dưới khoảng 1 m.
+Chùm sóng âm có góc mở khoảng $$15^\circ$$: tại khoảng cách 80 cm, bán kính vùng quét đã đạt $$80 \tan 7{,}5^\circ \approx 10~\mathrm{cm}$$, nên các vật gần bên như chân ghế hay khung cửa có thể phản xạ trước tấm bìa mục tiêu. Bề mặt vải mềm hấp thụ sóng 40 kHz khiến không có tín hiệu phản hồi, còn góc tường có thể gây phản xạ nhiều lần. Khoảng mù tối thiểu khoảng 2 cm. Dù thông số quảng cáo ghi tới 4 m (trong điều kiện tường cứng, phòng yên tĩnh và nguồn 5 V ổn định), trên robot thực tế chỉ nên tin cậy vùng đo dưới khoảng 1 m.
 
 Khi quá thời gian chờ (timeout) mà không nhận được xung phản hồi, nhiều thư viện trả về giá trị 0. Giá trị 0 này mang nghĩa "không xác định được khoảng cách" — logic an toàn phải coi đó là trạng thái dừng động cơ chứ không gán bừa thành 400 cm.
 
 ## VL53L0X: đo trực tiếp theo milimét qua I2C
 
-VL53L0X đo thời gian bay của tia laser hồng ngoại 940 nm ngay bên trong cảm biến và trả kết quả theo milimét qua bus I2C tại địa chỉ mặc định `0x29`. Góc nhìn khoảng $25^\circ$; trên bề mặt trắng có thể đo được khoảng 1,2–2 m, nhưng hiệu năng giảm rõ trên vật liệu màu đen, mặt kính hoặc dưới ánh nắng mạnh (vì ánh sáng mặt trời chứa bức xạ hồng ngoại gây nhiễu).
+VL53L0X đo thời gian bay của tia laser hồng ngoại 940 nm ngay bên trong cảm biến và trả kết quả theo milimét qua bus I2C tại địa chỉ mặc định `0x29`. Góc nhìn khoảng $$25^\circ$$; trên bề mặt trắng có thể đo được khoảng 1,2–2 m, nhưng hiệu năng giảm rõ trên vật liệu màu đen, mặt kính hoặc dưới ánh nắng mạnh (vì ánh sáng mặt trời chứa bức xạ hồng ngoại gây nhiễu).
 
 Hai module VL53L0X mặc định đều dùng địa chỉ `0x29` nên sẽ xung đột nếu nối song song trực tiếp. Cần dành riêng một chân GPIO nối vào `XSHUT` để giữ một cảm biến ở trạng thái reset trong lúc đổi địa chỉ I2C cho cảm biến còn lại, sau đó mới bật lại cảm biến thứ nhất.
 
@@ -146,7 +146,7 @@ Trên tấm bìa phẳng, HC-SR04 hoạt động tốt thường sai lệch vài
 |------------|------------------------|
 | Chân GPIO nóng, số đọc treo cứng | Đưa thẳng `ECHO` 5 V không qua cầu chia áp |
 | Mốc 20 cm đọc ra khoảng 40 cm | Quên chia đôi thời gian đi và về |
-| Số đo nhảy bất thường gần đồ vật | Chùm sóng $15^\circ$ bắt phải vật cản gần hơn ở bên cạnh |
+| Số đo nhảy bất thường gần đồ vật | Chùm sóng $$15^\circ$$ bắt phải vật cản gần hơn ở bên cạnh |
 | Đo vải không ra số hoặc sai gấp đôi | Sóng bị hấp thụ hoặc phản xạ đa đường yếu |
 | Hai cảm biến VL53L0X chỉ hiện một địa chỉ | Trùng địa chỉ `0x29`, chưa dùng chân `XSHUT` |
 | Luôn báo 0 khi đo trong phòng | Trạng thái timeout, không phải vật cản chạm sát |
@@ -177,7 +177,7 @@ Cảm biến siêu âm HC-SR04 là lựa chọn tối thiểu cần có trước
 2. Tại mốc 40 cm, cảm biến trả về xung Echo dài $$2320~\mu\mathrm{s}$$. Công thức $$t \times 0{,}01715$$ cho kết quả bao nhiêu centimét?
 3. Chân `ECHO` ở mức cao 5 V nối về GPIO của ESP32. Khi không có cầu chia áp thì chân chịu bao nhiêu vôn, và khi mắc cầu chia 1 kΩ (phía trên) / 2 kΩ (xuống mass) thì điện áp tại chân là bao nhiêu?
 4. Hai cảm biến VL53L0X nối song song mà không dùng `XSHUT`. Vì sao quét I2C không thấy đủ hai cảm biến và xử lý bằng chân nào?
-5. Ở nhiệt độ phòng $30\,^\circ\mathrm{C}$, vận tốc âm $$v \approx 349~\mathrm{m/s}$$. Với khoảng cách thật 80 cm, xung Echo kéo dài bao lâu, và firmware dùng hằng số cố định 0,01715 cm/µs sẽ báo kết quả bao nhiêu?
+5. Ở nhiệt độ phòng $$30\,^\circ\mathrm{C}$$, vận tốc âm $$v \approx 349~\mathrm{m/s}$$. Với khoảng cách thật 80 cm, xung Echo kéo dài bao lâu, và firmware dùng hằng số cố định 0,01715 cm/µs sẽ báo kết quả bao nhiêu?
 
 ### Gợi ý đáp án
 

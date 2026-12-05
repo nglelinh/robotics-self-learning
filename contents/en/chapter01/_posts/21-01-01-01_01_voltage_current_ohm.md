@@ -19,7 +19,7 @@ This lesson turns Ohm's law and Kirchhoff's laws into practical intuition for di
 
 ## Learning objectives
 
-By the end of this lesson you will be able to name voltage, current, resistance, and power with their units, use $V = IR$ to find the missing quantity in one loop, and compute resistor heating with $P = VI = I^2 R = V^2/R$. You will size the series resistor for a red LED on a 3.3 V rail and show that a 1/4 W body is plenty. You will also explain why a TT gearmotor is not a resistor you may hang on an ESP32 or Pico GPIO.
+By the end of this lesson you will be able to name voltage, current, resistance, and power with their units, use $$V = IR$$ to find the missing quantity in one loop, and compute resistor heating with $$P = VI = I^2 R = V^2/R$$. You will size the series resistor for a red LED on a 3.3 V rail and show that a 1/4 W body is plenty. You will also explain why a TT gearmotor is not a resistor you may hang on an ESP32 or Pico GPIO.
 
 ## Prerequisites
 
@@ -45,15 +45,15 @@ The motors are the other budget. A stalled TT motor draws on the order of an amp
 
 Voltage is energy per unit charge, always measured between two points. One volt means one joule per coulomb. A pin marked 3.3 V says a charge falling from that pin to ground gives up 3.3 J per coulomb. One meter lead, with nowhere for the other to land, has not measured a voltage.
 
-Current is how much charge passes a point each second. One ampere is one coulomb per second. The symbol is $I$. On a GPIO and on an LED we speak in milliamperes:
+Current is how much charge passes a point each second. One ampere is one coulomb per second. The symbol is $$I$$. On a GPIO and on an LED we speak in milliamperes:
 
 $$
 1\ \mathrm{mA} = 0.001\ \mathrm{A}
 $$
 
-so 8 mA is $0.008\ \mathrm{A}$. A TT motor lives elsewhere: a few hundred milliamperes while rolling, and an ampere-class spike when the rotor is locked. Diagrams in this course use conventional current, drawn from positive toward negative.
+so 8 mA is $$0.008\ \mathrm{A}$$. A TT motor lives elsewhere: a few hundred milliamperes while rolling, and an ampere-class spike when the rotor is locked. Diagrams in this course use conventional current, drawn from positive toward negative.
 
-Resistance, $R$, in ohms ($\Omega$), is how hard a part pushes back. A larger resistance allows less current for the same voltage. A jumper is a fraction of an ohm. A 180 Ω resistor is a deliberate bottleneck. An open switch is so large a resistance that the current is effectively zero.
+Resistance, $$R$$, in ohms ($$\Omega$$), is how hard a part pushes back. A larger resistance allows less current for the same voltage. A jumper is a fraction of an ohm. A 180 Ω resistor is a deliberate bottleneck. An open switch is so large a resistance that the current is effectively zero.
 
 For a resistor at a steady temperature the three quantities are tied by Ohm's law:
 
@@ -61,11 +61,11 @@ $$
 V = IR
 $$
 
-which rearranges to $I = V/R$ and $R = V/I$. The law is a model of ohmic parts. A resistor is close enough for every calculation in this chapter. An LED is not ohmic. It conducts very little until the voltage across it reaches a forward drop, then the current rises steeply. That is why an LED gets a resistor as a partner rather than being treated as a resistor itself.
+which rearranges to $$I = V/R$$ and $$R = V/I$$. The law is a model of ohmic parts. A resistor is close enough for every calculation in this chapter. An LED is not ohmic. It conducts very little until the voltage across it reaches a forward drop, then the current rises steeply. That is why an LED gets a resistor as a partner rather than being treated as a resistor itself.
 
 ![Ohm's law triangle: cover the quantity you want]({{ site.imgurl }}/generated/ohms_law_triangle.png)
 
-The triangle is only a memory aid for $V = IR$. Cover the letter you want. Cover $V$ and you multiply $I$ by $R$. Cover $I$ and you divide $V$ by $R$. Power is not on this triangle.
+The triangle is only a memory aid for $$V = IR$$. Cover the letter you want. Cover $$V$$ and you multiply $$I$$ by $$R$$. Cover $$I$$ and you divide $$V$$ by $$R$$. Power is not on this triangle.
 
 ## Power, and the series LED loop
 
@@ -75,21 +75,21 @@ $$
 P = VI
 $$
 
-On a resistor, substitute Ohm's law. With $I = V/R$,
+On a resistor, substitute Ohm's law. With $$I = V/R$$,
 
 $$
 P = \frac{V^2}{R}
 $$
 
-With $V = IR$,
+With $$V = IR$$,
 
 $$
 P = I^2 R
 $$
 
-The three expressions agree on a resistor. On an LED the voltage stays near the forward drop while the resistor sets the current, so use $P = V_f I$ for the LED and $I^2 R$ for the resistor. In $V^2/R$, $V$ is the voltage across the resistor, not the full supply.
+The three expressions agree on a resistor. On an LED the voltage stays near the forward drop while the resistor sets the current, so use $$P = V_f I$$ for the LED and $$I^2 R$$ for the resistor. In $$V^2/R$$, $$V$$ is the voltage across the resistor, not the full supply.
 
-A 1/4 W resistor may dissipate 0.25 W in free air. The LED resistors here dissipate tens of milliwatts. A low-value resistor asked to pass an ampere will brown, and $I^2 R$ tells you first.
+A 1/4 W resistor may dissipate 0.25 W in free air. The LED resistors here dissipate tens of milliwatts. A low-value resistor asked to pass an ampere will brown, and $$I^2 R$$ tells you first.
 
 In one series loop the current is the same everywhere and the voltages add to the supply:
 
@@ -97,11 +97,11 @@ $$
 V_\mathrm{s} = V_R + V_f
 $$
 
-so $V_R = V_\mathrm{s} - V_f$ and $I = V_R / R$. In parallel, each branch sees the same voltage and the currents add. Two motors on one driver are that second case. The battery supplies the sum. The microcontroller's USB lead is not that battery.
+so $$V_R = V_\mathrm{s} - V_f$$ and $$I = V_R / R$$. In parallel, each branch sees the same voltage and the currents add. Two motors on one driver are that second case. The battery supplies the sum. The microcontroller's USB lead is not that battery.
 
 ## Worked example: the 3.3 V status lamp
 
-The rail is 3.3 V, the LED is red with $V_f \approx 2.0\ \mathrm{V}$, and the target is 8 mA so the lamp is obvious indoors without stressing a pin.
+The rail is 3.3 V, the LED is red with $$V_f \approx 2.0\ \mathrm{V}$$, and the target is 8 mA so the lamp is obvious indoors without stressing a pin.
 
 $$
 R = \frac{V_\mathrm{s} - V_f}{I} = \frac{3.3 - 2.0}{0.008} = \frac{1.3}{0.008} = 162.5\ \Omega
@@ -119,7 +119,7 @@ $$
 P = I^2 R = (0.008)^2 \times 180 = 0.0115\ \mathrm{W} \approx 0.011\ \mathrm{W}
 $$
 
-A 1/4 W part is rated 0.25 W, so the resistor runs at about 4% of its rating. Using the 7.2 mA that 180 Ω really sets gives a little less, about 0.009 W. The same number comes from the 1.3 V the resistor drops: $P = VI \approx 0.0072 \times 1.3 \approx 0.009\ \mathrm{W}$ and $P = V^2/R = 1.69/180 \approx 0.009\ \mathrm{W}$. The LED itself dissipates $P_\mathrm{LED} \approx 2.0 \times 0.0072 \approx 0.014\ \mathrm{W}$.
+A 1/4 W part is rated 0.25 W, so the resistor runs at about 4% of its rating. Using the 7.2 mA that 180 Ω really sets gives a little less, about 0.009 W. The same number comes from the 1.3 V the resistor drops: $$P = VI \approx 0.0072 \times 1.3 \approx 0.009\ \mathrm{W}$$ and $$P = V^2/R = 1.69/180 \approx 0.009\ \mathrm{W}$$. The LED itself dissipates $$P_\mathrm{LED} \approx 2.0 \times 0.0072 \approx 0.014\ \mathrm{W}$$.
 
 ![One loop: supply, series resistor, LED, ground]({{ site.imgurl }}/generated/led_series_resistor.png)
 
@@ -147,19 +147,19 @@ Motor current belongs on the TB6612 VM pin, from a pack in the module's range of
 
 Build the lamp only after the arithmetic.
 
-1. Write $R = (3.3 - 2.0) / 0.008 = 162.5\ \Omega$ and, beside it, the 180 Ω part you will fit, before any lead goes into a hole.
+1. Write $$R = (3.3 - 2.0) / 0.008 = 162.5\ \Omega$$ and, beside it, the 180 Ω part you will fit, before any lead goes into a hole.
 2. Place the resistor and a red LED in series between the 3.3 V rail and GND. On a dev board that rail is the pin marked 3V3, not a GPIO and not the pin marked 5V. The longer LED lead, the anode, points toward the positive side. The flat on the rim points toward GND.
 3. Apply power only after the series resistor is in the loop. Look at the LED from the side, not straight into the lens.
 4. Set the meter to DC volts, red lead in the voltage jack, and measure across the resistor only. Divide that voltage by 180 Ω. You are inferring current. Do not break the loop to measure amperes; that skill is the next lesson.
 
-You should see a clearly visible red glow, not a dazzling one. The voltage across the 180 Ω resistor should sit near 1.1 V to 1.5 V, so the current is near 6 mA to 8 mA. The resistor will not feel hot. A 220 Ω substitute gives $I = 1.3 / 220 \approx 5.9\ \mathrm{mA}$, dimmer and still a success.
+You should see a clearly visible red glow, not a dazzling one. The voltage across the 180 Ω resistor should sit near 1.1 V to 1.5 V, so the current is near 6 mA to 8 mA. The resistor will not feel hot. A 220 Ω substitute gives $$I = 1.3 / 220 \approx 5.9\ \mathrm{mA}$$, dimmer and still a success.
 
 | What you see | Likely cause | What to change |
 | --- | --- | --- |
 | Dark LED, resistor cool | LED reversed | Swap the LED. Leave the resistor in the loop. |
 | A flash, then darkness | Series resistor missing, or shorted by the way it was inserted | Retire that LED. Rebuild with 180 Ω before you trust the pin. |
 | Board resets, or a GPIO no longer toggles | 5 V landed on an ESP32 or Pico pin, or the LED returned through a GPIO from the 5 V rail | Stop. Power the lamp only from 3V3 to GND. Retest the pin with a known-good LED and 180 Ω. |
-| Glow that vanishes in room light | The part is tens of kilohms, not 180 Ω | Measure it. $I = 1.3 / 10000 = 0.13\ \mathrm{mA}$ looks black. |
+| Glow that vanishes in room light | The part is tens of kilohms, not 180 Ω | Measure it. $$I = 1.3 / 10000 = 0.13\ \mathrm{mA}$$ looks black. |
 
 Safety: keep any chassis wheels off the table, do not connect a motor supply, and do not land VM or USB 5 V on a GPIO. One LED at a few milliamps is the whole experiment.
 
@@ -192,11 +192,11 @@ Suppose you need to connect a 5 V sensor output (such as an HC-SR04 `ECHO` pin) 
 
 ## Exercises
 
-1. A green LED with $V_f = 2.2\ \mathrm{V}$ is lit from 5 V at 10 mA, between 5 V and GND, not into a GPIO. Compute $R$, pick the next value up from 220 Ω, 270 Ω, and 330 Ω, and compute $P$ in that resistor.
-2. The kit has no 180 Ω part, so you use 220 Ω for the 3.3 V red lamp with $V_f = 2.0\ \mathrm{V}$. Find the current. Is the lamp still usable indoors?
+1. A green LED with $$V_f = 2.2\ \mathrm{V}$$ is lit from 5 V at 10 mA, between 5 V and GND, not into a GPIO. Compute $$R$$, pick the next value up from 220 Ω, 270 Ω, and 330 Ω, and compute $$P$$ in that resistor.
+2. The kit has no 180 Ω part, so you use 220 Ω for the 3.3 V red lamp with $$V_f = 2.0\ \mathrm{V}$$. Find the current. Is the lamp still usable indoors?
 3. One TT motor draws 0.15 A while rolling and 0.8 A when stalled. Two run together. Which total, if either, fits on a USB port limited to 0.5 A?
-4. A friend measures 3.3 V across a dark LED with no series resistor and says the voltage is correct, so the LED is fine. Using $V_\mathrm{s} = V_R + V_f$, what is missing?
-5. For a 180 Ω resistor with 1.3 V across it, show that $P = VI$, $P = I^2 R$, and $P = V^2/R$ agree. Why is it wrong to plug $V = 3.3\ \mathrm{V}$ into $V^2/R$ for that resistor?
+4. A friend measures 3.3 V across a dark LED with no series resistor and says the voltage is correct, so the LED is fine. Using $$V_\mathrm{s} = V_R + V_f$$, what is missing?
+5. For a 180 Ω resistor with 1.3 V across it, show that $$P = VI$$, $$P = I^2 R$$, and $$P = V^2/R$$ agree. Why is it wrong to plug $$V = 3.3\ \mathrm{V}$$ into $$V^2/R$$ for that resistor?
 
 <details>
 <summary>Suggested answers</summary>

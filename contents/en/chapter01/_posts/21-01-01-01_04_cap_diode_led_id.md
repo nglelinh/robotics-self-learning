@@ -23,7 +23,7 @@ By the end of this lesson you will be able to point at the stripe on an aluminum
 
 ## Prerequisites
 
-You can use $V = IR$ and you can size the series resistor for a red LED on 3.3 V. You know that diode mode belongs on an unpowered part, with the red lead out of the current jack. If the kit has not arrived, the photographs still carry the polarity rules. The lab is a diode test, not a powered experiment.
+You can use $$V = IR$$ and you can size the series resistor for a red LED on 3.3 V. You know that diode mode belongs on an unpowered part, with the red lead out of the current jack. If the kit has not arrived, the photographs still carry the polarity rules. The lab is a diode test, not a powered experiment.
 
 ## Key ideas: Energy Storage in Electric Fields, Semiconductor Junctions, and Inductive Flyback
 
@@ -65,13 +65,13 @@ $$
 E = \frac{1}{2} C V^2
 $$
 
-For $C = 100\ \mu\mathrm{F} = 100 \times 10^{-6}\ \mathrm{F}$ at a 7.4 V nominal pack,
+For $$C = 100\ \mu\mathrm{F} = 100 \times 10^{-6}\ \mathrm{F}$$ at a 7.4 V nominal pack,
 
 $$
 E = \frac{1}{2} \times 100 \times 10^{-6} \times (7.4)^2 \approx 0.0027\ \mathrm{J}
 $$
 
-A single stalled TT motor near 0.8 A at 7.4 V is about 6 W. The time that 100 µF can supply that power is roughly $0.0027 / 6 \approx 0.5\ \mathrm{ms}$. Half a millisecond of stall energy is useful against a PWM edge and against the inductance of long battery leads. It is not a power source for wheels. Two motors make the reservoir even smaller relative to the load. Put the 100 µF across VM and GND, stripe to GND, and still give the TB6612 a real pack. Do not hang that pack on the Pico or ESP32 3V3 pin and call the capacitor a solution.
+A single stalled TT motor near 0.8 A at 7.4 V is about 6 W. The time that 100 µF can supply that power is roughly $$0.0027 / 6 \approx 0.5\ \mathrm{ms}$$. Half a millisecond of stall energy is useful against a PWM edge and against the inductance of long battery leads. It is not a power source for wheels. Two motors make the reservoir even smaller relative to the load. Put the 100 µF across VM and GND, stripe to GND, and still give the TB6612 a real pack. Do not hang that pack on the Pico or ESP32 3V3 pin and call the capacitor a solution.
 
 ## Diodes and LEDs
 
@@ -93,7 +93,7 @@ One way on the 1N4007 you might see about 0.62 V. Swap the probes and the displa
 
 One way on the red LED you might see about 1.8 V and a faint glow. The other way is over-range. The lead that was under the red probe during the 1.8 V reading is the anode. If that lead is also the longer one, the manufacturer and the meter agree. If they disagree, believe the meter and mark the anode with a pen before you trim the leads.
 
-The LED wants a series resistor because its voltage barely moves while current runs away. The capacitor's voltage does move, which is why $E = \tfrac{1}{2}CV^2$ is the right question for the 100 µF part. Neither part is a motor you may hang on a GPIO.
+The LED wants a series resistor because its voltage barely moves while current runs away. The capacitor's voltage does move, which is why $$E = \tfrac{1}{2}CV^2$$ is the right question for the 100 µF part. Neither part is a motor you may hang on a GPIO.
 
 ## Hands-on lab
 
@@ -101,7 +101,7 @@ This lab stays unpowered on purpose. You will not reverse an electrolytic on a l
 
 1. Collect one electrolytic, one ceramic marked 104 if you have it, one 1N4007 or any banded diode, and one LED. Leave every battery and USB cable unplugged.
 2. On the electrolytic, find the stripe. Write down which lead is negative. Read the voltage rating. If it is below 16 V, it is a poor choice for an 8.4 V pack even though this lab will not apply that pack.
-3. If the ceramic says 104, write $10 \times 10^4\ \mathrm{pF} = 100\ \mathrm{nF}$ before you look it up.
+3. If the ceramic says 104, write $$10 \times 10^4\ \mathrm{pF} = 100\ \mathrm{nF}$$ before you look it up.
 4. Diode mode, red lead in the voltage/ohms jack, black in COM. Probe the 1N4007 both ways. Record which orientation shows a voltage near 0.5 V to 0.7 V, and confirm that orientation puts black on the band.
 5. Probe the LED both ways. Record the forward reading and which lead was under the red probe. Compare with lead length and with the flat, and note any disagreement.
 
@@ -146,7 +146,7 @@ How large does a bulk capacitor need to be to keep a 5 V logic rail from dipping
 ## Exercises
 
 1. A ceramic is marked 104 and another is marked 223. Give both values in nF.
-2. A 100 µF capacitor sits at 7.4 V. Compute the stored energy. How long could that energy run a 6 W stall, at least as a rough $E/P$ estimate?
+2. A 100 µF capacitor sits at 7.4 V. Compute the stored energy. How long could that energy run a 6 W stall, at least as a rough $$E/P$$ estimate?
 3. Diode mode shows 0.58 V on a 1N4007 with black on the banded end, and OL when the probes swap. Which end is the cathode, and which probe was on the anode during the 0.58 V reading?
 4. An LED assortment has had every lead cut to the same length. Describe the unpowered test that still finds the anode, and say what you would refuse to do in order to "make the test more obvious."
 5. A classmate puts the 100 µF electrolytic across the ESP32 3V3 pin and GND, stripe correct, and then connects two TT motors to that same 3V3 pin because "the capacitor will supply the stall." What is wrong with the energy argument, and what should VM be connected to instead?

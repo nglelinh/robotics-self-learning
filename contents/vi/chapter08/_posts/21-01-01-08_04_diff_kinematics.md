@@ -131,7 +131,7 @@ Kiểm tra trường hợp xoay tại chỗ với $$v = 0$$, $$\omega = 1,0$$ ra
 
 ## Từ số đếm encoder tới tư thế
 
-Các phương trình trên viết theo vận tốc vành bánh, còn cảm biến encoder trả về số xung đếm. Gọi $N$ là số xung trên mỗi vòng trục bánh, $r$ là bán kính lăn (mét), $\Delta c_L$ và $\Delta c_R$ là độ biến thiên số xung có dấu trong một chu kỳ cập nhật:
+Các phương trình trên viết theo vận tốc vành bánh, còn cảm biến encoder trả về số xung đếm. Gọi $$N$$ là số xung trên mỗi vòng trục bánh, $$r$$ là bán kính lăn (mét), $$\Delta c_L$$ và $$\Delta c_R$$ là độ biến thiên số xung có dấu trong một chu kỳ cập nhật:
 
 $$
 \Delta s_L = \frac{2\pi r}{N}\Delta c_L, \qquad
@@ -143,7 +143,7 @@ $$
 \Delta \psi = \frac{\Delta s_R - \Delta s_L}{L}
 $$
 
-Trong mỗi chu kỳ ngắn, quỹ đạo xe xấp xỉ một cung tròn. Để giảm sai số rời rạc hóa, ta chiếu quãng đường $\Delta s$ theo hướng ở **giữa** chu kỳ (phương pháp điểm giữa — midpoint) thay vì hướng ở đầu chu kỳ:
+Trong mỗi chu kỳ ngắn, quỹ đạo xe xấp xỉ một cung tròn. Để giảm sai số rời rạc hóa, ta chiếu quãng đường $$\Delta s$$ theo hướng ở **giữa** chu kỳ (phương pháp điểm giữa — midpoint) thay vì hướng ở đầu chu kỳ:
 
 $$
 x \leftarrow x + \Delta s \cos\left(\psi + \frac{\Delta\psi}{2}\right)
@@ -157,15 +157,15 @@ $$
 \psi \leftarrow \psi + \Delta\psi
 $$
 
-Nếu chỉ dùng góc $\psi$ đầu chu kỳ, mỗi đoạn quay sẽ bị trễ pha nửa bước. Khi đi thẳng ($\Delta\psi = 0$) hai cách cho kết quả giống nhau; khi xoay tại chỗ ($\Delta s = 0$) tọa độ $x, y$ đứng yên và chỉ góc $\psi$ thay đổi.
+Nếu chỉ dùng góc $$\psi$$ đầu chu kỳ, mỗi đoạn quay sẽ bị trễ pha nửa bước. Khi đi thẳng ($$\Delta\psi = 0$$) hai cách cho kết quả giống nhau; khi xoay tại chỗ ($$\Delta s = 0$$) tọa độ $$x, y$$ đứng yên và chỉ góc $$\psi$$ thay đổi.
 
-Xét ví dụ chuẩn với $r = 0{,}033$ m, $L = 0{,}16$ m và $N = 1440$ xung/vòng. Mỗi xung tương ứng quãng đường:
+Xét ví dụ chuẩn với $$r = 0{,}033$$ m, $$L = 0{,}16$$ m và $$N = 1440$$ xung/vòng. Mỗi xung tương ứng quãng đường:
 
 $$
 \frac{2\pi \cdot 0{,}033}{1440} \approx 1{,}440 \times 10^{-4}~\mathrm{m}
 $$
 
-Để đi thẳng 1 m, mỗi bánh quay khoảng 6945 xung cùng chiều. Để xoay trái tại chỗ một góc $\pi/2$, mỗi bánh đi cung dài $(L/2)\cdot(\pi/2)$, tương ứng khoảng 873 xung (bánh phải dương, bánh trái âm). Nếu robot đi thẳng 1 m, xoay trái $\pi/2$ rồi đi tiếp 0,5 m, tư thế cuối sẽ rất gần $(1{,}00~\mathrm{m},\ 0{,}50~\mathrm{m},\ \pi/2)$ (sai lệch dưới 1 mm chỉ do làm tròn số xung nguyên).
+Để đi thẳng 1 m, mỗi bánh quay khoảng 6945 xung cùng chiều. Để xoay trái tại chỗ một góc $$\pi/2$$, mỗi bánh đi cung dài $$(L/2)\cdot(\pi/2)$$, tương ứng khoảng 873 xung (bánh phải dương, bánh trái âm). Nếu robot đi thẳng 1 m, xoay trái $$\pi/2$$ rồi đi tiếp 0,5 m, tư thế cuối sẽ rất gần $$(1{,}00~\mathrm{m},\ 0{,}50~\mathrm{m},\ \pi/2)$$ (sai lệch dưới 1 mm chỉ do làm tròn số xung nguyên).
 
 ![Đường odometry: thẳng, quay trái, thẳng]({{ site.imgurl }}/generated/ch08_odom_path.png)
 
@@ -204,9 +204,9 @@ assert abs(psi - math.pi / 2) < 0.02
 print(round(x, 4), round(y, 4), round(psi, 4))
 ```
 
-Kết quả in ra phải xấp xỉ `1.0 0.5 1.5708`. Nếu giá trị $y$ bị âm, bạn đã đảo nhầm bánh trái và bánh phải khi quay.
+Kết quả in ra phải xấp xỉ `1.0 0.5 1.5708`. Nếu giá trị $$y$$ bị âm, bạn đã đảo nhầm bánh trái và bánh phải khi quay.
 
-Hàm trên chính là phần lõi tạo nên thông điệp `nav_msgs/Odometry` sau này: $x, y$ và góc yaw (chuyển sang quaternion theo Bài 08-00) điền vào trường tư thế, còn $\Delta s / \Delta t$ và $\Delta\psi / \Delta t$ điền vào trường vận tốc — tuyệt đối không ghi trực tiếp số xung thô vào `linear.x`.
+Hàm trên chính là phần lõi tạo nên thông điệp `nav_msgs/Odometry` sau này: $$x, y$$ và góc yaw (chuyển sang quaternion theo Bài 08-00) điền vào trường tư thế, còn $$\Delta s / \Delta t$$ và $$\Delta\psi / \Delta t$$ điền vào trường vận tốc — tuyệt đối không ghi trực tiếp số xung thô vào `linear.x`.
 
 ### Giải thích: Tính tay quỹ đạo Odometry sau 2 bước thời gian $$\Delta t = 0{,}5\text{ s}$$
 
@@ -261,7 +261,7 @@ Bài này không cần mua thêm linh kiện điện tử; một thước dây 3
 ## Video tham khảo
 
 - **Xem trước:** [Differential Drive & Odometry Explained: How It Works](https://www.youtube.com/watch?v=2QE3LG5h2tw) — Netizen Robotics, tiếng Anh. Chuyển đổi từ vận tốc hai bánh sang vận tốc tiến và vận tốc góc — đúng cặp phương trình trong bài.
-- [Modern Robotics, Chapter 13.4:  Odometry](https://www.youtube.com/watch?v=eQ9E0Zvp9jw) — Northwestern Robotics, tiếng Anh. Tích phân từng bước từ số đo bánh xe thành tư thế $(x, y, \psi)$.
+- [Modern Robotics, Chapter 13.4:  Odometry](https://www.youtube.com/watch?v=eQ9E0Zvp9jw) — Northwestern Robotics, tiếng Anh. Tích phân từng bước từ số đo bánh xe thành tư thế $$(x, y, \psi)$$.
 
 ## Bài tập
 

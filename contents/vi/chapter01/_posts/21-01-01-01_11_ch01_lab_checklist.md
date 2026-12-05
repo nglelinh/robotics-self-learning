@@ -67,13 +67,13 @@ Khi có cổng chưa đạt, hướng xử lý rất gọn: mở lại đúng b�
 
 ## Bảy cổng kiểm tra đầu ra
 
-**1. Phép tính điện trở LED ở 3,3 V.** Trình bày đầy đủ phép tính chọn điện trở cho đèn LED báo trạng thái nối vào chân GPIO, ghi rõ điện áp thuận $V_F$ sử dụng (với LED đỏ, có thể lấy $$V_F = 2{,}0\,\mathrm{V}$$ nếu chưa đo ở bài 10). Ví dụ với điện trở 220 Ω:
+**1. Phép tính điện trở LED ở 3,3 V.** Trình bày đầy đủ phép tính chọn điện trở cho đèn LED báo trạng thái nối vào chân GPIO, ghi rõ điện áp thuận $$V_F$$ sử dụng (với LED đỏ, có thể lấy $$V_F = 2{,}0\,\mathrm{V}$$ nếu chưa đo ở bài 10). Ví dụ với điện trở 220 Ω:
 
 $$
 I = \frac{3{,}3 - 2{,}0}{220} = \frac{1{,}3}{220} \approx 5{,}9\,\mathrm{mA}
 $$
 
-*Tiêu chí đạt:* Có đủ công thức, bước thay số, kết quả kèm đơn vị mA, và nhận xét dòng này nằm trong dải an toàn 5–10 mA cho LED nhỏ và GPIO 3,3 V (tốt nhất dùng đúng $V_F$ đã đo ở bài 10). Lấy thẳng 3,3 V chia cho điện trở mà bỏ quên $V_F$ sẽ bị tính là trượt. Với LED xanh có $V_F$ cao, kết quả dòng quá nhỏ chỉ đạt nếu bạn nhận xét đèn sẽ mờ và đề xuất đổi màu LED hoặc giảm điện trở phù hợp.
+*Tiêu chí đạt:* Có đủ công thức, bước thay số, kết quả kèm đơn vị mA, và nhận xét dòng này nằm trong dải an toàn 5–10 mA cho LED nhỏ và GPIO 3,3 V (tốt nhất dùng đúng $$V_F$$ đã đo ở bài 10). Lấy thẳng 3,3 V chia cho điện trở mà bỏ quên $$V_F$$ sẽ bị tính là trượt. Với LED xanh có $$V_F$$ cao, kết quả dòng quá nhỏ chỉ đạt nếu bạn nhận xét đèn sẽ mờ và đề xuất đổi màu LED hoặc giảm điện trở phù hợp.
 
 **2. Sơ đồ thanh nguồn breadboard.** Ảnh chụp hoặc bản vẽ từ bài 10 thể hiện rõ nút năm lỗ, rãnh giữa cách điện và tình trạng từng thanh nguồn (liền mạch hay bị ngắt đôi ở giữa). *Tiêu chí đạt:* Người khác chỉ cần nhìn bản vẽ này vẫn cắm đúng nút bạn định; ảnh chụp breadboard trống không có chú thích sẽ trượt.
 
@@ -139,7 +139,7 @@ Mỗi tình huống dưới đây là một trích đoạn sổ lab chưa đạt
 <details markdown="1">
 <summary>Gợi ý đáp án</summary>
 
-1. Cổng 1 trượt do bỏ quên điện áp thuận $V_F$ của LED nên 18 mA không phải dòng thực tế. Sửa lại thành $$I = (3{,}3 - V_F) / 180$$ có nêu rõ $V_F$ (ví dụ với $$V_F = 2{,}0\,\mathrm{V}$$ thì dòng khoảng $$7{,}2\,\mathrm{mA}$$).
+1. Cổng 1 trượt do bỏ quên điện áp thuận $$V_F$$ của LED nên 18 mA không phải dòng thực tế. Sửa lại thành $$I = (3{,}3 - V_F) / 180$$ có nêu rõ $$V_F$$ (ví dụ với $$V_F = 2{,}0\,\mathrm{V}$$ thì dòng khoảng $$7{,}2\,\mathrm{mA}$$).
 2. Cổng 3 trượt vì mới ghi trị số danh định mà thiếu toàn bộ 5 con số đo thực tế bằng đồng hồ ngoài mạch (và nhận xét dung sai).
 3. Cổng 4 trượt vì tiếng kêu bíp thuộc thang thông mạch chứ không phải thang đo diode. Cần đo lại ở thang diode để ghi điện áp thuận và xác định rõ chân anode.
 4. Cổng 5 trượt. Cần ghi rõ tên chip là `TB6612` hoặc `DRV8833` kèm tên chân tương ứng, bởi "cầu H" và "như video" không phân biệt được chân `STBY` hay `nSLEEP`.

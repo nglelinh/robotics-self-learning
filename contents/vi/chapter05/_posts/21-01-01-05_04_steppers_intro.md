@@ -11,7 +11,7 @@ lesson_type: required
 draft: false
 ---
 
-Động cơ bước (stepper) di chuyển theo từng nấc góc rời rạc theo số xung bạn cấp. Bài này trình bày về động cơ bước hybrid $1{,}8^\circ$, tác dụng thực sự của chế độ vi bước (microstep), cách tính và chỉnh điện áp tham chiếu giới hạn dòng trên mạch lái kiểu A4988 mà không vặn biến trở theo cảm tính, cũng như lý do hệ dẫn động của Capstone A vẫn dùng động cơ DC kết hợp encoder.
+Động cơ bước (stepper) di chuyển theo từng nấc góc rời rạc theo số xung bạn cấp. Bài này trình bày về động cơ bước hybrid $$1{,}8^\circ$$, tác dụng thực sự của chế độ vi bước (microstep), cách tính và chỉnh điện áp tham chiếu giới hạn dòng trên mạch lái kiểu A4988 mà không vặn biến trở theo cảm tính, cũng như lý do hệ dẫn động của Capstone A vẫn dùng động cơ DC kết hợp encoder.
 
 Nếu bạn từng đứng ngắm một chiếc máy in 3D vẽ từng đường nhựa mảnh như sợi tóc lặp đi lặp lại chính xác đến phần trăm milimet mà *không hề có một cái encoder nào trên trục động cơ*, bạn đã chứng kiến sức mạnh của **động cơ bước (stepper motor)**. Thay vì quay liên tục như động cơ DC, động cơ bước chia một vòng quay thành hàng trăm nấc từ trường rời rạc; mỗi khi bộ điều khiển gửi một xung `STEP`, roto nhảy chính xác thêm đúng một bước góc — biến chuyển động cơ khí thành một bài toán đếm xung số hóa thuần túy!
 
@@ -43,7 +43,7 @@ Xét động cơ NEMA 17 chuẩn (**$$1{,}8^\circ/\text{bước}$$**, tức **20
 
 ## Mục tiêu học
 
-Sau bài này, bạn quy đổi được góc bước đầy $1{,}8^\circ$ thành 200 bước mỗi vòng và tính được số bước trên trục ra sau hộp giảm tốc. Bạn hiểu vi bước (1/2, 1/4, 1/16) giúp chuyển động mượt hơn nhưng không làm tăng mô-men giữ của động cơ. Bạn tính được điện áp tham chiếu $$V_{ref}$$ cho mạch A4988 khi điện trở cảm biến dòng là $$0.068~\Omega$$ và biết điều chỉnh công thức khi bo mạch clone dùng $$0.1~\Omega$$. Bạn cũng nhận diện được kiểu lỗi đặc trưng của điều khiển vòng hở: mất bước dưới tải xảy ra âm thầm mà không báo lỗi.
+Sau bài này, bạn quy đổi được góc bước đầy $$1{,}8^\circ$$ thành 200 bước mỗi vòng và tính được số bước trên trục ra sau hộp giảm tốc. Bạn hiểu vi bước (1/2, 1/4, 1/16) giúp chuyển động mượt hơn nhưng không làm tăng mô-men giữ của động cơ. Bạn tính được điện áp tham chiếu $$V_{ref}$$ cho mạch A4988 khi điện trở cảm biến dòng là $$0.068~\Omega$$ và biết điều chỉnh công thức khi bo mạch clone dùng $$0.1~\Omega$$. Bạn cũng nhận diện được kiểu lỗi đặc trưng của điều khiển vòng hở: mất bước dưới tải xảy ra âm thầm mà không báo lỗi.
 
 ## Kiến thức cần có
 
@@ -55,7 +55,7 @@ Hệ bánh xe của Capstone A dùng động cơ DC kèm encoder để khép vò
 
 ## Bước đầy, vi bước và hiện tượng mất bước
 
-Một động cơ bước hybrid phổ biến có góc bước đầy $1{,}8^\circ$, tương ứng:
+Một động cơ bước hybrid phổ biến có góc bước đầy $$1{,}8^\circ$$, tương ứng:
 
 $$
 \frac{360^\circ}{1.8^\circ} = 200
@@ -128,7 +128,7 @@ Không rút dây cuộn động cơ khi driver đang có nguồn. Chỉnh xong g
 1. Nếu không có phần cứng: vẽ/đánh dấu vị trí biến trở và các chân `MS` từ ảnh sản phẩm, tính $$V_{ref}$$ cho 1,0 A với $$0.068~\Omega$$ (0,54 V) và bản clone $$0.1~\Omega$$ (0,80 V). Hoàn thành đến đây là đủ.
 2. Nếu có phần cứng: đọc trị số điện trở cảm biến dòng in trên bo mạch và ghi lại $$R_{sense}$$.
 3. Xác định đúng hai cặp dây cuộn bằng đồng hồ (cùng một cuộn có điện trở vài ohm, hai cuộn khác nhau hở mạch), đấu dây khi đã ngắt điện, sau đó cấp nguồn theo hướng dẫn và đo/chỉnh $$V_{ref}$$.
-4. Cấu hình chế độ bước đầy, dán cờ giấy lên trục, xuất chậm 200 xung và xác nhận trục NEMA17 $1{,}8^\circ$ quay đúng một vòng (lưu ý 28BYJ-48 có hộp số nên sẽ không ra 200 bước).
+4. Cấu hình chế độ bước đầy, dán cờ giấy lên trục, xuất chậm 200 xung và xác nhận trục NEMA17 $$1{,}8^\circ$$ quay đúng một vòng (lưu ý 28BYJ-48 có hộp số nên sẽ không ra 200 bước).
 5. Giữ nhẹ trục trong lúc chạy chậm để quan sát hiện tượng mất bước (trục lệch vị trí khi chương trình kết thúc mà không báo lỗi), rồi thả tay ra trước khi mạch nóng.
 
 ### Kết quả mong đợi
@@ -161,7 +161,7 @@ Bạn có thể hoàn thành bài này mà không cần mua thêm linh kiện. N
 
 ## Bài tập
 
-1. Một động cơ bước $1{,}8^\circ$ cần bao nhiêu bước đầy cho một vòng quay? Ở chế độ vi bước 1/16, con số đó là bao nhiêu?
+1. Một động cơ bước $$1{,}8^\circ$$ cần bao nhiêu bước đầy cho một vòng quay? Ở chế độ vi bước 1/16, con số đó là bao nhiêu?
 2. Với bo A4988 có $$R_{sense} = 0.068~\Omega$$ và điện áp đo được $$V_{ref} = 0.30~\mathrm{V}$$, giới hạn dòng đang đặt là bao nhiêu?
 3. Với bo clone dùng $$R_{sense} = 0.1~\Omega$$, cần đặt $$V_{ref}$$ bao nhiêu để giới hạn dòng ở 0,8 A?
 4. Một cánh tay chạy xong chương trình 400 bước nhưng đầu cánh vẫn thiếu so với vạch đích và phần mềm không báo lỗi. Hiện tượng vật lý nào đã xảy ra?

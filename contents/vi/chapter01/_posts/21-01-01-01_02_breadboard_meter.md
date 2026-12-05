@@ -96,7 +96,7 @@ Giả sử bạn nối nguồn từ củ sạc USB vào nửa bên trái của t
 
 Khi đo giữa thanh đỏ trái và thanh xanh trái, đồng hồ hiển thị 5,08 V — mức điện áp bình thường của củ sạc tốt. Giữ nguyên que đen ở thanh xanh trái và di chuyển que đỏ sang nửa phải của thanh đỏ (qua khe ngắt trên vạch in), màn hình chỉ hiện 0,02 V. Đây không phải sụt áp nhỏ trên dây mà là hở mạch. Bạn rút củ sạc để cắt hoàn toàn nguồn, chuyển đồng hồ sang thang thông mạch và đo dọc thanh đỏ qua khe giữa thì thấy im lặng. Sau khi cắm thêm một dây nối cầu qua khe giữa thanh đỏ và một dây qua khe giữa thanh xanh rồi cấp nguồn lại, nửa phải thanh đỏ đo được 5,07 V.
 
-Lý do tuyệt đối không kẹp lỗ đo dòng ngang củ sạc có thể thấy qua phép ước tính với điện trở shunt 10 A cỡ $0{,}01\ \Omega$:
+Lý do tuyệt đối không kẹp lỗ đo dòng ngang củ sạc có thể thấy qua phép ước tính với điện trở shunt 10 A cỡ $$0{,}01\ \Omega$$:
 
 $$
 I \approx \frac{5}{0.01} = 500\ \mathrm{A}

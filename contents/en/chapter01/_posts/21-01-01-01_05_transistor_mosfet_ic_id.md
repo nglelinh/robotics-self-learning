@@ -19,7 +19,7 @@ This lesson teaches you to recognize BJTs, logic-level MOSFETs, linear vs. switc
 
 ## Learning objectives
 
-By the end of this lesson you will be able to refuse a pinout that was guessed from the package shape. A TO-92 or a TO-220 can be a 2N2222, a BC547, a 2N3904, an AMS1117, a 7805, or a small MOSFET, and only the printing knows which. You will number a DIP from the dot or notch, counterclockwise. You will explain why a MOSFET gate is not a current-driven base, and why $V_{GS(th)}$ is not the voltage at which a motor switch is fully on. You will compare a 2N2222 used as a lamp switch with the TB6612 the robot actually needs, and you will say why 12 V must not be poured into an ESP32 5 V pin in the hope that the onboard regulator will cope.
+By the end of this lesson you will be able to refuse a pinout that was guessed from the package shape. A TO-92 or a TO-220 can be a 2N2222, a BC547, a 2N3904, an AMS1117, a 7805, or a small MOSFET, and only the printing knows which. You will number a DIP from the dot or notch, counterclockwise. You will explain why a MOSFET gate is not a current-driven base, and why $$V_{GS(th)}$$ is not the voltage at which a motor switch is fully on. You will compare a 2N2222 used as a lamp switch with the TB6612 the robot actually needs, and you will say why 12 V must not be poured into an ESP32 5 V pin in the hope that the onboard regulator will cope.
 
 ## Prerequisites
 
@@ -51,13 +51,13 @@ Read the printing on the flat face, then open that exact datasheet. If the marki
 
 A dual-inline package is numbered from the notch or the dot. Notch at the top, pin 1 is upper left. Numbers run down the left side, then up the right side: counterclockwise as you look at the top. The same rule matters when a level-shifter chip straddles the breadboard trench.
 
-## Bipolar switch, MOSFET, and the number $V_{GS(th)}$ is not
+## Bipolar switch, MOSFET, and the number $$V_{GS(th)}$$ is not
 
 An NPN used as a switch wants base current, often on the order of a tenth of the collector current, through a resistor from the GPIO. For a 150 mA load that is already about 15 mA, most of a cautious GPIO budget. For an 800 mA stall the same rule wants about 80 mA, which a GPIO does not have, and the 2N2222's own rating is then the next limit. When the switch opens, motor current does not stop instantly. It needs a flyback diode, band toward the motor supply, or the spike lands on the collector.
 
-A MOSFET gate is different. In normal switching you do not push a continuous gate current. You charge the gate up to a voltage, and the channel's resistance is set by how far that voltage sits above the source. $V_{GS(th)}$, the threshold, is the gate voltage where the manufacturer measured a tiny test current, often a quarter of a milliamp. It is the start of conduction, not a promise of low $R_{DS(on)}$. A datasheet might list threshold anywhere from about 2 V to 4 V and then specify $R_{DS(on)}$ only at $V_{GS} = 4.5\ \mathrm{V}$ or $10\ \mathrm{V}$. Drive the gate at "just threshold" and the FET stays in its linear region: it drops volts, it gets hot, and the motor is slow.
+A MOSFET gate is different. In normal switching you do not push a continuous gate current. You charge the gate up to a voltage, and the channel's resistance is set by how far that voltage sits above the source. $$V_{GS(th)}$$, the threshold, is the gate voltage where the manufacturer measured a tiny test current, often a quarter of a milliamp. It is the start of conduction, not a promise of low $$R_{DS(on)}$$. A datasheet might list threshold anywhere from about 2 V to 4 V and then specify $$R_{DS(on)}$$ only at $$V_{GS} = 4.5\ \mathrm{V}$$ or $$10\ \mathrm{V}$$. Drive the gate at "just threshold" and the FET stays in its linear region: it drops volts, it gets hot, and the motor is slow.
 
-A logic-level MOSFET is one whose low on-resistance is specified at a logic-sized $V_{GS}$, sometimes 4.5 V and sometimes 2.5 V. Even a good one, used as a low-side switch for a single TT motor, still needs a flyback diode. Two motors, two directions, and PWM are why the cart uses a TB6612 instead of a transistor you identified today. The driver is still a set of MOSFETs. You are just not hand-wiring their gates on a breadboard for the capstone.
+A logic-level MOSFET is one whose low on-resistance is specified at a logic-sized $$V_{GS}$$, sometimes 4.5 V and sometimes 2.5 V. Even a good one, used as a low-side switch for a single TT motor, still needs a flyback diode. Two motors, two directions, and PWM are why the cart uses a TB6612 instead of a transistor you identified today. The driver is still a set of MOSFETs. You are just not hand-wiring their gates on a breadboard for the capstone.
 
 ## Regulators, and the watt you throw away
 
@@ -103,7 +103,7 @@ You should end with a labeled list, not with a motor that spins. A successful di
 | Two TO-92 parts, one pinout assumed for both | Different markings, or 2N2222 versus P2N2222 | Read the print. Open that datasheet. Do not copy the first pin order. |
 | Diode test shows a short both ways on every pin | Part damaged, or probes on a soldered circuit that is not empty | Lift the part. If it is still a short, discard it. |
 | Regulator gets hot on 12 V into a 5 V pin | Linear drop times board current, and 12 V on a USB-named rail | Remove 12 V. Power the board from USB. Motor pack goes to VM only. |
-| MOSFET barely warm at the gate, motor slow and FET hot | Gate held near $V_{GS(th)}$, channel not fully on | This is why the capstone uses a TB6612, not a threshold-biased FET. |
+| MOSFET barely warm at the gate, motor slow and FET hot | Gate held near $$V_{GS(th)}$$, channel not fully on | This is why the capstone uses a TB6612, not a threshold-biased FET. |
 
 Safety: no motor supply in this lab, no 12 V experiments, diode mode only on loose parts. A TO-220 tab on a regulator can be electrically live and hot on a finished board; do not grab it to see if the robot is working.
 
@@ -136,7 +136,7 @@ Before choosing between an LDO and a buck converter — or checking if a MOSFET 
 ## Exercises
 
 1. A DIP has a notch. Looking down, where is pin 1, and which way do the numbers run?
-2. A MOSFET datasheet lists $V_{GS(th)}$ from 2 V to 4 V at $250\ \mu\mathrm{A}$, and $R_{DS(on)}$ only at $V_{GS} = 10\ \mathrm{V}$. Why is "the threshold is 2 V, and my GPIO is 3.3 V" not a motor-drive design?
+2. A MOSFET datasheet lists $$V_{GS(th)}$$ from 2 V to 4 V at $$250\ \mu\mathrm{A}$$, and $$R_{DS(on)}$$ only at $$V_{GS} = 10\ \mathrm{V}$$. Why is "the threshold is 2 V, and my GPIO is 3.3 V" not a motor-drive design?
 3. Compute the heat in a 7805 that drops 12 V to 5 V at 300 mA. Would you bolt that tab to something?
 4. A 2N2222 is proposed as the low-side switch for one TT motor at 0.8 A stall, with base current "a tenth of collector current" from a GPIO. Estimate the base current and say what else the motor still needs when the transistor turns off.
 5. Why is an unmarked TO-92 a worse spare than no spare at all for the ESP32's 3.3 V regulator?

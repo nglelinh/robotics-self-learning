@@ -161,7 +161,7 @@ Giá bán có thể thay đổi theo thời điểm.
 ### Gợi ý đáp án
 
 1. $$\theta_{\text{out}} = \frac{3}{90} \times 360^\circ = 12^\circ$$.
-2. Sai số tương đối $$|12 - 22.5|/22.5 \approx 47\%$$, vượt xa ngưỡng 10%. Cần kiểm tra lại: đã xoay đúng 3 vòng trục vào chưa, nhãn trên vỏ có thực sự là 1:48 không, và có tầng đai hoặc tầng giảm tốc nào bị bỏ sót hoặc tính nhầm hay không.
+2. Sai số tương đối $$\vert12 - 22.5\vert/22.5 \approx 47\%$$, vượt xa ngưỡng 10%. Cần kiểm tra lại: đã xoay đúng 3 vòng trục vào chưa, nhãn trên vỏ có thực sự là 1:48 không, và có tầng đai hoặc tầng giảm tốc nào bị bỏ sót hoặc tính nhầm hay không.
 3. $$i = 40/20 = 2$$ (bánh trung gian đơn không đổi tỉ số). Có hai cặp ăn khớp ngoài nên chiều quay đảo hai lần, đầu ra quay cùng chiều bánh dẫn.
 4. $$i = 48 \times (40/20) = 96$$. Sau 3 vòng động cơ, góc quay bánh xe là $$\theta_{\text{out}} = \frac{3}{96} \times 360^\circ = 11.25^\circ$$.
 5. Bảy mục: ốc chặt; vít cố định trục trên mặt vát; bánh không cọ khung; caster xoay trơn và có khoảng đuôi; dây có vòng dự phòng và mối hàn không chịu uốn; pin không trượt; lực cản xoay tay hai động cơ tương đương. Hai mục nên đánh dấu sao là vít cố định trục và bánh cọ khung, vì cả hai đều làm encoder đếm xung khác với chuyển động thực trên sàn.

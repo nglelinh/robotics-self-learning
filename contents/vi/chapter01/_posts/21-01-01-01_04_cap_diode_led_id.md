@@ -17,7 +17,7 @@ Sau bài học này, bạn sẽ nhận biết được vạch đánh dấu chân
 
 ## Cần có gì trước
 
-Bạn đã vận dụng được định luật Ohm $V = IR$, biết chọn điện trở hạn dòng cho LED đỏ trên nguồn 3,3 V, và nắm quy tắc chỉ sử dụng thang đo diode trên linh kiện đã ngắt nguồn (que đỏ nằm ở lỗ V/Ω, không ở lỗ đo dòng). Nếu chưa có bộ kit trên tay, các hình minh họa trong bài vẫn đủ để học cách nhận diện cực tính; phần thực hành chỉ dùng phép thử diode không cấp nguồn.
+Bạn đã vận dụng được định luật Ohm $$V = IR$$, biết chọn điện trở hạn dòng cho LED đỏ trên nguồn 3,3 V, và nắm quy tắc chỉ sử dụng thang đo diode trên linh kiện đã ngắt nguồn (que đỏ nằm ở lỗ V/Ω, không ở lỗ đo dòng). Nếu chưa có bộ kit trên tay, các hình minh họa trong bài vẫn đủ để học cách nhận diện cực tính; phần thực hành chỉ dùng phép thử diode không cấp nguồn.
 
 ---
 
@@ -85,13 +85,13 @@ $$
 E = \frac{1}{2} C V^2
 $$
 
-Với $C = 100\ \mu\mathrm{F} = 100 \times 10^{-6}\ \mathrm{F}$ ở điện áp pin danh định 7,4 V:
+Với $$C = 100\ \mu\mathrm{F} = 100 \times 10^{-6}\ \mathrm{F}$$ ở điện áp pin danh định 7,4 V:
 
 $$
 E = \frac{1}{2} \times 100 \times 10^{-6} \times (7.4)^2 \approx 0.0027\ \mathrm{J}
 $$
 
-Một động cơ TT kẹt trục rút khoảng 0,8 A ở 7,4 V tiêu thụ công suất xấp xỉ 6 W. Thời gian tụ 100 µF duy trì nổi công suất đó chỉ khoảng $0{,}0027 / 6 \approx 0{,}5\ \mathrm{ms}$. Nửa mili giây năng lượng này rất có ích để bù sườn xung PWM và giảm ảnh hưởng điện cảm của dây pin dài, nhưng hoàn toàn không thể thay thế nguồn pin nuôi bánh xe — đặc biệt khi có hai động cơ chạy song song. Hãy đặt tụ 100 µF ngang chân VM và GND (vạch âm về GND) đi kèm một bộ pin thật cho TB6612, không lấy nguồn từ chân 3V3 của Pico hay ESP32.
+Một động cơ TT kẹt trục rút khoảng 0,8 A ở 7,4 V tiêu thụ công suất xấp xỉ 6 W. Thời gian tụ 100 µF duy trì nổi công suất đó chỉ khoảng $$0{,}0027 / 6 \approx 0{,}5\ \mathrm{ms}$$. Nửa mili giây năng lượng này rất có ích để bù sườn xung PWM và giảm ảnh hưởng điện cảm của dây pin dài, nhưng hoàn toàn không thể thay thế nguồn pin nuôi bánh xe — đặc biệt khi có hai động cơ chạy song song. Hãy đặt tụ 100 µF ngang chân VM và GND (vạch âm về GND) đi kèm một bộ pin thật cho TB6612, không lấy nguồn từ chân 3V3 của Pico hay ESP32.
 
 ## Diode và LED
 
@@ -113,7 +113,7 @@ Với diode 1N4007, đặt que đỏ vào đầu không vạch (anot) và que đ
 
 Với LED đỏ, ở chiều thuận màn hình hiển thị khoảng 1,8 V và LED hơi phát sáng; đảo ngược hai que thì báo `OL`. Chân đang chạm que đỏ tại thời điểm đọc được 1,8 V chính là **anot**. Nếu kết quả này trái với độ dài chân ban đầu, hãy tin đồng hồ và đánh dấu lại chân anot bằng bút trước khi cắt chân.
 
-Tóm lại, LED luôn cần điện trở nối tiếp vì điện áp rơi trên nó gần như cố định trong khi dòng tăng rất nhanh; còn tụ điện có điện áp thay đổi theo điện tích nên ta đánh giá bằng công thức năng lượng $E = \tfrac{1}{2}CV^2$.
+Tóm lại, LED luôn cần điện trở nối tiếp vì điện áp rơi trên nó gần như cố định trong khi dòng tăng rất nhanh; còn tụ điện có điện áp thay đổi theo điện tích nên ta đánh giá bằng công thức năng lượng $$E = \tfrac{1}{2}CV^2$$.
 
 ## Thực hành
 
@@ -121,7 +121,7 @@ Bài lab này thực hiện hoàn toàn ở trạng thái **không cấp nguồn
 
 1. Chuẩn bị một tụ hóa nhôm, một tụ gốm ghi `104` (nếu có), một diode có vạch (như 1N4007) và một đèn LED. Rút toàn bộ pin và cáp USB khỏi bàn.
 2. Quan sát tụ hóa: xác định vạch chân âm và đọc điện áp định mức trên vỏ. Ghi chú rõ nếu định mức dưới 16 V thì không dùng được cho pin 2S (8,4 V).
-3. Với tụ gốm ghi `104`, tự tính $10 \times 10^4\ \mathrm{pF} = 100\ \mathrm{nF}$ ra giấy trước khi đối chiếu.
+3. Với tụ gốm ghi `104`, tự tính $$10 \times 10^4\ \mathrm{pF} = 100\ \mathrm{nF}$$ ra giấy trước khi đối chiếu.
 4. Chuyển đồng hồ sang thang đo diode (que đen ở COM, que đỏ ở V/Ω). Đo 1N4007 theo cả hai chiều, ghi lại chiều cho giá trị ~0,5–0,7 V và xác nhận que đen lúc đó đang đặt ở đầu có vạch.
 5. Đo LED theo cả hai chiều, ghi lại điện áp thuận và xác định chân anot ở que đỏ; so sánh với độ dài chân và mặt vát nhựa rồi ghi chú nếu có điểm không khớp.
 
@@ -146,7 +146,7 @@ Nếu tụ hóa nhôm bị cấp điện ngược cực trên đường nguồn 
 ## Bài tập
 
 1. Quy đổi hai mã tụ gốm `104` và `223` sang đơn vị nanofarad (nF).
-2. Một tụ 100 µF được nạp đến 7,4 V. Hãy tính năng lượng tích trữ $E$ và ước lượng thời gian $E/P$ mà tụ có thể duy trì cho một tải động cơ kẹt công suất 6 W.
+2. Một tụ 100 µF được nạp đến 7,4 V. Hãy tính năng lượng tích trữ $$E$$ và ước lượng thời gian $$E/P$$ mà tụ có thể duy trì cho một tải động cơ kẹt công suất 6 W.
 3. Ở thang đo diode, đồng hồ hiển thị 0,58 V trên 1N4007 khi que đen đặt ở đầu có vạch và `OL` khi đảo que. Đầu nào là catot, và que nào đang đặt ở anot lúc đọc được 0,58 V?
 4. Giả sử một túi LED bị cắt ngắn hai chân bằng nhau. Hãy mô tả cách tìm chân anot không cần cấp nguồn ngoài, và nêu thao tác cần tránh khi muốn "thử cho sáng rõ hơn".
 5. Một bạn mắc tụ hóa 100 µF đúng cực ngang chân 3V3 và GND của ESP32 rồi đấu hai động cơ TT trực tiếp vào chân 3V3 với suy nghĩ "tụ sẽ gánh giúp dòng kẹt". Lập luận năng lượng này sai ở đâu, và chân VM của TB6612 phải đấu vào nguồn nào?

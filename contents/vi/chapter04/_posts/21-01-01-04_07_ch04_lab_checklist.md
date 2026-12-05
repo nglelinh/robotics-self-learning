@@ -51,7 +51,7 @@ Bạn tự đánh giá sổ thực hành Chương 04 theo tiêu chí đạt/trư
 
 ## Kiến thức cần có
 
-Bài này tổng hợp kết quả từ Bài 04-01 đến 04-06 trong `lab-notes.md` cùng phiếu nhận diện Bài 04-02 và các con số kiểm chuẩn đã tính: $$N$$ và $$r = 0{,}0325~\mathrm{m}$$ (với bánh ví dụ), bước lọc bổ trợ $9{,}889^\circ$, xung Echo 5,8 ms tương ứng 99,5 cm, cầu chia áp 3,33 V và băng thông camera 147 Mbit/s. Chương 05 sẽ bắt đầu đấu động cơ và mạch cầu H nên mọi sai sót về điện áp hay hệ số đếm cần được xử lý dứt điểm tại đây.
+Bài này tổng hợp kết quả từ Bài 04-01 đến 04-06 trong `lab-notes.md` cùng phiếu nhận diện Bài 04-02 và các con số kiểm chuẩn đã tính: $$N$$ và $$r = 0{,}0325~\mathrm{m}$$ (với bánh ví dụ), bước lọc bổ trợ $$9{,}889^\circ$$, xung Echo 5,8 ms tương ứng 99,5 cm, cầu chia áp 3,33 V và băng thông camera 147 Mbit/s. Chương 05 sẽ bắt đầu đấu động cơ và mạch cầu H nên mọi sai sót về điện áp hay hệ số đếm cần được xử lý dứt điểm tại đây.
 
 ## Vì sao bài này quan trọng với Capstone A và ROS
 
@@ -119,7 +119,7 @@ Phân tích các lỗi: mục I2C thiếu cả địa chỉ lẫn ảnh; mục E
 
 ## Cần khắc phục gì trước khi sang Chương 05
 
-Chương 05 sẽ bổ sung nguồn động cơ và mạch cầu H có dòng tải lớn. Trước khi chốt Chương 04, cần bảo đảm: lắp cầu chia áp 1 kΩ / 2 kΩ (~3,33 V) cho chân `ECHO` hoặc tháo dây `ECHO` ra; cập nhật $$N$$ theo kết quả quay tay và tính lại mét trên mỗi xung; quy đổi dữ liệu IMU sang g và độ/giây (hoặc dùng ghi chú hoãn có ngày kèm $9{,}889^\circ$ và $30^\circ$); hoàn thiện bảng đo tầm hoặc bản dry-run; sửa lại câu hoãn camera (không dùng ESP32-CAM cho Chương 07); và ghi rõ hai lỗi thực tế đã xử lý.
+Chương 05 sẽ bổ sung nguồn động cơ và mạch cầu H có dòng tải lớn. Trước khi chốt Chương 04, cần bảo đảm: lắp cầu chia áp 1 kΩ / 2 kΩ (~3,33 V) cho chân `ECHO` hoặc tháo dây `ECHO` ra; cập nhật $$N$$ theo kết quả quay tay và tính lại mét trên mỗi xung; quy đổi dữ liệu IMU sang g và độ/giây (hoặc dùng ghi chú hoãn có ngày kèm $$9{,}889^\circ$$ và $$30^\circ$$); hoàn thiện bảng đo tầm hoặc bản dry-run; sửa lại câu hoãn camera (không dùng ESP32-CAM cho Chương 07); và ghi rõ hai lỗi thực tế đã xử lý.
 
 ## Lab
 

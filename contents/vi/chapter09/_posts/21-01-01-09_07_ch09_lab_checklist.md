@@ -48,7 +48,7 @@ Gazebo Harmonic ở chương 10 sẽ khởi chạy trực tiếp trên đồ th�
 
 **Máy tính nhúng (SBC).** Nếu có Raspberry Pi hoặc Jetson: cần có liên kết `/dev/esp32` (hoặc ghi chú kế hoạch hoãn có ngày cụ thể), kết quả `systemctl status` của unit `systemd` và xác nhận hai máy dùng chung `ROS_DOMAIN_ID`. Nếu chưa dùng SBC, ghi rõ "chỉ dùng laptop" là đủ để đạt tiêu chí này.
 
-**Cây tọa độ TF.** Lệnh `ros2 run tf2_ros tf2_echo base_link <frame>` phải in ra phép tịnh tiến theo đơn vị mét. Nếu xuất hiện hai publisher trên cùng một cạnh thì chưa đạt. Nếu bạn chủ động xoay góc yaw $90^\circ$, giá trị quaternion in ra phải xấp xỉ $(0,\ 0,\ 0{,}707,\ 0{,}707)$.
+**Cây tọa độ TF.** Lệnh `ros2 run tf2_ros tf2_echo base_link <frame>` phải in ra phép tịnh tiến theo đơn vị mét. Nếu xuất hiện hai publisher trên cùng một cạnh thì chưa đạt. Nếu bạn chủ động xoay góc yaw $$90^\circ$$, giá trị quaternion in ra phải xấp xỉ $$(0,\ 0,\ 0{,}707,\ 0{,}707)$$.
 
 ### Giải thích: Bộ 4 lệnh kiểm tra nhanh "Sức khỏe ROS 2" trong 60 giây
 
@@ -93,7 +93,7 @@ tf2_echo base_link -> :
 ## Bài tập
 
 1. Tiêu chí nào không đạt nếu các topic vẫn giao tiếp được với nhau nhưng `lsb_release` trả về `jammy`?
-2. Lệnh `tf2_echo` báo $x = 10$ trong khi cảm biến lidar chỉ cách tâm xe 10 cm. Bạn đang nhập sai đơn vị nào?
+2. Lệnh `tf2_echo` báo $$x = 10$$ trong khi cảm biến lidar chỉ cách tâm xe 10 cm. Bạn đang nhập sai đơn vị nào?
 3. Vì sao ghi nhận "chỉ dùng laptop" vẫn được tính là đạt tiêu chí SBC?
 
 ### Gợi ý đáp án

@@ -66,7 +66,7 @@ $$
 
 kèm giải thích rằng duty 7,5% ở 1 kHz chỉ tạo xung 75 µs nên phải dùng `writeMicroseconds(1500)` từ thư viện servo.
 
-- **Kiểm thử vòng kín bang-bang:** nêu rõ ba trường hợp bằng số liệu cụ thể (xa hợp lệ $\rightarrow$ `PWM = 80` tiến, dưới 20 cm $\rightarrow$ `PWM = 0`, timeout hoặc 0 $\rightarrow$ `PWM = 0`) và khẳng định `/cmd_vel` về sau không được ghi đè cú dừng này.
+- **Kiểm thử vòng kín bang-bang:** nêu rõ ba trường hợp bằng số liệu cụ thể (xa hợp lệ $$\rightarrow$$ `PWM = 80` tiến, dưới 20 cm $$\rightarrow$$ `PWM = 0`, timeout hoặc 0 $$\rightarrow$$ `PWM = 0`) và khẳng định `/cmd_vel` về sau không được ghi đè cú dừng này.
 - **Ảnh đấu dây:** ảnh rõ nét để bạn cùng nhóm có thể nhận diện `VM`, dây mass chung và dây tín hiệu PWM.
 - **Hai chế độ lỗi:** ghi hai lỗi thực tế bạn đã gặp hoặc chủ động diễn tập kiểm thử (ví dụ rút dây Echo để kiểm tra dừng an toàn, hoặc tính đối chiếu dòng stall 2,4 A so với giới hạn 0,5 A của USB), không chép nguyên văn danh sách giáo trình.
 
@@ -82,7 +82,7 @@ $$
 P = I^2 R = (1.2)^2 \times 5 = 7.2~\mathrm{W}
 $$
 
-Ước lượng "khoảng 7 W khi stall ở 6 V" là hợp lý; hai động cơ kẹt cùng lúc khoảng 2,4 A, trong khi tổng dòng chạy bình thường ước tính $0{,}2 + 0{,}2 + 0{,}1 = 0{,}5~\mathrm{A}$ nên chọn cầu chì 2 A trên dây dương pin. Dòng servo ghi $$1500/20000 = 0.075$$; dòng bang-bang ghi 180 mm dừng, 900 mm chạy `PWM = 80`, timeout dừng; hai lỗi diễn tập gồm để nổi `STBY` (bánh không quay cho tới khi nối dây) và lỗi ban đầu xử lý timeout nhầm sang nhánh tiến rồi đã sửa. Sổ này đạt đầy đủ tiêu chí.
+Ước lượng "khoảng 7 W khi stall ở 6 V" là hợp lý; hai động cơ kẹt cùng lúc khoảng 2,4 A, trong khi tổng dòng chạy bình thường ước tính $$0{,}2 + 0{,}2 + 0{,}1 = 0{,}5~\mathrm{A}$$ nên chọn cầu chì 2 A trên dây dương pin. Dòng servo ghi $$1500/20000 = 0.075$$; dòng bang-bang ghi 180 mm dừng, 900 mm chạy `PWM = 80`, timeout dừng; hai lỗi diễn tập gồm để nổi `STBY` (bánh không quay cho tới khi nối dây) và lỗi ban đầu xử lý timeout nhầm sang nhánh tiến rồi đã sửa. Sổ này đạt đầy đủ tiêu chí.
 
 ## Hình đối chiếu
 

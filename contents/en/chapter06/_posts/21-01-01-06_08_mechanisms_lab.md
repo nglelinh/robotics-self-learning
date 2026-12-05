@@ -150,7 +150,7 @@ Prices move. Do not buy a second gearbox to avoid measuring the first one.
 
 ### Answer guidance
 
-1. $$\theta_{\text{out}} = 3/90 \times 360^\circ = 12^\circ$$. 2. $$|12 - 22.5|/22.5 \approx 47$$ percent, well outside the band. Check that you turned the motor shaft three times, that you read 1:48 and not a different stamp, and that a belt was not left out or added. 3. $$i = 40/20 = 2$$. The simple idler does not change the ratio. Two external meshes restore direction, so the output matches the pinion. 4. $$i = 48 \times (40/20) = 96$$. Three motor turns give $$3/96 \times 360^\circ = 11.25^\circ$$ at the wheel. 5. Fasteners tight; set screws on flats; wheels not rubbing; caster spins and trails; service loop with a quiet solder joint; battery cannot slide; similar hand drag. Star the set screw and the rub: both leave the encoder happy while the floor disagrees.
+1. $$\theta_{\text{out}} = 3/90 \times 360^\circ = 12^\circ$$. 2. $$\vert12 - 22.5\vert/22.5 \approx 47$$ percent, well outside the band. Check that you turned the motor shaft three times, that you read 1:48 and not a different stamp, and that a belt was not left out or added. 3. $$i = 40/20 = 2$$. The simple idler does not change the ratio. Two external meshes restore direction, so the output matches the pinion. 4. $$i = 48 \times (40/20) = 96$$. Three motor turns give $$3/96 \times 360^\circ = 11.25^\circ$$ at the wheel. 5. Fasteners tight; set screws on flats; wheels not rubbing; caster spins and trails; service loop with a quiet solder joint; battery cannot slide; similar hand drag. Star the set screw and the rub: both leave the encoder happy while the floor disagrees.
 
 ## Further reading
 

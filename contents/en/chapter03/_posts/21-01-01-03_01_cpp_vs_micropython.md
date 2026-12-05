@@ -113,7 +113,7 @@ $$
 \text{cut both PWM channels if } t - t_{\text{cmd}} \ge 300\,\mathrm{ms}.
 $$
 
-Put a 200 ms sleep at the bottom of the loop and the predicate is only evaluated on a 200 ms grid. A command arrives at $t = 0$, which refreshes $t_{\text{cmd}}$. The loop then sleeps. The sample instants are 200 ms, 400 ms, 600 ms. At 200 ms the age is still under the limit, so the TB6612 keeps the previous duty. The next look is at 400 ms:
+Put a 200 ms sleep at the bottom of the loop and the predicate is only evaluated on a 200 ms grid. A command arrives at $$t = 0$$, which refreshes $$t_{\text{cmd}}$$. The loop then sleeps. The sample instants are 200 ms, 400 ms, 600 ms. At 200 ms the age is still under the limit, so the TB6612 keeps the previous duty. The next look is at 400 ms:
 
 $$
 t_{\text{stop}} = \left\lceil \frac{300}{200} \right\rceil \times 200 = 400\,\mathrm{ms}.

@@ -45,13 +45,13 @@ The button gate is a paste of the GPIO lab log: one `press` and one `release` pe
 
 The PWM gate is either a photograph of the same LED visibly dim and visibly bright, or three serial lines whose duties are about 25%, 50%, and 90% of the scale you actually configured. Because ESP32 Arduino 3.x does not promise that `analogWrite` is 8-bit, the note names `ledcAttach` with its resolution, or it names `duty_u16`. A line that says "PWM works" and a sketch that never prints the count are not this gate. The load in the photo is the LED and its series resistor. A motor in the photo fails the gate, even if the motor spun, because this chapter does not attach a motor to a GPIO and does not require VM wired.
 
-The debounce gate is a pair of numbers. You pressed $N$ times. The counter printed $N$, so the error is
+The debounce gate is a pair of numbers. You pressed $$N$$ times. The counter printed $$N$$, so the error is
 
 $$
 e = N_{\mathrm{printed}} - N_{\mathrm{pressed}} = 0.
 $$
 
-The burst log from the interrupt lesson, the one that jumped by something in the 5–30 range when the stability window was removed, can sit underneath as a contrast. It is not a substitute for $e = 0$. If your best debounced run still gains two counts per press, the checklist item stays open and you return to the 20 ms test.
+The burst log from the interrupt lesson, the one that jumped by something in the 5–30 range when the stability window was removed, can sit underneath as a contrast. It is not a substitute for $$e = 0$$. If your best debounced run still gains two counts per press, the checklist item stays open and you return to the 20 ms test.
 
 The state-diagram gate is a drawing in the notes, not a screenshot of the lesson figure alone. Copying the figure is fine as a template. The arrow from TELEOP to FAULT has to be labeled with the timeout you compiled, 300 ms, and IDLE and FAULT both have to be marked duty 0. The sentence in the notes is exactly the claim the code makes: "PWM is zero in FAULT." If your `apply` function lights the LED whenever `duty` is nonzero, regardless of state, you are not allowed to write that sentence yet.
 
@@ -97,7 +97,7 @@ Work down this list in your lab notes. An item without its artifact stays open.
 
 1. Button log. Paste a press and a release, name the GPIO, and name the pull-up. One pair per gesture.
 2. PWM evidence. Photograph the LED at two brightnesses or paste duties near 25%, 50%, and 90%, and write the API (`ledcAttach` resolution, or `duty_u16`). Include a line that is duty 0.
-3. Debounce count. Write $N$ pressed and $N$ printed. Error zero. Mention the burst you saw when the filter was off, as a contrast, if you ran that step.
+3. Debounce count. Write $$N$$ pressed and $$N$$ printed. Error zero. Mention the burst you saw when the filter was off, as a contrast, if you ran that step.
 4. State diagram. Three states, the 300 ms arrow into FAULT, duty 0 marked on IDLE and on FAULT. The sentence "PWM is zero in FAULT" appears in the notes and matches `apply`.
 5. Language and loop. Name C++ or MicroPython, and confirm the control path does not call `delay` or `sleep` longer than a few milliseconds. Quote the timeout constant from the file.
 6. Motor boundary. Write "no motor on a GPIO, VM not connected, wheels up when a driver is added later." If you do not own a driver yet, that sentence is still required. Buying one is the TB6612 module at 45000₫, VM about 4.5 V to 10 V, about 1.2 A continuous, from the [hshop TB6612 listing](https://hshop.vn/mach-dieu-khien-dong-co-dc-tb6612fng-dc-motor-driver), and it is not part of today's wiring.

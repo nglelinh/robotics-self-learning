@@ -143,7 +143,7 @@ while True:
 
 ## Worked example
 
-You press the button at $t = 1000$ ms and release it at $t = 1600$ ms. The raw pin chatters for 8 ms after each mechanical event and is then steady. The 20 ms rule waits until $t = 1020$ ms before it accepts LOW, prints `press`, and turns the LED on. It waits until $t = 1620$ ms before it accepts HIGH, prints `release`, and turns the LED off. Samples at 1 ms resolution never appear in the log. The monitor shows
+You press the button at $$t = 1000$$ ms and release it at $$t = 1600$$ ms. The raw pin chatters for 8 ms after each mechanical event and is then steady. The 20 ms rule waits until $$t = 1020$$ ms before it accepts LOW, prints `press`, and turns the LED on. It waits until $$t = 1620$$ ms before it accepts HIGH, prints `release`, and turns the LED off. Samples at 1 ms resolution never appear in the log. The monitor shows
 
 ```
 gpio edges
@@ -159,7 +159,7 @@ $$
 R = \frac{3.3 - 2.1}{0.005} = 240\,\Omega,
 $$
 
-so a 220 Ω or 270 Ω part from the kit is the honest choice. Reusing 180 Ω would run nearer $(3.3-2.1)/180 \approx 6.7$ mA, which is still safe and a bit brighter than you asked. The calculation is the point, not a single catalog number.
+so a 220 Ω or 270 Ω part from the kit is the honest choice. Reusing 180 Ω would run nearer $$(3.3-2.1)/180 \approx 6.7$$ mA, which is still safe and a bit brighter than you asked. The calculation is the point, not a single catalog number.
 
 ## Hands-on lab
 
@@ -201,8 +201,8 @@ Suppose your 3.3 V ESP32 reads a front bumper switch wired to `GND`:
 
 ## Exercises
 
-1. A red LED is specified at $V_F = 1.8$ V and you budget $I_F = 6$ mA from 3.3 V. Compute $R$, then name the nearest common value you would actually solder, choosing the one that does not exceed 6 mA.
-2. The stable level changes from HIGH to LOW at $t = 250$ ms and back to HIGH at $t = 900$ ms, with the 20 ms test already satisfied. Write the serial lines and the LED state in each interval. What must not appear between them?
+1. A red LED is specified at $$V_F = 1.8$$ V and you budget $$I_F = 6$$ mA from 3.3 V. Compute $$R$$, then name the nearest common value you would actually solder, choosing the one that does not exceed 6 mA.
+2. The stable level changes from HIGH to LOW at $$t = 250$$ ms and back to HIGH at $$t = 900$$ ms, with the 20 ms test already satisfied. Write the serial lines and the LED state in each interval. What must not appear between them?
 3. A classmate wires the button from 3.3 V to GPIO 4, calls `pinMode(4, INPUT_PULLUP)`, and reports that the lamp never changes. State the voltage in both switch positions and the one wire you move.
 4. The internal pull-up is unavailable. You have a 10 kΩ resistor and the same button. Describe the two nodes the resistor joins, and the current it carries while the button is held.
 

@@ -184,9 +184,9 @@ Trong MicroPython, `Pin.IRQ_FALLING` tương ứng với `FALLING`, còn `Pin.IR
 
 ## Ví dụ tính tay
 
-Giả sử một lần nhấn tạo ra các cạnh xuống tại $t = 0, 3, 7, 12$ ms rồi giữ ổn định ở mức `LOW` cho đến khi nhả. Nếu không chống dội, ISR `FALLING` chạy 4 lần (và với nút dội mạnh hơn có thể lên 5–30 lần trong cửa sổ 10–50 ms), khiến bộ đếm tăng sai nhiều lần cho một thao tác bấm duy nhất. Với bộ lọc 20 ms, ba cạnh đầu chỉ đặt lại mốc thời gian; cạnh cuối xảy ra lúc 12 ms nên mức `LOW` được xác nhận lúc $12 + 20 = 32$ ms và `presses` chỉ tăng đúng 1.
+Giả sử một lần nhấn tạo ra các cạnh xuống tại $$t = 0, 3, 7, 12$$ ms rồi giữ ổn định ở mức `LOW` cho đến khi nhả. Nếu không chống dội, ISR `FALLING` chạy 4 lần (và với nút dội mạnh hơn có thể lên 5–30 lần trong cửa sổ 10–50 ms), khiến bộ đếm tăng sai nhiều lần cho một thao tác bấm duy nhất. Với bộ lọc 20 ms, ba cạnh đầu chỉ đặt lại mốc thời gian; cạnh cuối xảy ra lúc 12 ms nên mức `LOW` được xác nhận lúc $12 + 20 = 32$ ms và `presses` chỉ tăng đúng 1.
 
-Xung dội lúc nhả không làm tăng bộ đếm vì mã chỉ đếm khi trạng thái ổn định chuyển sang `LOW`. Ngược lại, nếu đặt `delay(20)` trong ISR ngay tại $t = 0$, CPU bị giữ suốt 20 ms, bỏ lỡ mọi ngắt khác và làm trễ vòng kiểm tra timeout 300 ms. Với encoder có các cạnh xung chỉ cách nhau khoảng 200 µs, một khoảng chặn 20 ms sẽ làm mất hàng trăm xung — đó là lý do ISR encoder chỉ được phép tăng biến đếm rồi thoát.
+Xung dội lúc nhả không làm tăng bộ đếm vì mã chỉ đếm khi trạng thái ổn định chuyển sang `LOW`. Ngược lại, nếu đặt `delay(20)` trong ISR ngay tại $$t = 0$$, CPU bị giữ suốt 20 ms, bỏ lỡ mọi ngắt khác và làm trễ vòng kiểm tra timeout 300 ms. Với encoder có các cạnh xung chỉ cách nhau khoảng 200 µs, một khoảng chặn 20 ms sẽ làm mất hàng trăm xung — đó là lý do ISR encoder chỉ được phép tăng biến đếm rồi thoát.
 
 ## Bài lab
 

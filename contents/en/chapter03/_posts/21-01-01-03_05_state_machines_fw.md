@@ -190,9 +190,9 @@ Later, a micro-ROS client can deliver the same events this machine already under
 
 ## Worked example
 
-Start in IDLE. The LED is off, and both conceptual channels are duty 0. At $t = 0$ the monitor receives `F 40`. The command event fires, the state becomes TELEOP, `lastCmd` is 0, and the duty becomes 40% of full scale. On the 8-bit LEDC range that is $0.40 \times 255 = 102$. The LED turns on. Channel A and channel B would both be 102 if the driver were attached. It is not.
+Start in IDLE. The LED is off, and both conceptual channels are duty 0. At $$t = 0$$ the monitor receives `F 40`. The command event fires, the state becomes TELEOP, `lastCmd` is 0, and the duty becomes 40% of full scale. On the 8-bit LEDC range that is $$0.40 \times 255 = 102$$. The LED turns on. Channel A and channel B would both be 102 if the driver were attached. It is not.
 
-No further characters arrive. The age of the command is $t - 0$. The timeout comparison uses the same threshold as Lesson 1:
+No further characters arrive. The age of the command is $$t - 0$$. The timeout comparison uses the same threshold as Lesson 1:
 
 $$
 t - t_{\text{cmd}} \ge 300\,\mathrm{ms}.

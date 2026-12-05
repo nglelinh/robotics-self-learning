@@ -17,7 +17,7 @@ Sau bài học này, bạn sẽ đọc thành thạo điện trở 4 vạch theo
 
 ## Cần có gì trước
 
-Bạn cần nắm định luật Ohm từ bài 01 (đặc biệt là $I = V/R$ và lý do đèn báo dùng điện trở quanh 180 Ω) cùng quy tắc đo điện trở của bài 02 (linh kiện không cấp nguồn, que đỏ cắm ở lỗ V/Ω). Bài này chưa yêu cầu hàn linh kiện dán (SMD), nhưng kiến thức đọc mã SMD vẫn rất hữu ích vì các linh kiện nhỏ hàn sẵn trên board ESP32 và module TB6612 đều dùng quy chuẩn này.
+Bạn cần nắm định luật Ohm từ bài 01 (đặc biệt là $$I = V/R$$ và lý do đèn báo dùng điện trở quanh 180 Ω) cùng quy tắc đo điện trở của bài 02 (linh kiện không cấp nguồn, que đỏ cắm ở lỗ V/Ω). Bài này chưa yêu cầu hàn linh kiện dán (SMD), nhưng kiến thức đọc mã SMD vẫn rất hữu ích vì các linh kiện nhỏ hàn sẵn trên board ESP32 và module TB6612 đều dùng quy chuẩn này.
 
 ---
 
@@ -97,11 +97,11 @@ với sai số ±1%. Bạn không bắt buộc phải mua bộ điện trở 5 v
 
 ## Mã điện trở dán SMD
 
-Mã SMD 3 chữ số hoạt động theo cùng nguyên lý nhưng được in trực tiếp bằng số: hai chữ số đầu là phần có nghĩa, chữ số thứ ba là số mũ của 10. Ví dụ `103` là $10 \times 10^3 = 10\ \mathrm{k}\Omega$, còn `472` là $47 \times 10^2 = 4700\ \Omega = 4{,}7\ \mathrm{k}\Omega$. Đặc biệt lưu ý mã `100` là $10 \times 10^0 = 10\ \Omega$, không phải 100 Ω — chữ số 0 cuối cùng là số mũ (nghĩa là thêm không chữ số 0).
+Mã SMD 3 chữ số hoạt động theo cùng nguyên lý nhưng được in trực tiếp bằng số: hai chữ số đầu là phần có nghĩa, chữ số thứ ba là số mũ của 10. Ví dụ `103` là $$10 \times 10^3 = 10\ \mathrm{k}\Omega$$, còn `472` là $$47 \times 10^2 = 4700\ \Omega = 4{,}7\ \mathrm{k}\Omega$$. Đặc biệt lưu ý mã `100` là $$10 \times 10^0 = 10\ \Omega$$, không phải 100 Ω — chữ số 0 cuối cùng là số mũ (nghĩa là thêm không chữ số 0).
 
 Đối với trị số nhỏ hơn 10 Ω, chữ cái `R` đóng vai trò dấu phẩy thập phân: `R22` nghĩa là 0,22 Ω và `4R7` nghĩa là 4,7 Ω. Chữ `R` rất nhỏ trên thân linh kiện tối màu nhưng mang ý nghĩa quan trọng: dùng nhầm một điện trở 0,22 Ω làm điện trở hạn dòng LED trên 3,3 V gần như tương đương ngắn mạch.
 
-Mã SMD 4 chữ số mở rộng lên ba chữ số có nghĩa cộng một chữ số mũ: ví dụ `4701` là $470 \times 10^1 = 4{,}7\ \mathrm{k}\Omega$. Riêng chuẩn **EIA-96** (thường gặp trên điện trở dán sai số 1%) gồm hai chữ số và một chữ cái, trong đó hai chữ số là mã tra bảng chứ không phải trị số trực tiếp. Bạn không cần học thuộc bảng EIA-96; khi thấy ký hiệu gồm hai số kèm một chữ cái, hãy tra bảng hoặc đo bằng đồng hồ thay vì đoán theo kiểu "01 là 1 Ω".
+Mã SMD 4 chữ số mở rộng lên ba chữ số có nghĩa cộng một chữ số mũ: ví dụ `4701` là $$470 \times 10^1 = 4{,}7\ \mathrm{k}\Omega$$. Riêng chuẩn **EIA-96** (thường gặp trên điện trở dán sai số 1%) gồm hai chữ số và một chữ cái, trong đó hai chữ số là mã tra bảng chứ không phải trị số trực tiếp. Bạn không cần học thuộc bảng EIA-96; khi thấy ký hiệu gồm hai số kèm một chữ cái, hãy tra bảng hoặc đo bằng đồng hồ thay vì đoán theo kiểu "01 là 1 Ω".
 
 ![Một hộp hỗn hợp: vạch, thân, và công suất không phải cùng một thông tin]({{ site.imgurl }}/wikimedia/resistors_assortment.jpg)
 
@@ -111,19 +111,19 @@ Kích thước thân điện trở phản ánh khả năng tản công suất ch
 
 Hãy tự giải năm mã sau trước khi xoay núm đồng hồ:
 
-1. Nâu – đen – đỏ – vàng (kim) → $10 \times 100 = 1\ \mathrm{k}\Omega \pm 5\%$, khoảng hợp lệ 950 Ω đến 1.050 Ω.
-2. Nâu – lam – cam – vàng (kim) → $16 \times 1000 = 16\ \mathrm{k}\Omega \pm 5\%$, khoảng hợp lệ 15,2 kΩ đến 16,8 kΩ.
-3. Đỏ – đỏ – nâu – vàng (kim) → $22 \times 10 = 220\ \Omega \pm 5\%$, khoảng hợp lệ 209 Ω đến 231 Ω (phương án thay thế cho 180 Ω ở mạch LED).
-4. SMD `103` → $10 \times 10^3 = 10\ \mathrm{k}\Omega$.
+1. Nâu – đen – đỏ – vàng (kim) → $$10 \times 100 = 1\ \mathrm{k}\Omega \pm 5\%$$, khoảng hợp lệ 950 Ω đến 1.050 Ω.
+2. Nâu – lam – cam – vàng (kim) → $$16 \times 1000 = 16\ \mathrm{k}\Omega \pm 5\%$$, khoảng hợp lệ 15,2 kΩ đến 16,8 kΩ.
+3. Đỏ – đỏ – nâu – vàng (kim) → $$22 \times 10 = 220\ \Omega \pm 5\%$$, khoảng hợp lệ 209 Ω đến 231 Ω (phương án thay thế cho 180 Ω ở mạch LED).
+4. SMD `103` → $$10 \times 10^3 = 10\ \mathrm{k}\Omega$$.
 5. SMD `R22` → 0,22 Ω (`R` là dấu thập phân).
 
-Thay trị số mục 3 (220 Ω) vào công thức đèn báo bài 01 ($V_f = 2{,}0\ \mathrm{V}$ trên nguồn 3,3 V):
+Thay trị số mục 3 (220 Ω) vào công thức đèn báo bài 01 ($$V_f = 2{,}0\ \mathrm{V}$$ trên nguồn 3,3 V):
 
 $$
 I = \frac{3.3 - 2.0}{220} = \frac{1.3}{220} \approx 5.9\ \mathrm{mA}
 $$
 
-Công suất trên điện trở lúc này là $P = I^2 R \approx (0{,}0059)^2 \times 220 \approx 0{,}008\ \mathrm{W}$, rất nhỏ so với mức 0,25 W. Nếu đọc nhầm sang nâu-đen-cam (10 kΩ), dòng tụt xuống 0,13 mA khiến đèn gần như không sáng; còn nếu nhầm sang `R22` (0,22 Ω), dòng lý thuyết lên tới $I = 1{,}3 / 0{,}22 \approx 6\ \mathrm{A}$, vượt xa khả năng chịu đựng của cả LED lẫn chân GPIO.
+Công suất trên điện trở lúc này là $$P = I^2 R \approx (0{,}0059)^2 \times 220 \approx 0{,}008\ \mathrm{W}$$, rất nhỏ so với mức 0,25 W. Nếu đọc nhầm sang nâu-đen-cam (10 kΩ), dòng tụt xuống 0,13 mA khiến đèn gần như không sáng; còn nếu nhầm sang `R22` (0,22 Ω), dòng lý thuyết lên tới $$I = 1{,}3 / 0{,}22 \approx 6\ \mathrm{A}$$, vượt xa khả năng chịu đựng của cả LED lẫn chân GPIO.
 
 Khi đo kiểm trên đồng hồ, điện trở dung sai 5% chỉ cần rơi trong khoảng hợp lệ là đạt (ví dụ lệch thấp 2% vẫn là linh kiện tốt). Ở dải đo nhỏ, cần chú ý hai yếu tố gây sai số: thứ nhất, nhiệt độ tay người khi kẹp trực tiếp lên thân điện trở màng có thể làm số đo trôi nhẹ, nên chỉ giữ một chân hoặc đặt linh kiện trên mặt bàn; thứ hai, với điện trở dưới vài ôm, bản thân dây và que đo đồng hồ đã có điện trở vài phần mười ôm — hãy chập hai que đo để ghi nhận giá trị nền rồi trừ ra trước khi kết luận về một điện trở như `R22`. Tuyệt đối không hiệu chuẩn đồng hồ bằng cách đo linh kiện trên mạch đang có điện.
 

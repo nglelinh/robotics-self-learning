@@ -154,7 +154,7 @@ ros2 topic echo /chatter --qos-reliability best_effort
 
 ### Explanation: Checking the DDS QoS Compatibility Matrix by Hand
 
-The most common "my topic is publishing, why is `ros2 topic echo` empty?" mystery in ROS 2 is a QoS mismatch. Check the compatibility table below (note `ert` is avoided; pure text cells):
+The most common "my topic is publishing, why is `ros2 topic echo` empty?" mystery in ROS 2 is a QoS mismatch. Check the compatibility table below (note `\vert` is avoided; pure text cells):
 
 | Publisher (Offered) | Subscriber (Requested) | Matches? | Typical Robotics Use |
 |---|---|---|---|

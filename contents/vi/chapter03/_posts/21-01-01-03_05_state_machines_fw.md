@@ -206,9 +206,9 @@ Về sau, một client [micro-ROS](https://micro.ros.org/) có thể gửi trự
 
 ## Ví dụ tính tay
 
-Hệ thống khởi động ở trạng thái `IDLE`: LED tắt, hai kênh PWM bằng 0. Tại $t = 0$, cổng serial nhận `F 40`: máy chuyển sang `TELEOP`, cập nhật `lastCmd = 0` và đặt duty 40% (tương đương $0{,}40 \times 255 = 102$ trên thang LEDC 8-bit). LED bật sáng; nếu đã nối driver thì cả hai kênh A và B đều nhận mức 102.
+Hệ thống khởi động ở trạng thái `IDLE`: LED tắt, hai kênh PWM bằng 0. Tại $$t = 0$$, cổng serial nhận `F 40`: máy chuyển sang `TELEOP`, cập nhật `lastCmd = 0` và đặt duty 40% (tương đương $$0{,}40 \times 255 = 102$$ trên thang LEDC 8-bit). LED bật sáng; nếu đã nối driver thì cả hai kênh A và B đều nhận mức 102.
 
-Sau đó không có ký tự nào gửi thêm. Tuổi lệnh là $t - 0$, và điều kiện quá thời gian là:
+Sau đó không có ký tự nào gửi thêm. Tuổi lệnh là $$t - 0$$, và điều kiện quá thời gian là:
 
 $$
 t - t_{\text{cmd}} \ge 300\,\mathrm{ms}.

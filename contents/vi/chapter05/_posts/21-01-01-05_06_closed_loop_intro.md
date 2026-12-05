@@ -114,13 +114,13 @@ Quy trình kiểm thử: đặt xe trên giá (bánh nhấc khỏi bàn), đưa 
 ## Ví dụ minh họa vùng trễ
 
 Với ngưỡng dừng 200 mm và ngưỡng chạy lại 250 mm:
-- Đọc được 180 mm (< 200 mm) $\rightarrow$ `PWM = 0`.
-- Đọc được 900 mm ($\ge 250$ mm) $\rightarrow$ `PWM = 80` (tiến).
-- Đọc được 0 hoặc timeout ($-1$) $\rightarrow$ `PWM = 0` (dừng an toàn).
+- Đọc được 180 mm (< 200 mm) $$\rightarrow$$ `PWM = 0`.
+- Đọc được 900 mm ($$\ge 250$$ mm) $$\rightarrow$$ `PWM = 80` (tiến).
+- Đọc được 0 hoặc timeout ($-1$) $$\rightarrow$$ `PWM = 0` (dừng an toàn).
 
 Theo dõi chuỗi tiến lại gần rồi lùi ra xa:
-- Tay tiến lại: 400 mm (tiến) $\rightarrow$ 260 mm (vẫn tiến) $\rightarrow$ 220 mm (trong vùng trễ, giữ tiến) $\rightarrow$ 180 mm (dừng).
-- Tay lùi ra: 220 mm (trong vùng trễ, vẫn dừng) $\rightarrow$ 260 mm (chạy tiến trở lại).
+- Tay tiến lại: 400 mm (tiến) $$\rightarrow$$ 260 mm (vẫn tiến) $$\rightarrow$$ 220 mm (trong vùng trễ, giữ tiến) $$\rightarrow$$ 180 mm (dừng).
+- Tay lùi ra: 220 mm (trong vùng trễ, vẫn dừng) $$\rightarrow$$ 260 mm (chạy tiến trở lại).
 
 Nhờ khoảng đệm 50 mm này, nhiễu đo quanh mốc 200 mm (chẳng hạn nhảy giữa 190 mm và 210 mm) không còn làm hộp số bật tắt liên tục.
 
@@ -128,7 +128,7 @@ Nhờ khoảng đệm 50 mm này, nhiễu đo quanh mốc 200 mm (chẳng hạn 
 
 ![Cảm nhận, tính, tác động: số đọc khoảng cách vào, một quyết định được đưa, một lệnh motor ra]({{ site.imgurl }}/generated/sense_compute_act.png)
 
-Đối chiếu ba khối với phần cứng của bạn: cảm biến siêu âm/ToF $\rightarrow$ khối điều kiện bang-bang $\rightarrow$ PWM cầu H. Khi bổ sung `/cmd_vel` từ ROS vào khối tính về sau, nhánh dừng khẩn cấp theo cảm biến vẫn phải nằm chặn phía sau trong firmware.
+Đối chiếu ba khối với phần cứng của bạn: cảm biến siêu âm/ToF $$\rightarrow$$ khối điều kiện bang-bang $$\rightarrow$$ PWM cầu H. Khi bổ sung `/cmd_vel` từ ROS vào khối tính về sau, nhánh dừng khẩn cấp theo cảm biến vẫn phải nằm chặn phía sau trong firmware.
 
 ## Lab
 
@@ -157,7 +157,7 @@ Giai đoạn 1: kê khung xe để bánh quay tự do trên không, có giới h
 
 ### Kết quả mong đợi
 
-Sổ tay ghi rõ ba trường hợp (xa $\rightarrow$ tiến, gần $\rightarrow$ dừng, timeout/0 $\rightarrow$ dừng), khoảng cách dừng thực tế (nếu có chạy sàn) và câu khẳng định `/cmd_vel` về sau không được phép ghi đè lệnh dừng an toàn này.
+Sổ tay ghi rõ ba trường hợp (xa $$\rightarrow$$ tiến, gần $$\rightarrow$$ dừng, timeout/0 $$\rightarrow$$ dừng), khoảng cách dừng thực tế (nếu có chạy sàn) và câu khẳng định `/cmd_vel` về sau không được phép ghi đè lệnh dừng an toàn này.
 
 ### Lỗi thường gặp
 
@@ -194,7 +194,7 @@ Bài thực hành tận dụng lại cảm biến từ Chương 04 và mạch c�
 
 ### Gợi ý đáp án
 
-1. 180 mm $\rightarrow$ `PWM = 0` (dừng); 900 mm $\rightarrow$ `PWM = 80` (tiến); timeout $\rightarrow$ `PWM = 0` (dừng).
+1. 180 mm $$\rightarrow$$ `PWM = 0` (dừng); 900 mm $$\rightarrow$$ `PWM = 80` (tiến); timeout $$\rightarrow$$ `PWM = 0` (dừng).
 2. Giá trị 0 hoặc biểu thị lỗi timeout hoặc khoảng cách sát bằng 0 — cả hai đều không được coi là đường trống.
 3. Tách ngưỡng dừng (`STOP_MM = 200`) và ngưỡng chạy lại (`GO_MM = 250`), giữ nguyên trạng thái trong khoảng giữa.
 4. Firmware bắt buộc dừng động cơ vì khoảng cách 12 cm vi phạm ngưỡng an toàn, không cho `/cmd_vel` ghi đè.

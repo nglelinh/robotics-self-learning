@@ -56,13 +56,13 @@ Mỗi mục kiểm tra yêu cầu một kết quả quan sát cụ thể kèm b�
 
 - **Mục nút nhấn:** dán đoạn log từ bài GPIO thể hiện đúng một `press` và một `release` cho mỗi lần thao tác (không in liên tục mỗi mili giây), ghi kèm số chân GPIO và cấu hình `INPUT_PULLUP` hoặc `Pin.PULL_UP`. Nếu có thử nghiệm chân nổi trước đó, cần ghi rõ log nộp là kết quả sau khi đã bật kéo lên.
 - **Mục PWM:** ảnh chụp cùng một đèn LED ở hai mức tối và sáng rõ rệt, hoặc ba dòng log serial thể hiện duty khoảng 25%, 50% và 90% theo đúng độ phân giải đã cấu hình (ghi rõ `ledcAttach` kèm số bit, hoặc `duty_u16`). Tải trong ảnh phải là LED nối tiếp điện trở; gắn động cơ trực tiếp vào GPIO là không đạt ngay cả khi động cơ quay.
-- **Mục chống dội:** ghi rõ số lần nhấn thực tế $N$ và số lần bộ đếm in ra khớp nhau với sai số bằng 0:
+- **Mục chống dội:** ghi rõ số lần nhấn thực tế $$N$$ và số lần bộ đếm in ra khớp nhau với sai số bằng 0:
 
 $$
 e = N_{\mathrm{in}} - N_{\mathrm{nhấn}} = 0.
 $$
 
-Có thể đính kèm log thử nghiệm khi bỏ bộ lọc (nhảy 5–30 nhịp mỗi lần nhấn) ở bên dưới để đối chiếu, nhưng không thay thế được kết quả $e = 0$. Nếu vẫn bị đếm thừa, cần quay lại chỉnh bộ lọc 20 ms.
+Có thể đính kèm log thử nghiệm khi bỏ bộ lọc (nhảy 5–30 nhịp mỗi lần nhấn) ở bên dưới để đối chiếu, nhưng không thay thế được kết quả $$e = 0$$. Nếu vẫn bị đếm thừa, cần quay lại chỉnh bộ lọc 20 ms.
 
 - **Mục sơ đồ máy trạng thái:** tự vẽ lại sơ đồ trong sổ (không chỉ chụp lại hình bài giảng) gồm đủ ba trạng thái, mũi tên từ `TELEOP` sang `FAULT` ghi đúng 300 ms, và cả `IDLE` lẫn `FAULT` đều đánh dấu duty 0. Ghi câu "PWM bằng không trong FAULT" chỉ khi hàm `apply()` thực sự khóa ngõ ra về 0 ngoài trạng thái `TELEOP`.
 
@@ -106,7 +106,7 @@ Kiểm tra lần lượt sáu mục sau trong `lab-notes.md`; mục nào thiếu
 
 1. **Log nút nhấn:** dán một cặp `press`/`release` sạch cho mỗi thao tác, ghi rõ chân GPIO và cấu hình kéo lên.
 2. **Bằng chứng PWM:** ảnh LED ở hai mức sáng hoặc log các mức duty quanh 25%, 50%, 90% kèm một dòng duty bằng 0; nêu rõ API (`ledcAttach` + độ phân giải, hoặc `duty_u16`).
-3. **Kết quả chống dội:** ghi số lần nhấn $N$ và số lần in $N$ ($e = 0$); có thể ghi thêm số nhịp khi bỏ lọc để đối chiếu.
+3. **Kết quả chống dội:** ghi số lần nhấn $$N$$ và số lần in $$N$$ ($$e = 0$$); có thể ghi thêm số nhịp khi bỏ lọc để đối chiếu.
 4. **Sơ đồ máy trạng thái:** đủ ba trạng thái, mũi tên 300 ms sang `FAULT`, đánh dấu duty 0 ở `IDLE` và `FAULT`, kèm câu "PWM bằng không trong FAULT" khớp với hàm `apply()`.
 5. **Ngôn ngữ và cấu trúc vòng lặp:** nêu rõ C++ hay MicroPython, xác nhận vòng điều khiển không gọi `delay` hay `sleep` dài hơn vài mili giây và trích hằng số timeout từ mã nguồn.
 6. **Xác nhận giới hạn động cơ:** ghi rõ "không nối động cơ vào GPIO, chưa nối VM, luôn nhấc bánh khi lắp driver về sau." (Tham khảo trước cho chương sau: module TB6612 giá 45000₫, dải VM 4,5 V – 10 V, dòng liên tục khoảng 1,2 A tại [Hshop](https://hshop.vn/mach-dieu-khien-dong-co-dc-tb6612fng-dc-motor-driver), nhưng chưa đấu dây trong chương này.)

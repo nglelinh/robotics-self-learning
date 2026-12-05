@@ -13,7 +13,7 @@ draft: false
 
 ## Mục tiêu
 
-Sau bài học này, bạn sẽ loại bỏ thói quen đoán sơ đồ chân linh kiện chỉ dựa vào hình dạng vỏ ngoài: cùng vỏ TO-92 hoặc TO-220 có thể là 2N2222, BC547, 2N3904, AMS1117, 7805 hay một MOSFET nhỏ — chỉ ký hiệu in trên thân kết hợp datasheet mới xác định đúng danh tính linh kiện. Bạn sẽ đánh số chân IC vỏ DIP chính xác từ dấu chấm hoặc rãnh khuyết theo chiều ngược kim đồng hồ, giải thích được vì sao cực cổng (gate) MOSFET khác với cực bazơ (base) của transistor lưỡng cực, và hiểu vì sao điện áp ngưỡng $V_{GS(th)}$ không phải mức điện áp để MOSFET dẫn bão hòa hoàn toàn khi lái động cơ. Bạn cũng sẽ so sánh vai trò công tắc đơn của 2N2222 với mạch cầu H TB6612, đồng thời tính được tổn hao nhiệt để giải thích vì sao không được cấp 12 V vào chân 5 V của ESP32.
+Sau bài học này, bạn sẽ loại bỏ thói quen đoán sơ đồ chân linh kiện chỉ dựa vào hình dạng vỏ ngoài: cùng vỏ TO-92 hoặc TO-220 có thể là 2N2222, BC547, 2N3904, AMS1117, 7805 hay một MOSFET nhỏ — chỉ ký hiệu in trên thân kết hợp datasheet mới xác định đúng danh tính linh kiện. Bạn sẽ đánh số chân IC vỏ DIP chính xác từ dấu chấm hoặc rãnh khuyết theo chiều ngược kim đồng hồ, giải thích được vì sao cực cổng (gate) MOSFET khác với cực bazơ (base) của transistor lưỡng cực, và hiểu vì sao điện áp ngưỡng $$V_{GS(th)}$$ không phải mức điện áp để MOSFET dẫn bão hòa hoàn toàn khi lái động cơ. Bạn cũng sẽ so sánh vai trò công tắc đơn của 2N2222 với mạch cầu H TB6612, đồng thời tính được tổn hao nhiệt để giải thích vì sao không được cấp 12 V vào chân 5 V của ESP32.
 
 ## Cần có gì trước
 
@@ -36,8 +36,7 @@ Giả sử bạn hạ nguồn pin Li-ion 2S đầy ($$V_{\text{in}} = 8.4\text{ 
 | Loại mạch ổn áp | Công suất tỏa nhiệt $$P_{\text{nhiệt}}$$ | Hiệu suất $$\eta$$ | Hậu quả thực tế trên bàn lab |
 |---|---|---|---|
 | **LDO tuyến tính (AMS1117-3.3)** | $$(8.4 - 3.3) \times 0.4 = \mathbf{2.04\text{ W}}$$ | $$\dfrac{3.3}{8.4} = \mathbf{39.3\%}$$ | Vỏ SOT-223 nóng vọt quá $$120^\circ\text{C}$$ → tự ngắt nhiệt hoặc cháy! |
-| **Mạch hạ áp xung Buck ($$\eta = 90\%$$)** | $$1.32 \times \left(\dfrac{1}{0.90} - 1
-ight) = \mathbf{0.147\text{ W}}$$ | **$$90\%$$** | Mát hơn **14 lần** — chạm tay chỉ hơi ấm nhẹ! |
+| **Mạch hạ áp xung Buck ($$\eta = 90\%$$)** | $$1.32 \times \left(\dfrac{1}{0.90} - 1\right) = \mathbf{0.147\text{ W}}$$ | **$$90\%$$** | Mát hơn **14 lần** — chạm tay chỉ hơi ấm nhẹ! |
 
 ### Giải thích: 4 bước chọn đúng linh kiện bán dẫn cho robot
 
@@ -54,7 +53,7 @@ ight) = \mathbf{0.147\text{ W}}$$ | **$$90\%$$** | Mát hơn **14 lần** — ch
 
 Mạch ESP32 tích hợp sẵn IC ổn áp AMS1117-3.3 (hoặc tương đương) giữa nguồn USB 5 V và đường nguồn 3,3 V; Raspberry Pi Pico cũng có mạch ổn áp riêng giữa VBUS và 3V3. Nhờ đó vi điều khiển xuất mức logic 3,3 V tương thích với dải logic 2,7 V đến 5,5 V của TB6612. Tuy nhiên, sự có mặt của ổn áp trên mạch không đồng nghĩa bạn được phép đưa nguồn pin 12 V vào chân 5 V của board.
 
-Nhiều người mới nghĩ có thể dùng một transistor nhỏ làm công tắc bật/tắt động cơ TT trực tiếp từ chân GPIO. Thực tế, động cơ là tải cảm nên khi khóa ngắt bắt buộc phải có diode hồi tiếp, và dòng kẹt của động cơ TT dễ vượt quá giới hạn chịu dòng của 2N2222. Ngay cả với MOSFET, nếu chọn loại có ngưỡng $V_{GS(th)}$ quanh 2 V thì ở mức điều khiển 3,3 V kênh dẫn vẫn có thể chỉ mở một phần, gây nóng và sụt áp. Module TB6612 giải quyết trọn vẹn bài toán này cho hai kênh độc lập (1,2 A liên tục, 3,2 A đỉnh). Bài học này giúp bạn nhận biết chính xác các họ vỏ linh kiện để tránh cắm nhầm IC ổn áp vào vị trí transistor.
+Nhiều người mới nghĩ có thể dùng một transistor nhỏ làm công tắc bật/tắt động cơ TT trực tiếp từ chân GPIO. Thực tế, động cơ là tải cảm nên khi khóa ngắt bắt buộc phải có diode hồi tiếp, và dòng kẹt của động cơ TT dễ vượt quá giới hạn chịu dòng của 2N2222. Ngay cả với MOSFET, nếu chọn loại có ngưỡng $$V_{GS(th)}$$ quanh 2 V thì ở mức điều khiển 3,3 V kênh dẫn vẫn có thể chỉ mở một phần, gây nóng và sụt áp. Module TB6612 giải quyết trọn vẹn bài toán này cho hai kênh độc lập (1,2 A liên tục, 3,2 A đỉnh). Bài học này giúp bạn nhận biết chính xác các họ vỏ linh kiện để tránh cắm nhầm IC ổn áp vào vị trí transistor.
 
 ## Vỏ linh kiện và nguyên tắc đọc ký hiệu trên thân
 
@@ -66,13 +65,13 @@ Nguyên tắc bắt buộc là luôn đọc rõ ký hiệu in trên mặt phẳn
 
 Đối với IC vỏ **DIP** (hai hàng chân song song), bạn đặt đầu có rãnh khuyết hoặc dấu chấm hướng lên trên: chân số 1 nằm ở góc trên bên trái, sau đó đánh số tăng dần xuống hết cạnh trái rồi vòng lên hết cạnh phải (theo chiều ngược kim đồng hồ khi nhìn từ mặt trên). Quy tắc này cũng rất hữu ích khi bạn lắp các IC chuyển mức logic bắc ngang rãnh giữa breadboard.
 
-## Transistor lưỡng cực, MOSFET và hiểu lầm về $V_{GS(th)}$
+## Transistor lưỡng cực, MOSFET và hiểu lầm về $$V_{GS(th)}$$
 
 **Transistor lưỡng cực NPN** khi làm việc như công tắc cần có dòng điều khiển đi vào cực bazơ (thường chọn khoảng 1/10 dòng colectơ) qua một điện trở từ chân GPIO. Với tải 150 mA, dòng bazơ cần khoảng 15 mA — đã sát ngưỡng khuyến nghị của GPIO. Nếu động cơ kẹt ở 800 mA, dòng bazơ tương ứng lên tới ~80 mA, vượt xa khả năng cấp dòng của GPIO lẫn giới hạn của chính 2N2222. Ngoài ra, khi transistor ngắt đột ngột, cuộn dây động cơ sinh xung áp ngược nên bắt buộc phải mắc diode hồi tiếp (vạch catot hướng về cực dương nguồn động cơ) để bảo vệ cực colectơ.
 
-**MOSFET** hoạt động theo nguyên lý điều khiển bằng điện áp đặt lên cực cổng (gate) thay vì duy trì dòng liên tục. Khi đóng cắt thông thường, cực cổng gần như không rút dòng tĩnh; điện trở kênh dẫn $R_{DS(on)}$ phụ thuộc vào mức điện áp cổng so với cực nguồn ($V_{GS}$). Cần đặc biệt lưu ý: thông số điện áp ngưỡng $V_{GS(th)}$ trên datasheet chỉ là mốc mà tại đó MOSFET *bắt đầu* dẫn một dòng thử rất nhỏ (thường khoảng 250 µA), **không phải** mức điện áp để MOSFET dẫn bão hòa hoàn toàn. Nhiều MOSFET ghi $V_{GS(th)}$ trong khoảng 2–4 V nhưng chỉ đảm bảo $R_{DS(on)}$ thấp tại $V_{GS} = 4{,}5\ \mathrm{V}$ hoặc $10\ \mathrm{V}$. Nếu điều khiển cực cổng chỉ ở mức "vừa qua ngưỡng" (như 3,3 V), MOSFET sẽ rơi vào vùng tuyến tính, gây sụt áp lớn, tỏa nhiệt mạnh và làm động cơ chạy yếu.
+**MOSFET** hoạt động theo nguyên lý điều khiển bằng điện áp đặt lên cực cổng (gate) thay vì duy trì dòng liên tục. Khi đóng cắt thông thường, cực cổng gần như không rút dòng tĩnh; điện trở kênh dẫn $$R_{DS(on)}$$ phụ thuộc vào mức điện áp cổng so với cực nguồn ($$V_{GS}$$). Cần đặc biệt lưu ý: thông số điện áp ngưỡng $$V_{GS(th)}$$ trên datasheet chỉ là mốc mà tại đó MOSFET *bắt đầu* dẫn một dòng thử rất nhỏ (thường khoảng 250 µA), **không phải** mức điện áp để MOSFET dẫn bão hòa hoàn toàn. Nhiều MOSFET ghi $$V_{GS(th)}$$ trong khoảng 2–4 V nhưng chỉ đảm bảo $$R_{DS(on)}$$ thấp tại $$V_{GS} = 4{,}5\ \mathrm{V}$$ hoặc $$10\ \mathrm{V}$$. Nếu điều khiển cực cổng chỉ ở mức "vừa qua ngưỡng" (như 3,3 V), MOSFET sẽ rơi vào vùng tuyến tính, gây sụt áp lớn, tỏa nhiệt mạnh và làm động cơ chạy yếu.
 
-**MOSFET mức logic (logic-level MOSFET)** là loại được nhà sản xuất công bố $R_{DS(on)}$ thấp ngay ở mức $V_{GS}$ nhỏ (như 2,5 V hoặc 4,5 V). Dù vậy, dùng một MOSFET rời làm khóa phía thấp cho động cơ TT vẫn chỉ quay được một chiều và vẫn cần diode hồi tiếp. Vì robot cần điều khiển hai động cơ quay thuận/nghịch bằng PWM, ta dùng mạch cầu H tích hợp sẵn MOSFET là TB6612 thay vì tự ráp mảng transistor rời trên breadboard.
+**MOSFET mức logic (logic-level MOSFET)** là loại được nhà sản xuất công bố $$R_{DS(on)}$$ thấp ngay ở mức $$V_{GS}$$ nhỏ (như 2,5 V hoặc 4,5 V). Dù vậy, dùng một MOSFET rời làm khóa phía thấp cho động cơ TT vẫn chỉ quay được một chiều và vẫn cần diode hồi tiếp. Vì robot cần điều khiển hai động cơ quay thuận/nghịch bằng PWM, ta dùng mạch cầu H tích hợp sẵn MOSFET là TB6612 thay vì tự ráp mảng transistor rời trên breadboard.
 
 ## IC ổn áp tuyến tính và công suất tỏa nhiệt
 
@@ -118,7 +117,7 @@ Dù đã kiểm tra tốt một con 2N2222, bạn vẫn không dùng nó để k
 | Hai linh kiện vỏ TO-92 nhưng cắm chung sơ đồ chân không chạy | Khác mã linh kiện, hoặc nhầm cặp 2N2222 với P2N2222 | Đọc chính xác mã in trên thân và tra đúng datasheet từng loại |
 | Thang diode báo ngắn mạch cả hai chiều trên mọi chân | Linh kiện đã hỏng, hoặc đang đo khi còn hàn trên mạch có nhánh song song | Tháo linh kiện ra khỏi mạch; nếu vẫn chập thì loại bỏ |
 | IC ổn áp nóng gắt khi cấp 12 V vào chân 5 V | Tổn hao nhiệt tuyến tính lớn và quá áp trên đường nguồn USB | Ngắt nguồn 12 V ngay; cấp nguồn board bằng USB và nối pin động cơ riêng vào VM |
-| Cực cổng MOSFET nguội nhưng động cơ quay yếu và thân FET rất nóng | Điện áp $V_{GS}$ chỉ gần mức ngưỡng $V_{GS(th)}$ nên kênh chưa dẫn bão hòa | Dùng mạch lái chuyên dụng TB6612 thay vì điều khiển MOSFET rời ở vùng ngưỡng |
+| Cực cổng MOSFET nguội nhưng động cơ quay yếu và thân FET rất nóng | Điện áp $$V_{GS}$$ chỉ gần mức ngưỡng $$V_{GS(th)}$$ nên kênh chưa dẫn bão hòa | Dùng mạch lái chuyên dụng TB6612 thay vì điều khiển MOSFET rời ở vùng ngưỡng |
 
 **Lưu ý an toàn:** Không cấp nguồn động cơ hay nguồn 12 V trong bài thực hành này; chỉ dùng thang đo diode trên linh kiện rời. Trên các mạch đã cấp điện về sau, cần cẩn thận vì tai kim loại của vỏ TO-220 có thể vừa nóng vừa nối trực tiếp với một chân điện bên trong.
 
@@ -129,7 +128,7 @@ Dù đã kiểm tra tốt một con 2N2222, bạn vẫn không dùng nó để k
 ## Bài tập
 
 1. Trên một IC vỏ DIP có rãnh khuyết, khi nhìn từ mặt trên với rãnh hướng lên trên, chân số 1 nằm ở đâu và thứ tự chân chạy theo chiều nào?
-2. Một datasheet MOSFET ghi $V_{GS(th)}$ từ 2 V đến 4 V tại dòng thử $250\ \mu\mathrm{A}$, nhưng thông số $R_{DS(on)}$ chỉ được công bố tại $V_{GS} = 10\ \mathrm{V}$. Vì sao không thể lập luận "ngưỡng chỉ 2 V nên chân GPIO 3,3 V kéo động cơ thoải mái"?
+2. Một datasheet MOSFET ghi $$V_{GS(th)}$$ từ 2 V đến 4 V tại dòng thử $$250\ \mu\mathrm{A}$$, nhưng thông số $$R_{DS(on)}$$ chỉ được công bố tại $$V_{GS} = 10\ \mathrm{V}$$. Vì sao không thể lập luận "ngưỡng chỉ 2 V nên chân GPIO 3,3 V kéo động cơ thoải mái"?
 3. Tính công suất tỏa nhiệt của IC ổn áp 7805 khi hạ áp từ 12 V xuống 5 V ở dòng tải 300 mA. Vỏ TO-220 trong trường hợp này có cần gắn thêm tản nhiệt không?
 4. Có người đề xuất dùng 2N2222 làm công tắc phía thấp cho động cơ TT có dòng kẹt 0,8 A, chọn dòng bazơ bằng 1/10 dòng colectơ lấy trực tiếp từ chân GPIO. Hãy tính dòng bazơ yêu cầu và nêu linh kiện bảo vệ còn thiếu khi transistor ngắt.
 5. Vì sao một linh kiện vỏ TO-92 bị mờ mất chữ còn nguy hiểm hơn cả việc không có linh kiện thay thế nếu định dùng nó thay cho ổn áp 3,3 V của ESP32?

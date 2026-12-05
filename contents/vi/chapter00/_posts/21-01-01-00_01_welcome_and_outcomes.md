@@ -71,7 +71,7 @@ Bạn sẽ bắt đầu bằng kỹ năng nhận diện phần cứng cơ bản:
 
 Tiếp theo là phần firmware trên ESP32 hoặc Raspberry Pi Pico. Chương 02 hướng dẫn nạp chương trình vào vi điều khiển, còn Chương 03 đưa bạn vào cấu trúc mã nguồn đặc trưng cho robot: chân GPIO, định thời và điều chế độ rộng xung (PWM). PWM là kỹ thuật giữ một chân ở mức logic cao trong một tỷ lệ nhất định của mỗi chu kỳ ngắn, từ đó mạch lái động cơ chuyển đổi thành mức công suất cấp cho động cơ.
 
-Từ Chương 04 đến Chương 06, bạn bổ sung cảm biến, mạch lái động cơ và lắp ráp cơ khí cho hệ hai bánh chủ động. Chương 07 là bài nghiệm thu Capstone A: bạn gửi lệnh tiến, xoay hoặc dừng qua cổng serial USB (hoặc qua một trang Wi-Fi đơn giản nếu dùng ESP32) trong trạng thái bánh xe nhấc khỏi mặt bàn. Một bộ đếm thời gian sẽ lưu lại thời điểm nhận lệnh hợp lệ gần nhất. Gọi $t_{\mathrm{last}}$ là mốc thời gian đó và $t_{\mathrm{now}}$ là thời điểm hiện tại trong vòng lặp điều khiển. Khoảng thời gian mất lệnh được tính là:
+Từ Chương 04 đến Chương 06, bạn bổ sung cảm biến, mạch lái động cơ và lắp ráp cơ khí cho hệ hai bánh chủ động. Chương 07 là bài nghiệm thu Capstone A: bạn gửi lệnh tiến, xoay hoặc dừng qua cổng serial USB (hoặc qua một trang Wi-Fi đơn giản nếu dùng ESP32) trong trạng thái bánh xe nhấc khỏi mặt bàn. Một bộ đếm thời gian sẽ lưu lại thời điểm nhận lệnh hợp lệ gần nhất. Gọi $$t_{\mathrm{last}}$$ là mốc thời gian đó và $$t_{\mathrm{now}}$$ là thời điểm hiện tại trong vòng lặp điều khiển. Khoảng thời gian mất lệnh được tính là:
 
 $$
 t_{\mathrm{silence}} = t_{\mathrm{now}} - t_{\mathrm{last}}.
@@ -83,7 +83,7 @@ $$
 t_{\mathrm{silence}} > 300\,\mathrm{ms} \implies \text{duty PWM} = 0.
 $$
 
-Dấu lớn hơn ở đây là bất đẳng thức chặt: lệnh đến đúng mốc 300 ms vẫn được coi là hợp lệ. Hôm nay bạn chưa cần lập trình vòng lặp này, nhưng cần hiểu ý nghĩa vật lý của nó. Ở tốc độ chậm $0{,}3\,\mathrm{m/s}$, robot vẫn có thể trôi thêm khoảng 9 cm trong khoảng thời gian chờ đó:
+Dấu lớn hơn ở đây là bất đẳng thức chặt: lệnh đến đúng mốc 300 ms vẫn được coi là hợp lệ. Hôm nay bạn chưa cần lập trình vòng lặp này, nhưng cần hiểu ý nghĩa vật lý của nó. Ở tốc độ chậm $$0{,}3\,\mathrm{m/s}$$, robot vẫn có thể trôi thêm khoảng 9 cm trong khoảng thời gian chờ đó:
 
 $$
 s \approx 0{,}3\,\mathrm{m/s} \times 0{,}3\,\mathrm{s} = 0{,}09\,\mathrm{m}.
@@ -155,7 +155,7 @@ Tiếp theo, đặt ba khung giờ cố định trong bảy ngày tới với t�
 
 ## Ví dụ làm sẵn
 
-Hà bắt đầu học vào tối thứ Tư bằng laptop Windows và chưa có linh kiện. Kế hoạch 6 giờ mỗi tuần trong 12 tuần cho tổng $6 \times 12 = 72$ giờ, nhưng đến tuần 8 cô phải đi công tác nên Chương 07 rơi đúng vào tuần không có mặt ở nhà. Cô điều chỉnh sang kế hoạch 5 giờ mỗi tuần trong 14 tuần (tổng 70 giờ), vẫn đủ hoàn thành Chương 00–10 nếu duy trì đều buổi thực hành. Cô ghi rõ các mốc: tuần 1–3 học Chương 00–01, tuần 4–6 học Chương 02–03, tuần 7–11 học Chương 04–07, tuần 12–14 học Chương 08–10, còn Chương 11–12 để tùy chọn sau khi robot đã biết tự dừng khi mất lệnh.
+Hà bắt đầu học vào tối thứ Tư bằng laptop Windows và chưa có linh kiện. Kế hoạch 6 giờ mỗi tuần trong 12 tuần cho tổng $$6 \times 12 = 72$$ giờ, nhưng đến tuần 8 cô phải đi công tác nên Chương 07 rơi đúng vào tuần không có mặt ở nhà. Cô điều chỉnh sang kế hoạch 5 giờ mỗi tuần trong 14 tuần (tổng 70 giờ), vẫn đủ hoàn thành Chương 00–10 nếu duy trì đều buổi thực hành. Cô ghi rõ các mốc: tuần 1–3 học Chương 00–01, tuần 4–6 học Chương 02–03, tuần 7–11 học Chương 04–07, tuần 12–14 học Chương 08–10, còn Chương 11–12 để tùy chọn sau khi robot đã biết tự dừng khi mất lệnh.
 
 Trong cùng mục sổ lab, Hà chép lại quy tắc 300 ms. Trường serial ghi `không có — chưa có board`, ảnh ghi `không có`, lỗi ghi `chưa cấp nguồn`, và cách khắc phục ghi `đã chốt lịch theo từng tuần trước khi mở trang mua sắm`. Khung giờ 20:00–21:30 tối thứ Năm được đặt làm buổi thực hành với tiêu đề "viết thẻ an toàn, chưa hàn". Ghi chép như vậy là đạt yêu cầu.
 
@@ -171,7 +171,7 @@ Trong cùng mục sổ lab, Hà chép lại quy tắc 300 ms. Trường serial g
 2. So sánh hai kế hoạch học: Kế hoạch P là 4 giờ/tuần trong 16 tuần; Kế hoạch Q là 6 giờ/tuần trong 12 tuần. Tính tổng số giờ của mỗi kế hoạch và cho biết kế hoạch nào vẫn giữ được quỹ thời gian hợp lý mà không cắt xén tuần dành cho bài nghiệm thu nhấc bánh.
 3. Một mục sổ lab chỉ có ngày, ảnh đèn LED sáng và dòng chữ "chạy được", thiếu cả đoạn serial lẫn mục "cái gì hỏng". Khi cần gỡ lỗi về sau, bạn sẽ mất hai thông tin thực tế quan trọng nào?
 4. Một người học muốn bắt đầu tuần 2 bằng việc chạy notebook huấn luyện mô hình ACT trong LeRobot. Họ đang bỏ qua những mốc nền tảng nào, và những hành vi vật lý nào của robot chưa hề được notebook đó kiểm chứng?
-5. Giả sử lệnh điều khiển được gửi đều đặn mỗi $100\,\mathrm{ms}$. Cần bao nhiêu chu kỳ mất lệnh liên tiếp để thỏa mãn điều kiện $t_{\mathrm{silence}} > 300\,\mathrm{ms}$? Sau đúng ba chu kỳ mất lệnh, động cơ đã bắt buộc phải dừng chưa?
+5. Giả sử lệnh điều khiển được gửi đều đặn mỗi $$100\,\mathrm{ms}$$. Cần bao nhiêu chu kỳ mất lệnh liên tiếp để thỏa mãn điều kiện $$t_{\mathrm{silence}} > 300\,\mathrm{ms}$$? Sau đúng ba chu kỳ mất lệnh, động cơ đã bắt buộc phải dừng chưa?
 
 <details>
 <summary>Gợi ý đáp án</summary>

@@ -87,7 +87,7 @@ Liên hệ với biểu diễn $$x_{t-1} = f(x_t, \text{observation})$$: ở cá
 
 ## Áp dụng cùng trực giác cho cánh tay SO-101
 
-Xe Capstone có vector hành động 2 chiều $(v, \omega)$, còn cánh tay follower SO-101 có 6 động cơ (`pan`, `lift`, `elbow`, `wrist flex`, `wrist roll`, `gripper`). Hai mẫu gắp một khối vật thể từ hai phía tương ứng hai vector 6 chiều khác nhau; việc lấy trung bình từng khớp có thể tạo ra tư thế cánh tay đâm xuyên qua vật thể — hoàn toàn tương đồng với hiện tượng triệt tiêu yaw khi tránh ghế. Nếu huấn luyện Diffusion Policy trên tập dữ liệu của SO-101, mô hình sẽ chọn một trong hai cách gắp; nó không liên quan gì đến `/cmd_vel` của xe trừ khi bạn dùng đúng bộ khóa hành động $(v, \omega)$.
+Xe Capstone có vector hành động 2 chiều $$(v, \omega)$$, còn cánh tay follower SO-101 có 6 động cơ (`pan`, `lift`, `elbow`, `wrist flex`, `wrist roll`, `gripper`). Hai mẫu gắp một khối vật thể từ hai phía tương ứng hai vector 6 chiều khác nhau; việc lấy trung bình từng khớp có thể tạo ra tư thế cánh tay đâm xuyên qua vật thể — hoàn toàn tương đồng với hiện tượng triệt tiêu yaw khi tránh ghế. Nếu huấn luyện Diffusion Policy trên tập dữ liệu của SO-101, mô hình sẽ chọn một trong hai cách gắp; nó không liên quan gì đến `/cmd_vel` của xe trừ khi bạn dùng đúng bộ khóa hành động $$(v, \omega)$$.
 
 Trên tài liệu imitation learning của LeRobot tại thời điểm đối chiếu, lệnh ví dụ `lerobot-train` đang dùng `--policy.type=act`, còn `diffusion` là một lớp con (subclass) đăng ký trong mã nguồn. Ở [bài lab SO-101]({% multilang_post_url contents/chapter12/12_06_so101_arm_lab %}), bạn sẽ kiểm tra tệp cấu hình trước khi thay đổi `policy.type` (vẫn không yêu cầu GPU).
 

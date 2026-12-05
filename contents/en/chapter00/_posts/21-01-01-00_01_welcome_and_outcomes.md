@@ -50,7 +50,7 @@ You begin with component literacy: a breadboard row, a motor driver, a USB cable
 
 Firmware comes next, on an ESP32 or a Raspberry Pi Pico. Chapter 02 gets a program onto the chip. Chapter 03 makes it behave like robot code: pins, timing, and PWM. PWM, pulse-width modulation, is a pin that is high for a fraction of a short period. The motor driver turns that fraction into how hard a motor is asked to turn.
 
-Chapters 04 through 06 add sensors, the driver, and the mechanics of two driven wheels. Chapter 07 is the acceptance test. You send forward, spin, or stop, over USB serial or, later, a small Wi-Fi page if you chose an ESP32. The wheels stay in the air. A timer remembers the last valid command. Let $t_{\mathrm{last}}$ be that timestamp and $t_{\mathrm{now}}$ the time in the control loop. Silence is
+Chapters 04 through 06 add sensors, the driver, and the mechanics of two driven wheels. Chapter 07 is the acceptance test. You send forward, spin, or stop, over USB serial or, later, a small Wi-Fi page if you chose an ESP32. The wheels stay in the air. A timer remembers the last valid command. Let $$t_{\mathrm{last}}$$ be that timestamp and $$t_{\mathrm{now}}$$ the time in the control loop. Silence is
 
 $$
 t_{\mathrm{silence}} = t_{\mathrm{now}} - t_{\mathrm{last}}.
@@ -62,7 +62,7 @@ $$
 t_{\mathrm{silence}} > 300\,\mathrm{ms} \implies \text{PWM duty} = 0.
 $$
 
-The inequality is strict, so a command that lands exactly on 300 ms still counts as fresh. You will not flash this loop today. At a slow hobby speed of $0.3\,\mathrm{m/s}$ the robot can creep about 9 cm during that window:
+The inequality is strict, so a command that lands exactly on 300 ms still counts as fresh. You will not flash this loop today. At a slow hobby speed of $$0.3\,\mathrm{m/s}$$ the robot can creep about 9 cm during that window:
 
 $$
 s \approx 0.3\,\mathrm{m/s} \times 0.3\,\mathrm{s} = 0.09\,\mathrm{m}.
@@ -126,7 +126,7 @@ Place three calendar blocks in the next seven days that add up to 4–6 hours, n
 
 ## Worked example
 
-Hà starts on a Wednesday night with a Windows laptop and no parts. She computes two calendars before she picks one. A compressed plan of 6 hours a week for 12 weeks is $6 \times 12 = 72$ hours, but week 8 is a family trip, so Chapter 07 would land on a week she is not home. A 5-hour week for 14 weeks is 70 hours and still finishes Chapters 00–10 if she keeps the bench sitting. She writes the checkpoints as: weeks 1–3 Chapters 00–01, weeks 4–6 Chapters 02–03, weeks 7–11 Chapters 04–07, weeks 12–14 Chapters 08–10, Chapters 11–12 optional after the robot stops on silence.
+Hà starts on a Wednesday night with a Windows laptop and no parts. She computes two calendars before she picks one. A compressed plan of 6 hours a week for 12 weeks is $$6 \times 12 = 72$$ hours, but week 8 is a family trip, so Chapter 07 would land on a week she is not home. A 5-hour week for 14 weeks is 70 hours and still finishes Chapters 00–10 if she keeps the bench sitting. She writes the checkpoints as: weeks 1–3 Chapters 00–01, weeks 4–6 Chapters 02–03, weeks 7–11 Chapters 04–07, weeks 12–14 Chapters 08–10, Chapters 11–12 optional after the robot stops on silence.
 
 She copies the 300 ms stop into the same note, without pretending to flash it. The serial field says `none — no board yet`. The photo field says `none`. What broke: nothing powered. What fixed it: she wrote the week numbers before opening a shop tab. Thursday 20:00–21:30 is Bench, labelled "safety card, still no soldering." That file is a pass. She has not flashed a board.
 
@@ -165,7 +165,7 @@ Suppose your desk robot has wheel radius $$R = 0.0325\text{ m}$$ (65 mm diameter
 2. Compare two calendars. Plan P is 4 hours a week for 16 weeks. Plan Q is 6 hours a week for 12 weeks. Compute the total hours of each. Which one still has a honest place for Chapters 11 and 12 without stealing the week of the wheels-up test?
 3. A journal entry has a date, a photo of a glowing LED, and the words "it worked." The serial snippet is missing and "what broke" is missing. Name the two facts a later debugging session cannot recover from this entry.
 4. A friend wants to start week 2 with a LeRobot ACT training notebook. Which checkpoint does that skip, and what physical behaviour of your future robot will the notebook not have tested?
-5. Commands are sent every $100\,\mathrm{ms}$. How many consecutive missed commands does it take until $t_{\mathrm{silence}} > 300\,\mathrm{ms}$? After exactly three missed periods, are the motors required to be off?
+5. Commands are sent every $$100\,\mathrm{ms}$$. How many consecutive missed commands does it take until $$t_{\mathrm{silence}} > 300\,\mathrm{ms}$$? After exactly three missed periods, are the motors required to be off?
 
 <details>
 <summary>Suggested answers</summary>

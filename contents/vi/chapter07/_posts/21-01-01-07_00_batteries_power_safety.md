@@ -79,7 +79,7 @@ $$
 I_{\text{C}} = C \times \frac{Q_{\mathrm{mAh}}}{1000}
 $$
 
-Ví dụ, một cell 18650 ghi 2500 mAh và 10C có $I_{\text{C}} = 10 \times 2{,}5 = 25$ A. Đây là mức dòng xả khả dụng theo nhãn, tuyệt đối không phải lý do để bỏ cầu chì. Hai động cơ TT không bao giờ cần tới 25 A, nhưng nếu tua-vít vô tình làm chập cực pin, cell vẫn có thể phóng ra dòng lớn ngay tức thì. Cầu chì cần thiết chính vì pin có khả năng cấp dòng ngắn mạch cao.
+Ví dụ, một cell 18650 ghi 2500 mAh và 10C có $$I_{\text{C}} = 10 \times 2{,}5 = 25$$ A. Đây là mức dòng xả khả dụng theo nhãn, tuyệt đối không phải lý do để bỏ cầu chì. Hai động cơ TT không bao giờ cần tới 25 A, nhưng nếu tua-vít vô tình làm chập cực pin, cell vẫn có thể phóng ra dòng lớn ngay tức thì. Cầu chì cần thiết chính vì pin có khả năng cấp dòng ngắn mạch cao.
 
 Dung lượng thực của cell 18650 hiếm khi vượt quá khoảng 3500 mAh; những nhãn in 9900 mAh là thông số ảo, như đã cảnh báo trong bài mua sắm ở Chương 00.
 
@@ -89,7 +89,7 @@ Mạch hạ áp (buck converter) dùng trong khóa học thường là loại d�
 
 Cầu chì phải lắp trên nhánh cực dương, ngay sau công tắc nguồn và trước điểm rẽ sang VM của driver và đầu vào mạch buck. Dòng định mức của cầu chì cần cao hơn dòng vận hành thực tế nhưng thấp hơn ngưỡng gây cháy đoạn dây nhỏ nhất trong mạch.
 
-Để ước lượng ban đầu, hãy đo dòng tiêu thụ thực tế của cả xe khi hai động cơ chạy trên sàn không bị kẹt, gọi là $I_{\mathrm{run}}$. Cầu chì tác động chậm có định mức khoảng $1{,}5$ đến $2$ lần $I_{\mathrm{run}}$ sẽ chịu được xung dòng khởi động. Với hai động cơ TT chạy nguồn 2S trong khóa học này, mức cầu chì thường chốt ở **2 A hoặc 3 A** sau khi đã đo thực tế (khớp với checklist Chương 07). Nếu $I_{\mathrm{run}}$ đo được đã lên tới 2,5 A thì không nên gắn cầu chì 2 A rồi đổ lỗi cho động cơ hỏng khi đứt chì; hãy đo kiểm lại trước khi đổi cỡ cầu chì hoặc điều chỉnh chế độ chạy.
+Để ước lượng ban đầu, hãy đo dòng tiêu thụ thực tế của cả xe khi hai động cơ chạy trên sàn không bị kẹt, gọi là $$I_{\mathrm{run}}$$. Cầu chì tác động chậm có định mức khoảng $1{,}5$ đến $2$ lần $$I_{\mathrm{run}}$$ sẽ chịu được xung dòng khởi động. Với hai động cơ TT chạy nguồn 2S trong khóa học này, mức cầu chì thường chốt ở **2 A hoặc 3 A** sau khi đã đo thực tế (khớp với checklist Chương 07). Nếu $$I_{\mathrm{run}}$$ đo được đã lên tới 2,5 A thì không nên gắn cầu chì 2 A rồi đổ lỗi cho động cơ hỏng khi đứt chì; hãy đo kiểm lại trước khi đổi cỡ cầu chì hoặc điều chỉnh chế độ chạy.
 
 Dây cắm Dupont chỉ dùng cho tín hiệu điều khiển. Dòng điện cấp cho động cơ phải đi qua dây đồng mềm đủ tiết diện, bắt trực tiếp vào cầu đấu vít trên mạch driver. Độ sụt áp trên dây dẫn tuân theo:
 
@@ -115,11 +115,11 @@ $$
 I_{\text{C}} = 25 \times 2{,}2 = 55~\mathrm{A}
 $$
 
-Xe đo được $I_{\mathrm{run}} = 0{,}8$ A khi chạy thẳng chậm và xung dòng kẹt ngắn khoảng 2 A. Khi đó, cầu chì 2 A hoặc 3 A là lựa chọn hợp lý: cao hơn dòng chạy 0,8 A, thấp hơn nhiều so với 55 A và bảo vệ tốt gần ngưỡng dòng kẹt. Thông số 25C không phải lý do để lắp cầu chì 50 A — nếu làm vậy, dây dẫn sẽ cháy trước khi cầu chì kịp ngắt.
+Xe đo được $$I_{\mathrm{run}} = 0{,}8$$ A khi chạy thẳng chậm và xung dòng kẹt ngắn khoảng 2 A. Khi đó, cầu chì 2 A hoặc 3 A là lựa chọn hợp lý: cao hơn dòng chạy 0,8 A, thấp hơn nhiều so với 55 A và bảo vệ tốt gần ngưỡng dòng kẹt. Thông số 25C không phải lý do để lắp cầu chì 50 A — nếu làm vậy, dây dẫn sẽ cháy trước khi cầu chì kịp ngắt.
 
 Với mạch buck: giả sử điện áp pin đo không tải là 8,1 V. Khi ESP32 vẫn để rời bên ngoài, bạn vặn biến trở cho đến khi đồng hồ trên hai cực ra báo 5,02 V rồi mới cấp vào phần logic. Nếu cắm ESP32 trước khi chỉnh, điện áp đầu ra ban đầu có thể đang ở mức 8 V và làm hỏng mạch ngay lập tức.
 
-Với pack LiFePO4 2S: điện áp đầy xấp xỉ $3{,}65 \times 2 = 7{,}3$ V, vẫn đủ nằm trong dải hoạt động 3–9 V của động cơ TT. Một bộ sạc dừng ở 8,4 V là bộ sạc sai hóa học; cần ghi rõ điều này vào sổ trước khi cắm giắc.
+Với pack LiFePO4 2S: điện áp đầy xấp xỉ $$3{,}65 \times 2 = 7{,}3$$ V, vẫn đủ nằm trong dải hoạt động 3–9 V của động cơ TT. Một bộ sạc dừng ở 8,4 V là bộ sạc sai hóa học; cần ghi rõ điều này vào sổ trước khi cắm giắc.
 
 ## Lab
 
@@ -145,11 +145,11 @@ Các trang tìm kiếm tham khảo (giá thay đổi theo thời điểm): [Hsho
 2. Đo điện áp hở mạch của từng cell hoặc từng dây cân bằng tiếp cận được. Cell 18650 hoặc LiPo đơn cần nằm trong khoảng 3,4 V đến 4,20 V trước khi lắp vào đế; nếu dưới khoảng 2,5 V, tuyệt đối không sạc.
 3. Vẽ sơ đồ cây nguồn vào `lab-notes.md` với đủ bảy khối như hình minh họa: pin, công tắc, cầu chì, nhánh VM, mạch buck, ESP32 và mass chung. Đánh dấu rõ vùng cấm: cực dương pin không được nối trực tiếp vào chân 5 V hay 3,3 V của vi điều khiển.
 4. Nếu đã có pin và mạch buck: đảm bảo bánh xe được nhấc khỏi bàn (hoặc chưa gắn động cơ). Cấp nguồn pin qua công tắc và cầu chì, vặn biến trở mạch buck đến 5,0 V ± 0,05 V và chụp ảnh màn hình đồng hồ trước khi nghĩ đến việc cắm ESP32.
-5. Tính $I_{\text{C}}$ từ nhãn pin (nếu có) và ghi rõ một câu khẳng định không dùng con số này để chọn cầu chì. Ghi cỡ cầu chì sẽ lắp (2 A hoặc 3 A) cùng giá trị $I_{\mathrm{run}}$ đã đo (hoặc ghi `chưa đo`).
+5. Tính $$I_{\text{C}}$$ từ nhãn pin (nếu có) và ghi rõ một câu khẳng định không dùng con số này để chọn cầu chì. Ghi cỡ cầu chì sẽ lắp (2 A hoặc 3 A) cùng giá trị $$I_{\mathrm{run}}$$ đã đo (hoặc ghi `chưa đo`).
 
 ### Kết quả mong đợi
 
-Sổ tay `lab-notes.md` ghi đầy đủ tên hóa học pin, ngưỡng điện áp đầy cho phép, số đo hoặc ảnh đồng hồ đầu ra buck 5,0 V (hoặc ghi chú chưa có buck), sơ đồ cây nguồn đủ bảy khối và câu xác nhận không chọn cầu chì theo $I_{\text{C}}$.
+Sổ tay `lab-notes.md` ghi đầy đủ tên hóa học pin, ngưỡng điện áp đầy cho phép, số đo hoặc ảnh đồng hồ đầu ra buck 5,0 V (hoặc ghi chú chưa có buck), sơ đồ cây nguồn đủ bảy khối và câu xác nhận không chọn cầu chì theo $$I_{\text{C}}$$.
 
 ### Lỗi thường gặp
 
@@ -159,7 +159,7 @@ Sổ tay `lab-notes.md` ghi đầy đủ tên hóa học pin, ngưỡng điện 
 | ESP32 reset đúng lúc motor kéo | Motor và logic chung một nguồn yếu, hoặc mass không chung, hoặc dây motor đi qua breadboard |
 | TP4056 trên đế 2S | Tháo. Sạc từng cell 18650. LiPo 2S cần sạc cân bằng |
 | LiFePO4 báo đầy ở 8,4 V | Sai hồ sơ sạc. Ngừng. Tìm sạc ghi LiFePO4 |
-| Chì 2 A nổ khi chưa kẹt bánh | $I_{\mathrm{run}}$ đã cao hơn mức chì, hoặc chập VM xuống mass phía sau chì. Đo dòng, đừng tăng chì trước khi tìm chập |
+| Chì 2 A nổ khi chưa kẹt bánh | $$I_{\mathrm{run}}$$ đã cao hơn mức chì, hoặc chập VM xuống mass phía sau chì. Đo dòng, đừng tăng chì trước khi tìm chập |
 | Cell nóng trên bàn, không tải | Ngừng. Không sạc. Có thể chập trong hoặc BMS hỏng |
 
 ## Video tham khảo
@@ -174,7 +174,7 @@ Video ngắn (Facebook Reel) dưới đây của Hoàng Quân (Cơ điện tử 
 
 ## Bài tập
 
-1. Nhãn một pack LiPo 3S ghi 1500 mAh, 30C. Tính $I_{\text{C}}$, và giải thích vì sao xe hai động cơ TT vẫn không lắp cầu chì 40 A.
+1. Nhãn một pack LiPo 3S ghi 1500 mAh, 30C. Tính $$I_{\text{C}}$$, và giải thích vì sao xe hai động cơ TT vẫn không lắp cầu chì 40 A.
 2. Hai cell 18650 đo được 4,18 V và 3,71 V. Bạn có được lắp ngay hai cell này vào đế nối tiếp 2S để chạy không? Cần sạc như thế nào?
 3. Mạch buck đo được 5,0 V khi không tải nhưng sụt xuống 4,6 V ngay khi ESP32 bật Wi-Fi. Việc đầu tiên cần kiểm tra hoặc xử lý là gì?
 4. Vì sao mass của mạch buck, mạch driver và ESP32 phải nối thành một nút chung trước khi cấp tín hiệu PWM?
@@ -182,11 +182,11 @@ Video ngắn (Facebook Reel) dưới đây của Hoàng Quân (Cơ điện tử 
 
 ### Gợi ý đáp án
 
-1. $I_{\text{C}} = 30 \times 1{,}5 = 45$ A. Cầu chì dùng để bảo vệ dây dẫn và an toàn người dùng, không chọn theo dòng xả tối đa trên nhãn; dòng cầu chì phải bám theo $I_{\mathrm{run}}$ đo thực tế.
+1. $$I_{\text{C}} = 30 \times 1{,}5 = 45$$ A. Cầu chì dùng để bảo vệ dây dẫn và an toàn người dùng, không chọn theo dòng xả tối đa trên nhãn; dòng cầu chì phải bám theo $$I_{\mathrm{run}}$$ đo thực tế.
 2. Không được lắp nối tiếp khi hai cell lệch nhau gần 0,5 V. Cần sạc riêng từng cell lên khoảng 4,20 V, đo lại để xác nhận cân bằng rồi mới lắp vào đế.
 3. Mạch buck không đáp ứng nổi dòng đỉnh (hoặc dây nguồn quá mảnh gây sụt áp). Cần giảm tải, kiểm tra dây hoặc đổi module buck tốt hơn; tuyệt đối không vặn tăng lên 5,5 V lúc không tải để “bù”.
 4. Dòng điện động cơ phải có đường hồi về nguồn ổn định; nếu không nối chung mass, dòng điện hoặc nhiễu có thể tìm đường hồi qua các chân GPIO làm hỏng vi điều khiển.
-5. Điện áp đầy khoảng $4 \times 3{,}65 = 14{,}6$ V. Không được dùng bộ sạc 16,8 V vì đó là hồ sơ 4,20 V/cell dành cho Li-ion.
+5. Điện áp đầy khoảng $$4 \times 3{,}65 = 14{,}6$$ V. Không được dùng bộ sạc 16,8 V vì đó là hồ sơ 4,20 V/cell dành cho Li-ion.
 
 ## Đọc thêm
 

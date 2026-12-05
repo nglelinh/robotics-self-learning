@@ -30,7 +30,7 @@ Bạn cần hoàn thành và xác nhận bốn tiêu chí đọc hiểu cùng m�
 
 ## Kiến thức cần trước
 
-Hoàn thành các bài từ 12-01 đến 12-06. Xe Capstone vẫn giữ cặp hành động $(v, \omega)$ trừ khi dataset card chỉ rõ đang mô tả cánh tay 6 khớp.
+Hoàn thành các bài từ 12-01 đến 12-06. Xe Capstone vẫn giữ cặp hành động $$(v, \omega)$$ trừ khi dataset card chỉ rõ đang mô tả cánh tay 6 khớp.
 
 ## Vì sao bài này nằm trên lộ trình
 

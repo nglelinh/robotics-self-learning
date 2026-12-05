@@ -157,7 +157,7 @@ while True:
 
 ## Ví dụ tính tay
 
-Giả sử bạn nhấn nút tại $t = 1000$ ms và nhả tại $t = 1600$ ms; tiếp điểm dội trong 8 ms sau mỗi thao tác rồi ổn định. Theo luật 20 ms (tính từ cạnh cuối của đợt dội ở $t = 1008$ ms và $t = 1608$ ms, hoặc tại $t = 1020$ ms và $t = 1620$ ms nếu không có dội thêm sau mốc nhấn/nhả), chương trình xác nhận mức `LOW`, in `press` và bật LED, sau đó xác nhận mức `HIGH`, in `release` và tắt LED. Màn hình chỉ hiển thị:
+Giả sử bạn nhấn nút tại $$t = 1000$$ ms và nhả tại $$t = 1600$$ ms; tiếp điểm dội trong 8 ms sau mỗi thao tác rồi ổn định. Theo luật 20 ms (tính từ cạnh cuối của đợt dội ở $$t = 1008$$ ms và $$t = 1608$$ ms, hoặc tại $$t = 1020$$ ms và $$t = 1620$$ ms nếu không có dội thêm sau mốc nhấn/nhả), chương trình xác nhận mức `LOW`, in `press` và bật LED, sau đó xác nhận mức `HIGH`, in `release` và tắt LED. Màn hình chỉ hiển thị:
 
 ```
 gpio edges
@@ -167,13 +167,13 @@ release
 
 Nếu một lần nhấn tạo ra hàng chục dòng liên tiếp, điều kiện lọc ổn định chưa bọc đúng lệnh in. Nếu màn hình không in gì, hãy dùng đồng hồ đo điện áp tại chân nút: nhả gần 3,3 V và nhấn gần 0 V; nếu trạng thái nhả dao động bất định quanh 0,8 V đến 2 V thì chân đang bị nổi.
 
-Xét thêm một LED có điện áp thuận $V_F = 2{,}1$ V cần dòng 5 mA từ nguồn 3,3 V:
+Xét thêm một LED có điện áp thuận $$V_F = 2{,}1$$ V cần dòng 5 mA từ nguồn 3,3 V:
 
 $$
 R = \frac{3{,}3 - 2{,}1}{0{,}005} = 240\,\Omega.
 $$
 
-Trong bộ linh kiện thông dụng, bạn chọn 220 Ω hoặc 270 Ω. Nếu dùng sẵn điện trở 180 Ω, dòng qua LED khoảng $(3{,}3 - 2{,}1) / 180 \approx 6{,}7$ mA — vẫn nằm trong ngưỡng an toàn và sáng hơn một chút.
+Trong bộ linh kiện thông dụng, bạn chọn 220 Ω hoặc 270 Ω. Nếu dùng sẵn điện trở 180 Ω, dòng qua LED khoảng $$(3{,}3 - 2{,}1) / 180 \approx 6{,}7$$ mA — vẫn nằm trong ngưỡng an toàn và sáng hơn một chút.
 
 ## Bài lab
 
@@ -194,8 +194,8 @@ Nếu serial in `press` bình thường nhưng LED không sáng, kiểm tra lạ
 
 ## Bài tập
 
-1. Một LED đỏ có $V_F = 1{,}8$ V và bạn muốn dòng $I_F = 6$ mA từ nguồn 3,3 V. Tính giá trị điện trở $R$, rồi chọn giá trị tiêu chuẩn gần nhất sao cho dòng thực tế không vượt quá 6 mA.
-2. Trạng thái ổn định chuyển từ `HIGH` sang `LOW` tại $t = 250$ ms và trở lại `HIGH` tại $t = 900$ ms (đã qua bộ lọc 20 ms). Hãy liệt kê các dòng serial in ra và trạng thái LED trong từng khoảng thời gian. Những gì không được phép xuất hiện giữa hai mốc này?
+1. Một LED đỏ có $$V_F = 1{,}8$$ V và bạn muốn dòng $$I_F = 6$$ mA từ nguồn 3,3 V. Tính giá trị điện trở $$R$$, rồi chọn giá trị tiêu chuẩn gần nhất sao cho dòng thực tế không vượt quá 6 mA.
+2. Trạng thái ổn định chuyển từ `HIGH` sang `LOW` tại $$t = 250$$ ms và trở lại `HIGH` tại $$t = 900$$ ms (đã qua bộ lọc 20 ms). Hãy liệt kê các dòng serial in ra và trạng thái LED trong từng khoảng thời gian. Những gì không được phép xuất hiện giữa hai mốc này?
 3. Một sinh viên nối nút giữa 3,3 V và GPIO 4, khai báo `pinMode(4, INPUT_PULLUP)` rồi thắc mắc vì sao LED không đổi trạng thái. Cho biết điện áp tại chân GPIO 4 ở cả hai trạng thái nút và dây cần thay đổi.
 4. Nếu vi điều khiển không có kéo lên nội và bạn chỉ có một điện trở 10 kΩ cùng nút nhấn, điện trở này nối giữa hai điểm nào và dòng qua nó khi đang giữ nút là bao nhiêu?
 
@@ -217,6 +217,6 @@ Nếu serial in `press` bình thường nhưng LED không sáng, kiểm tra lạ
 
 ## Linh kiện cho bài lab
 
-Mức giá dưới đây tham khảo từ Hshop (tính bằng đồng Việt Nam và có thể thay đổi theo thời điểm): nút nhấn tròn 12 mm PBS-11B kèm dây giá 10000₫ tại [hshop.vn/nut-nhan-nha-tron-pbs-11b-12mm-kem-cap](https://hshop.vn/nut-nhan-nha-tron-pbs-11b-12mm-kem-cap) (bất kỳ nút nhấn nhả thường hở hai chân nào đều tương đương về mặt điện); bộ LED giá 20000₫ tại [hshop.vn/bo-5-loai-led-sieu-sang-3mm-thong-dung-5-kind-3mm-transparent-color-led](https://hshop.vn/bo-5-loai-led-sieu-sang-3mm-thong-dung-5-kind-3mm-transparent-color-led) (LED 3 mm hay 5 mm đều áp dụng cùng công thức tính điện trở nối tiếp theo $V_F$).
+Mức giá dưới đây tham khảo từ Hshop (tính bằng đồng Việt Nam và có thể thay đổi theo thời điểm): nút nhấn tròn 12 mm PBS-11B kèm dây giá 10000₫ tại [hshop.vn/nut-nhan-nha-tron-pbs-11b-12mm-kem-cap](https://hshop.vn/nut-nhan-nha-tron-pbs-11b-12mm-kem-cap) (bất kỳ nút nhấn nhả thường hở hai chân nào đều tương đương về mặt điện); bộ LED giá 20000₫ tại [hshop.vn/bo-5-loai-led-sieu-sang-3mm-thong-dung-5-kind-3mm-transparent-color-led](https://hshop.vn/bo-5-loai-led-sieu-sang-3mm-thong-dung-5-kind-3mm-transparent-color-led) (LED 3 mm hay 5 mm đều áp dụng cùng công thức tính điện trở nối tiếp theo $$V_F$$).
 
 Breadboard: [hshop.vn/test-board-cammb-102](https://hshop.vn/test-board-cammb-102). Dây cắm đực–đực 20 cm (40 sợi): [hshop.vn/day-cam-breadboard-duc-duc-20cm-cap-det-40-soi-m-m-jumper-wire](https://hshop.vn/day-cam-breadboard-duc-duc-20cm-cap-det-40-soi-m-m-jumper-wire). Bộ điện trở 1/4 W (có sẵn giá trị 180 Ω và 220 Ω) có thể tìm trên Shopee: [bộ điện trở 1/4W](https://shopee.vn/search?keyword=b%E1%BB%99%20%C4%91i%E1%BB%87n%20tr%E1%BB%9F%201%2F4W). Chưa cần mua động cơ cho chương này và tuyệt đối không nối động cơ vào GPIO.

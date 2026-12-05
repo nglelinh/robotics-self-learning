@@ -149,7 +149,7 @@ Prices move. Order the missing line before you book a Chapter 07 bench, and keep
 
 ### Answer guidance
 
-1. $$r \approx 31.2$$ mm and $$30.4$$ mm. The split is several millimeters, so you reseat and remeasure before you average. 2. Prediction $$3/34 \times 360^\circ \approx 31.8^\circ$$. Error $$|33-31.8|/31.8 \approx 4$$ percent, inside 10 percent, so the ratio row can pass. 3. Ask for the distance between tread contact centers. You are avoiding a straight `cmd_vel` that drives a circle. 4. Reasoning fails until a photo or a dated written plan exists. Hardware-ready also waits on that plan being executed once wires exist, plus the rest of Lesson 08. 5. The sentence should name $$b$$, $$r$$, $$i$$, the linkage or belt or rack result, and the evidence type. No number you did not take.
+1. $$r \approx 31.2$$ mm and $$30.4$$ mm. The split is several millimeters, so you reseat and remeasure before you average. 2. Prediction $$3/34 \times 360^\circ \approx 31.8^\circ$$. Error $$\vert33-31.8\vert/31.8 \approx 4$$ percent, inside 10 percent, so the ratio row can pass. 3. Ask for the distance between tread contact centers. You are avoiding a straight `cmd_vel` that drives a circle. 4. Reasoning fails until a photo or a dated written plan exists. Hardware-ready also waits on that plan being executed once wires exist, plus the rest of Lesson 08. 5. The sentence should name $$b$$, $$r$$, $$i$$, the linkage or belt or rack result, and the evidence type. No number you did not take.
 
 ## Further reading
 

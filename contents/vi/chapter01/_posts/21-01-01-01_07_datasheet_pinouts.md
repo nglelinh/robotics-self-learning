@@ -73,7 +73,7 @@ Hãy luôn đi theo đúng thứ tự sau mà không đảo lộn:
 
 **3. Điều kiện làm việc khuyến nghị (Recommended Operating Conditions).** Đây là vùng hoạt động ổn định mà mọi thông số đặc tính điện phía sau được đo đạc. Lưu ý rằng giới hạn trên trang thông số của module có thể chặt hơn giới hạn của con chip trần do ảnh hưởng của đường mạch đồng và hàng chân header; khi hai tài liệu khác nhau, luôn tuân theo giới hạn chặt hơn.
 
-**4. Các đặc tính điện cần dùng (Electrical Characteristics).** Không cần đọc hết toàn bộ bảng dài mà chỉ trích đúng thông số bạn áp dụng: với mạch lái động cơ, đó là điện áp tối thiểu được nhận là mức cao ($V_{IH,\min}$), điều kiện kéo mức cao cho chân `STBY`, dòng liên tục và dòng đỉnh.
+**4. Các đặc tính điện cần dùng (Electrical Characteristics).** Không cần đọc hết toàn bộ bảng dài mà chỉ trích đúng thông số bạn áp dụng: với mạch lái động cơ, đó là điện áp tối thiểu được nhận là mức cao ($$V_{IH,\min}$$), điều kiện kéo mức cao cho chân `STBY`, dòng liên tục và dòng đỉnh.
 
 **5. Sơ đồ ứng dụng mẫu (Typical Application Circuit).** Ghi nhận cấu trúc chuẩn: tụ lọc đặt sát chân VM, tụ lọc đặt sát chân VCC, nối mass chung, và các chân vào điều khiển từ vi điều khiển. Ngay cả khi module đã hàn sẵn tụ nhỏ, tụ lọc vẫn không thể thay thế sợi dây mass chung giữa ESP32 và mạch lái.
 

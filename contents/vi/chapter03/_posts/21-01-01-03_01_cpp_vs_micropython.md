@@ -130,7 +130,7 @@ $$
 \text{cắt cả hai kênh PWM nếu } t - t_{\text{cmd}} \ge 300\,\mathrm{ms}.
 $$
 
-Nếu đặt một lệnh ngủ 200 ms ở cuối vòng lặp, điều kiện trên chỉ được kiểm tra tại các mốc bội số của 200 ms. Giả sử lệnh cuối tới lúc $t = 0$ (cập nhật $t_{\text{cmd}} = 0$), sau đó vòng lặp ngủ. Các thời điểm kiểm tra kế tiếp là 200 ms, 400 ms, 600 ms. Tại 200 ms, thời gian im lặng vẫn nhỏ hơn 300 ms nên TB6612 giữ nguyên mức PWM cũ. Lần kiểm tra tiếp theo rơi vào 400 ms:
+Nếu đặt một lệnh ngủ 200 ms ở cuối vòng lặp, điều kiện trên chỉ được kiểm tra tại các mốc bội số của 200 ms. Giả sử lệnh cuối tới lúc $$t = 0$$ (cập nhật $$t_{\text{cmd}} = 0$$), sau đó vòng lặp ngủ. Các thời điểm kiểm tra kế tiếp là 200 ms, 400 ms, 600 ms. Tại 200 ms, thời gian im lặng vẫn nhỏ hơn 300 ms nên TB6612 giữ nguyên mức PWM cũ. Lần kiểm tra tiếp theo rơi vào 400 ms:
 
 $$
 t_{\text{dừng}} = \left\lceil \frac{300}{200} \right\rceil \times 200 = 400\,\mathrm{ms}.

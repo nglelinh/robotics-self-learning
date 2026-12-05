@@ -157,7 +157,7 @@ Giá bán có thể thay đổi theo thời điểm. Hãy đặt sớm các linh
 ### Gợi ý đáp án
 
 1. Hai bán kính lần lượt là $$r \approx 31.2$$ mm và $$30.4$$ mm. Dù chênh lệch bán kính là 0,8 mm (gần sát ngưỡng 1 mm), chênh lệch quãng lăn tới 5 mm cho thấy lốp có thể lắp chưa đều; nên lắp chỉnh lại lốp và đo kiểm tra thêm một lần nữa trước khi lấy trung bình.
-2. Góc dự đoán: $$\frac{3}{34} \times 360^\circ \approx 31.8^\circ$$. Sai số tương đối: $$|33 - 31.8|/31.8 \approx 4\%$$, nằm gọn trong ngưỡng 10% nên đạt.
+2. Góc dự đoán: $$\frac{3}{34} \times 360^\circ \approx 31.8^\circ$$. Sai số tương đối: $$\vert33 - 31.8\vert/31.8 \approx 4\%$$, nằm gọn trong ngưỡng 10% nên đạt.
 3. Yêu cầu đo lại khoảng cách giữa hai tâm tiếp xúc của mặt lốp. Việc này tránh hiện tượng gửi lệnh `cmd_vel` đi thẳng nhưng robot lại chạy cong thành vòng tròn.
 4. Cổng lập luận chưa đạt cho tới khi có ảnh chụp hoặc một kế hoạch cụ thể có ngày thực hiện. Trạng thái sẵn sàng phần cứng cũng chỉ đạt sau khi hoàn thiện giảm lực kéo dây thực tế cùng toàn bộ checklist Bài 08.
 5. Câu xác nhận cần nêu đầy đủ $$b$$, $$r$$, $$i$$, kết quả mục cơ cấu thanh/đai/thanh răng và loại bằng chứng (phần cứng hay bản vẽ), tuyệt đối không dùng số ước đoán.

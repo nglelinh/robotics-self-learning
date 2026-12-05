@@ -42,7 +42,7 @@ Capstone B ở chương 11 sẽ sử dụng chính môi trường mô phỏng v�
 
 **Mô hình (Model).** Spawn thành công từ tệp URDF hoặc `xacro` của bạn, cây TF có `base_link`. Nếu mô hình bị rơi xuyên mặt sàn thì chưa đạt cho đến khi ghi rõ đã sửa yếu tố nào (khối lượng, collision hoặc plugin) và spawn lại thành công.
 
-**Lệnh điều khiển.** Giá trị `linear.x` dương phải làm mô hình tiến dọc theo trục $+x$ của nó. Ghi rõ giá trị đã xuất bản (ví dụ $0{,}2$ m/s) và hướng di chuyển quan sát được.
+**Lệnh điều khiển.** Giá trị `linear.x` dương phải làm mô hình tiến dọc theo trục $$+x$$ của nó. Ghi rõ giá trị đã xuất bản (ví dụ $0{,}2$ m/s) và hướng di chuyển quan sát được.
 
 **Cầu nối phần cứng.** Nếu có xe thật: cầu nối serial hoặc micro-ROS agent chuyển `Twist` thành chuyển động bánh xe (nhấc trên không) rồi tự về 0 khi ngừng gửi lệnh. Nếu chưa có xe: ghi chú hoãn có ngày cụ thể, nhưng tiêu chí gửi lệnh trong mô phỏng vẫn bắt buộc đạt.
 
