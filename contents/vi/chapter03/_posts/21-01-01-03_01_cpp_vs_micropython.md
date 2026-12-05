@@ -164,7 +164,7 @@ Tiếp tục sử dụng đèn LED từ chương 02; không gắn động cơ v�
 ## Video tham khảo
 
 - **Xem trước:** [Get started with PlatformIO and the ESP 32](https://www.youtube.com/watch?v=3ATDCi4ApY4) — John Green Dev, tiếng Anh. Minh họa quy trình biên dịch và nạp C++ qua PlatformIO.
-- [Raspberry Pi PICO | Starting With MicroPython + Examples | I2C OLED, ADC, PWM](https://www.youtube.com/watch?v=zlKJ5hvfs6s) — Electronoobs, tiếng Anh. Minh họa chạy trực tiếp tệp MicroPython trên Pico không qua bước biên dịch.
+- [Raspberry Pi PICO &#124; Starting With MicroPython + Examples &#124; I2C OLED, ADC, PWM](https://www.youtube.com/watch?v=zlKJ5hvfs6s) — Electronoobs, tiếng Anh. Minh họa chạy trực tiếp tệp MicroPython trên Pico không qua bước biên dịch.
 
 ## Bài tập
 

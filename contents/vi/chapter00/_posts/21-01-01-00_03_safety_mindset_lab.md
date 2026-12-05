@@ -138,7 +138,7 @@ Cũng trên bàn đó, sợi dây echo từ HC-SR04 suýt được cắm thẳng
 
 ## Video tham khảo
 
-- **Xem trước:** [What is ESD and How to Prevent it – ATM | Digi-Key Electronics](https://www.youtube.com/watch?v=pWhtyz-UFZc) — DigiKey, tiếng Anh. Giải thích về phóng tĩnh điện (ESD) và lý do chạm tay vào linh kiện khi chưa xả tĩnh điện có thể làm hỏng mạch trước khi robot kịp chạy.
+- **Xem trước:** [What is ESD and How to Prevent it – ATM &#124; Digi-Key Electronics](https://www.youtube.com/watch?v=pWhtyz-UFZc) — DigiKey, tiếng Anh. Giải thích về phóng tĩnh điện (ESD) và lý do chạm tay vào linh kiện khi chưa xả tĩnh điện có thể làm hỏng mạch trước khi robot kịp chạy.
 - [What is a fuse? the basics explained](https://www.youtube.com/watch?v=W770Z1yvXs8) — The Engineering Mindset, tiếng Anh. Giải thích vai trò của cầu chì trên đường nguồn, đặt song song với quy tắc ngắt nguồn an toàn trong bài.
 
 ## Bài tập

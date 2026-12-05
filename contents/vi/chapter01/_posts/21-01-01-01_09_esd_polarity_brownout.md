@@ -140,7 +140,7 @@ Lưu ý không nên chọn cầu chì 0,5 A với hy vọng "bảo vệ kẹt tr
 
 ## Video tham khảo
 
-- **Xem trước:** [What is ESD and How to Prevent it – ATM | Digi-Key Electronics](https://www.youtube.com/watch?v=pWhtyz-UFZc) — DigiKey, tiếng Anh. Giải thích tác hại của phóng tĩnh điện lên chân IC và thói quen xả tĩnh điện trước khi cầm mạch.
+- **Xem trước:** [What is ESD and How to Prevent it – ATM &#124; Digi-Key Electronics](https://www.youtube.com/watch?v=pWhtyz-UFZc) — DigiKey, tiếng Anh. Giải thích tác hại của phóng tĩnh điện lên chân IC và thói quen xả tĩnh điện trước khi cầm mạch.
 - [What is a fuse? the basics explained](https://www.youtube.com/watch?v=W770Z1yvXs8) — The Engineering Mindset, tiếng Anh. Minh họa nguyên lý ngắt mạch bảo vệ quá dòng của cầu chì.
 - [The Best Protection for your Circuit is NOT a Fuse!.....but a Resettable Fuse? EB#54](https://www.youtube.com/watch?v=sF0KOVWj9p8) — GreatScott!, tiếng Anh. So sánh cầu chì thường với cầu chì tự phục hồi; lưu ý vẫn phải tính chọn dòng phù hợp theo bài học.
 

@@ -197,7 +197,7 @@ Hoàn thành đến đây là đủ; không gắn thêm Wi-Fi, mạch cầu H ha
 ## Video tham khảo
 
 - **Xem trước:** [Lập trình ESP32 - Bài 1 - Cách nạp chương trình cho ESP32 bằng Arduino IDE - Tự học lập trình IOT](https://www.youtube.com/watch?v=sJtJJU3c3xE) — Điện thông minh E-smart, tiếng Việt. Hướng dẫn nạp chương trình nháy LED trên ESP32; bước in dòng serial nhịp tim trong bài này là bước tiếp nối ngay sau đó.
-- [ESP32 LED + Push Button Tutorial for Beginners | ESP32 GPIO Input & Output](https://www.youtube.com/watch?v=zCzchrkpHzk) — Alvin Pribadi, tiếng Anh. Ví dụ kết hợp nút nhấn và LED trên GPIO, tương ứng với các thao tác vào/ra cơ bản tiếp theo.
+- [ESP32 LED + Push Button Tutorial for Beginners &#124; ESP32 GPIO Input & Output](https://www.youtube.com/watch?v=zCzchrkpHzk) — Alvin Pribadi, tiếng Anh. Ví dụ kết hợp nút nhấn và LED trên GPIO, tương ứng với các thao tác vào/ra cơ bản tiếp theo.
 
 ## Bài tập
 

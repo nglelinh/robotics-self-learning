@@ -199,8 +199,8 @@ Giữ nguyên mạch nút nhấn từ bài GPIO, chỉ cấp nguồn USB và kh�
 
 ## Video tham khảo
 
-- **Xem trước:** [What is Switch Bounce and How to Debounce – ATM | Digi-Key Electronics](https://www.youtube.com/watch?v=IvU8m_30iK0) — DigiKey, tiếng Anh. Quan sát dạng sóng dội tiếp điểm trước khi viết ISR.
-- [ESP32 LED + Push Button Tutorial for Beginners | ESP32 GPIO Input & Output](https://www.youtube.com/watch?v=zCzchrkpHzk) — Alvin Pribadi, tiếng Anh. Ví dụ nút nhấn trên GPIO ESP32; lưu ý hàm ISR trong bài này phải ngắn gọn hơn các ví dụ xử lý trực tiếp.
+- **Xem trước:** [What is Switch Bounce and How to Debounce – ATM &#124; Digi-Key Electronics](https://www.youtube.com/watch?v=IvU8m_30iK0) — DigiKey, tiếng Anh. Quan sát dạng sóng dội tiếp điểm trước khi viết ISR.
+- [ESP32 LED + Push Button Tutorial for Beginners &#124; ESP32 GPIO Input & Output](https://www.youtube.com/watch?v=zCzchrkpHzk) — Alvin Pribadi, tiếng Anh. Ví dụ nút nhấn trên GPIO ESP32; lưu ý hàm ISR trong bài này phải ngắn gọn hơn các ví dụ xử lý trực tiếp.
 
 ## Bài tập
 

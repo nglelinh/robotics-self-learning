@@ -216,7 +216,7 @@ Bài này hoàn toàn là mô phỏng phần mềm trên laptop Ubuntu 24.04 t�
 
 ## Video tham khảo
 
-- **Xem trước:** [How do we describe a robot? With URDF! | Getting Ready to Build Robots with ROS #7](https://www.youtube.com/watch?v=CwdbsvcpOHM) — Articulated Robotics (tiếng Anh). Giải thích cấu trúc khớp trong URDF cần khớp chính xác trước khi đưa vào Gazebo.
+- **Xem trước:** [How do we describe a robot? With URDF! &#124; Getting Ready to Build Robots with ROS #7](https://www.youtube.com/watch?v=CwdbsvcpOHM) — Articulated Robotics (tiếng Anh). Giải thích cấu trúc khớp trong URDF cần khớp chính xác trước khi đưa vào Gazebo.
 - [ROS2 Jazzy Tutorial: Develop and Control Gazebo Model of Mobile Robot in ROS2 and Python](https://www.youtube.com/watch?v=campHHAPtyg) — Aleksandar Haber PhD (tiếng Anh). Hướng dẫn đưa mô hình vào world trên Jazzy và gửi lệnh điều khiển; đối chiếu tên topic với lệnh launch trong bài.
 - [ROS2 - Create a Xacro Macro](https://www.youtube.com/watch?v=XH6Fvv7p5n0) — Robotics Back-End (tiếng Anh). Cách dùng macro `xacro` cho từng bánh xe để tránh lặp mã khi mô hình phức tạp hơn.
 

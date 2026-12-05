@@ -64,9 +64,9 @@ Mỗi chương một video nên xem trước. Tiêu đề và kênh lấy từ o
 - Chương 04: [Serial Communications Explained: UART, I2C, and SPI](https://www.youtube.com/watch?v=IyGwvGzrqp8) — Electronoobs. UART, I2C, SPI trên một video.
 - Chương 05: [TB6612FNG H-Bridge Motor Controller - Better than L298N?](https://www.youtube.com/watch?v=JPPTRj0KWbg) — DroneBot Workshop. TB6612 cạnh L298N, đúng bài nhận driver.
 - Chương 06: [Differential Drive & Odometry Explained: How It Works](https://www.youtube.com/watch?v=2QE3LG5h2tw) — Netizen Robotics. Vi sai và odometry, khung của chương cơ khí.
-- Chương 07: [BMS (Battery Management System) || DIY or Buy || Properly protecting Li-Ion/Li-Po Battery Packs](https://www.youtube.com/watch?v=rT-1gvkFj60) — GreatScott!. BMS và pack lithium trước khi lắp xe.
+- Chương 07: [BMS (Battery Management System) &#124;&#124; DIY or Buy &#124;&#124; Properly protecting Li-Ion/Li-Po Battery Packs](https://www.youtube.com/watch?v=rT-1gvkFj60) — GreatScott!. BMS và pack lithium trước khi lắp xe.
 - Chương 08: [PID Control - A brief introduction](https://www.youtube.com/watch?v=UR0hOmjaHp0) — Brian Douglas. PID, bài chỉnh số của chương.
-- Chương 09: [The ROS Transform System (TF) | Getting Ready to Build Robots with ROS #6](https://www.youtube.com/watch?v=QyvHhY4Y_Y8) — Articulated Robotics. Cây TF2, cửa sang chương mô phỏng.
+- Chương 09: [The ROS Transform System (TF) &#124; Getting Ready to Build Robots with ROS #6](https://www.youtube.com/watch?v=QyvHhY4Y_Y8) — Articulated Robotics. Cây TF2, cửa sang chương mô phỏng.
 - Chương 10: [Correctly Install Gazebo Harmonic Inside of ROS2 Jazzy Installation -Fix Gazebo Installation Issues](https://www.youtube.com/watch?v=dY8JxldcuqA) — Aleksandar Haber PhD. Gazebo Harmonic trong môi trường Jazzy.
 - Chương 11: [Making robot navigation easy with Nav2 and ROS!](https://www.youtube.com/watch?v=jkoGkAd0GYk) — Articulated Robotics. Nav2, tour rồi lab Capstone B.
 - Chương 12: [How to Train an AI Robotic Arm With No Code (Hugging Face LeRobot + SO-101)](https://www.youtube.com/watch?v=7tGT8hqRSAo) — Brogan M. Pratt. LeRobot và tay SO-101.

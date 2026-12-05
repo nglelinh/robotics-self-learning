@@ -189,8 +189,8 @@ Nếu serial in `press` bình thường nhưng LED không sáng, kiểm tra lạ
 
 ## Video tham khảo
 
-- **Xem trước:** [ESP32 LED + Push Button Tutorial for Beginners | ESP32 GPIO Input & Output](https://www.youtube.com/watch?v=zCzchrkpHzk) — Alvin Pribadi, tiếng Anh. Minh họa thao tác đọc nút nhấn và điều khiển LED trên GPIO, đối chiếu với mẫu `INPUT_PULLUP` và `OUTPUT` trong bài.
-- [What is Switch Bounce and How to Debounce – ATM | Digi-Key Electronics](https://www.youtube.com/watch?v=IvU8m_30iK0) — DigiKey, tiếng Anh. Giải thích hiện tượng dội cơ học của nút nhấn gây ra nhiều cạnh tín hiệu nếu chưa chống dội.
+- **Xem trước:** [ESP32 LED + Push Button Tutorial for Beginners &#124; ESP32 GPIO Input & Output](https://www.youtube.com/watch?v=zCzchrkpHzk) — Alvin Pribadi, tiếng Anh. Minh họa thao tác đọc nút nhấn và điều khiển LED trên GPIO, đối chiếu với mẫu `INPUT_PULLUP` và `OUTPUT` trong bài.
+- [What is Switch Bounce and How to Debounce – ATM &#124; Digi-Key Electronics](https://www.youtube.com/watch?v=IvU8m_30iK0) — DigiKey, tiếng Anh. Giải thích hiện tượng dội cơ học của nút nhấn gây ra nhiều cạnh tín hiệu nếu chưa chống dội.
 
 ## Bài tập
 

@@ -125,7 +125,7 @@ Dừng ngay nếu phát hiện chân nào nóng bất thường hoặc một ch�
 
 ## Video tham khảo
 
-- **Xem trước:** [How To Read A Datasheet - Electronics with Becky Stern | DigiKey](https://www.youtube.com/watch?v=v2d5H5k_SAc) — DigiKey, tiếng Anh. Hướng dẫn trình tự đọc một datasheet cơ bản: tính năng, điện áp tối đa rồi tới sơ đồ chân.
+- **Xem trước:** [How To Read A Datasheet - Electronics with Becky Stern &#124; DigiKey](https://www.youtube.com/watch?v=v2d5H5k_SAc) — DigiKey, tiếng Anh. Hướng dẫn trình tự đọc một datasheet cơ bản: tính năng, điện áp tối đa rồi tới sơ đồ chân.
 - [How To Read A Datasheet - Phil's Lab #123](https://www.youtube.com/watch?v=1EXXqWweTkI) — Phil’s Lab, tiếng Anh. Đi sâu hơn vào bảng đặc tính điện và đồ thị; bạn có thể dừng ở phần bảng chân của con IC mình đang sử dụng.
 
 ## Bài tập

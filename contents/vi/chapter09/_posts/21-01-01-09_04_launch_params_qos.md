@@ -192,7 +192,7 @@ Bài thực hành này không cần linh kiện mới; laptop từ bài 09-01 l�
 ## Video tham khảo
 
 - **Xem trước:** [ROS2 - Create a Launch File with Python](https://www.youtube.com/watch?v=xJ3WAs8GndA) — Robotics Back-End (tiếng Anh). Hướng dẫn viết tệp launch Python để khởi chạy nhiều node cùng lúc, tương ứng với cấu trúc trong bài.
-- [ROS 2 on Two Computers: Connect Laptop and Robot with DDS + QoS | 08](https://www.youtube.com/watch?v=HEKwLJC5a2o) — Adaptive AgroTech (tiếng Anh). Giải thích cấu hình DDS, `ROS_DOMAIN_ID` và chính sách reliability của QoS khi kết nối hai máy tính trên cùng mạng.
+- [ROS 2 on Two Computers: Connect Laptop and Robot with DDS + QoS &#124; 08](https://www.youtube.com/watch?v=HEKwLJC5a2o) — Adaptive AgroTech (tiếng Anh). Giải thích cấu hình DDS, `ROS_DOMAIN_ID` và chính sách reliability của QoS khi kết nối hai máy tính trên cùng mạng.
 
 ## Bài tập
 

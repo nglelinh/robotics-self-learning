@@ -88,7 +88,7 @@ tf2_echo base_link -> :
 
 ## Video tham khảo
 
-- **Xem trước:** [The ROS Transform System (TF) | Getting Ready to Build Robots with ROS #6](https://www.youtube.com/watch?v=QyvHhY4Y_Y8) — Articulated Robotics (tiếng Anh). Danh sách kiểm tra của chương yêu cầu một cây tọa độ hiển thị rõ ràng; video này giúp hình dung trực quan trước khi hoàn thành bước xác nhận.
+- **Xem trước:** [The ROS Transform System (TF) &#124; Getting Ready to Build Robots with ROS #6](https://www.youtube.com/watch?v=QyvHhY4Y_Y8) — Articulated Robotics (tiếng Anh). Danh sách kiểm tra của chương yêu cầu một cây tọa độ hiển thị rõ ràng; video này giúp hình dung trực quan trước khi hoàn thành bước xác nhận.
 
 ## Bài tập
 

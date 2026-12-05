@@ -127,7 +127,7 @@ Bài học này không yêu cầu mua thêm phần cứng. Không nên vội mua
 ## Video tham khảo
 
 - **Xem trước:** [OpenVLA: LeRobot Research Presentation #5 by Moo Jin Kim](https://www.youtube.com/watch?v=-0s0v3q7mBk) — Hugging Face (tiếng Anh). Moo Jin Kim trình bày về OpenVLA trên kênh Hugging Face (nhận ảnh và câu lệnh, xuất hành động cho phần cứng cụ thể).
-- [RT - 2 Visual Language Action Models | Robotics Transformer 2 | Google DeepMind](https://www.youtube.com/watch?v=yJYchWc9j8A) — MLNews (tiếng Anh). Video ngắn tóm tắt RT-2 để đặt cạnh OpenVLA trước khi đọc bài báo gốc.
+- [RT - 2 Visual Language Action Models &#124; Robotics Transformer 2 &#124; Google DeepMind](https://www.youtube.com/watch?v=yJYchWc9j8A) — MLNews (tiếng Anh). Video ngắn tóm tắt RT-2 để đặt cạnh OpenVLA trước khi đọc bài báo gốc.
 - [π0: A Foundation Model for Robotics with Sergey Levine - 719](https://www.youtube.com/watch?v=5mY71rGXAkM) — The TWIML AI Podcast with Sam Charrington (tiếng Anh). Phỏng vấn Sergey Levine về π0, giúp đối chiếu hành động liên tục với hành động rời rạc của OpenVLA.
 
 ## Bài tập

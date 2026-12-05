@@ -173,7 +173,7 @@ Camera chiều sâu (như RealSense) nằm ngoài yêu cầu của bài. Bạn c
 ## Video tham khảo
 
 - **Xem trước:** [Control your Webcam with Python - OpenCV Beginners Tutorial #4](https://www.youtube.com/watch?v=sd25t4HmFdU) — Sam Westby Tech (tiếng Anh). Hướng dẫn đọc khung hình từ webcam bằng OpenCV — bước khởi đầu trực tiếp cho pipeline trong bài.
-- [OpenCV Python Camera Calibration (Intrinsic, Extrinsic, Distortion)](https://www.youtube.com/watch?v=H5qbRTikxI4) — Kevin Wood | Robotics & AI (tiếng Anh). Giới thiệu ma trận nội tại và méo ống kính (chỉ cần nắm khái niệm, chưa cần chạy hiệu chỉnh trong bài này).
+- [OpenCV Python Camera Calibration (Intrinsic, Extrinsic, Distortion)](https://www.youtube.com/watch?v=H5qbRTikxI4) — Kevin Wood &#124; Robotics & AI (tiếng Anh). Giới thiệu ma trận nội tại và méo ống kính (chỉ cần nắm khái niệm, chưa cần chạy hiệu chỉnh trong bài này).
 
 ## Bài tập
 

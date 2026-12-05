@@ -175,8 +175,8 @@ Bài này không yêu cầu phần cứng. Tùy chọn về sau là Raspberry Pi
 ## Video tham khảo
 
 - **Xem trước:** [What Is ROS2? - Framework Overview](https://www.youtube.com/watch?v=7TVWlADXwRw) — Raymond Andrade (tiếng Anh). Giải thích rõ hai khái niệm node và topic cùng cách hoạt động của một publisher và một subscriber.
-- [ROS2 & F1TENTH #01 | ROS2 là gì? Workspace, Package, Node](https://www.youtube.com/watch?v=UJ7zkUJnVKw) — Nhat Tran (tiếng Việt). Giới thiệu workspace, package và node bằng tiếng Việt; lưu ý bản ROS bạn đang cài trên máy vẫn là Jazzy.
-- [ROS 2 Series #4 | Viết template ROS2 Python section | TeslaEdison](https://www.youtube.com/watch?v=03kUlBnH7gg) — TeslaEdison (tiếng Việt). Hướng dẫn tạo khung một node Python; giữ đúng API `rclpy` của Jazzy nếu video dùng cú pháp phiên bản cũ hơn.
+- [ROS2 & F1TENTH #01 &#124; ROS2 là gì? Workspace, Package, Node](https://www.youtube.com/watch?v=UJ7zkUJnVKw) — Nhat Tran (tiếng Việt). Giới thiệu workspace, package và node bằng tiếng Việt; lưu ý bản ROS bạn đang cài trên máy vẫn là Jazzy.
+- [ROS 2 Series #4 &#124; Viết template ROS2 Python section &#124; TeslaEdison](https://www.youtube.com/watch?v=03kUlBnH7gg) — TeslaEdison (tiếng Việt). Hướng dẫn tạo khung một node Python; giữ đúng API `rclpy` của Jazzy nếu video dùng cú pháp phiên bản cũ hơn.
 
 ## Bài tập
 

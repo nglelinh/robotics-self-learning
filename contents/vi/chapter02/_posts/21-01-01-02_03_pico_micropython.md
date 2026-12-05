@@ -143,7 +143,7 @@ An toàn: mọi chân GP chỉ chịu tối đa 3,3 V. Không nối pin, động
 
 ## Video tham khảo
 
-- **Xem trước:** [Raspberry Pi PICO | Starting With MicroPython + Examples | I2C OLED, ADC, PWM](https://www.youtube.com/watch?v=zlKJ5hvfs6s) — Electronoobs, tiếng Anh. Hướng dẫn dùng MicroPython trên Pico qua REPL kèm ví dụ PWM và ADC (phần I2C để dành cho chương 04).
+- **Xem trước:** [Raspberry Pi PICO &#124; Starting With MicroPython + Examples &#124; I2C OLED, ADC, PWM](https://www.youtube.com/watch?v=zlKJ5hvfs6s) — Electronoobs, tiếng Anh. Hướng dẫn dùng MicroPython trên Pico qua REPL kèm ví dụ PWM và ADC (phần I2C để dành cho chương 04).
 - [Raspberry Pi Pico - A Beginners Guide](https://www.youtube.com/watch?v=L03jT5slWnw) — Tinkernut, tiếng Anh. Minh họa thao tác nạp firmware và lần cắm USB đầu tiên trước khi lập trình.
 
 ## Bài tập

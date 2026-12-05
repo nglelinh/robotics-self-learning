@@ -141,9 +141,9 @@ Nên tìm và so sánh ít nhất hai nhà bán vì giá linh kiện có thể t
 
 ## Video tham khảo
 
-- **Xem trước:** [How to Measure Screws & Bolts - US & Metric Sizing | Fasteners 101](https://www.youtube.com/watch?v=78R1QXL9ijM) — Albany County Fasteners, tiếng Anh. Hướng dẫn đo đường kính ren và chiều dài ốc, đồng thời phân biệt hệ inch và hệ mét để không lắp nhầm vào cùng một lỗ ren.
+- **Xem trước:** [How to Measure Screws & Bolts - US & Metric Sizing &#124; Fasteners 101](https://www.youtube.com/watch?v=78R1QXL9ijM) — Albany County Fasteners, tiếng Anh. Hướng dẫn đo đường kính ren và chiều dài ốc, đồng thời phân biệt hệ inch và hệ mét để không lắp nhầm vào cùng một lỗ ren.
 - [What is Bearing? Types of Bearings and How they Work?](https://www.youtube.com/watch?v=8q25EUszBSI) — The Engineers Post, tiếng Anh. Giải thích nguyên lý hoạt động và các loại bạc đạn giúp giữ trục quay ổn định trước khi lắp khớp nối.
-- [How to Identify Thread Pitch and Size | Tech Tips | Swagelok (2020)](https://www.youtube.com/watch?v=Gdvtw0pTAOs) — Swagelok, tiếng Anh. Cách nhận diện bước ren khi hai con ốc có cùng đường kính nhưng không vặn vừa cùng một đai ốc.
+- [How to Identify Thread Pitch and Size &#124; Tech Tips &#124; Swagelok (2020)](https://www.youtube.com/watch?v=Gdvtw0pTAOs) — Swagelok, tiếng Anh. Cách nhận diện bước ren khi hai con ốc có cùng đường kính nhưng không vặn vừa cùng một đai ốc.
 
 ## Bài tập
 

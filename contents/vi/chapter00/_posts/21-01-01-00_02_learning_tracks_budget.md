@@ -131,7 +131,7 @@ Minh tự kiểm tra phép tính sụt áp để việc chọn mạch lái dựa
 ## Video tham khảo
 
 - **Xem trước:** [Raspberry Pi VS Arduino VS ESP32](https://www.youtube.com/watch?v=oJs0cVYuQTw) — TechteamGB, tiếng Anh. Đối chiếu ba dòng mạch với hai lộ trình trong bài: làm chủ vi điều khiển trước, máy tính chạy ROS để sau.
-- [ROS 2 Series #1 | Giới thiệu sơ lược về ROS | TeslaEdison](https://www.youtube.com/watch?v=_vovUjZM6os) — TeslaEdison, tiếng Việt. Video giới thiệu tổng quan ROS 2 bằng tiếng Việt; lưu ý không nhầm tên bản phân phối trong video với ROS 2 Jazzy của khóa học.
+- [ROS 2 Series #1 &#124; Giới thiệu sơ lược về ROS &#124; TeslaEdison](https://www.youtube.com/watch?v=_vovUjZM6os) — TeslaEdison, tiếng Việt. Video giới thiệu tổng quan ROS 2 bằng tiếng Việt; lưu ý không nhầm tên bản phân phối trong video với ROS 2 Jazzy của khóa học.
 
 ## Bài tập
 

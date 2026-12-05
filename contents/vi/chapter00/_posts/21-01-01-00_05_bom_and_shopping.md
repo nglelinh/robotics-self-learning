@@ -328,7 +328,7 @@ part_id,name,qty,role,rating,vendor,url_or_search,unit_vnd,line_vnd,substitute,w
 ## Video tham khảo
 
 - **Xem trước:** [PART1: Building Low-Cost Differential Wheeled Robot For Machine Learning, SLAM, and ROS](https://www.youtube.com/watch?v=RsZBxfpcLu8) — Aleksandar Haber PhD, tiếng Anh. Minh họa một mẫu xe vi sai chi phí thấp và các linh kiện thực tế cần dùng; hãy đối chiếu với bảng BOM của khóa thay vì sao chép nguyên giá trong video.
-- [How To Read A Datasheet - Electronics with Becky Stern | DigiKey](https://www.youtube.com/watch?v=v2d5H5k_SAc) — DigiKey, tiếng Anh. Hướng dẫn cách đọc trang sản phẩm linh kiện tương tự đọc datasheet: chú ý điện áp, dòng điện và những thông số bị lược bỏ.
+- [How To Read A Datasheet - Electronics with Becky Stern &#124; DigiKey](https://www.youtube.com/watch?v=v2d5H5k_SAc) — DigiKey, tiếng Anh. Hướng dẫn cách đọc trang sản phẩm linh kiện tương tự đọc datasheet: chú ý điện áp, dòng điện và những thông số bị lược bỏ.
 
 ## Bài tập
 

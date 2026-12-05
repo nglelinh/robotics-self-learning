@@ -156,7 +156,7 @@ Chỉ đặt mua các linh kiện còn thiếu, không cần mua thêm bộ robo
 ## Video tham khảo
 
 - **Xem trước:** [PART1: Building Low-Cost Differential Wheeled Robot For Machine Learning, SLAM, and ROS](https://www.youtube.com/watch?v=RsZBxfpcLu8) — Aleksandar Haber PhD, tiếng Anh. Trình tự lắp đặt một robot vi sai cỡ nhỏ từ khung, động cơ tới hệ thống nguồn; giữ pin ngắt cho tới khi đo xong điện áp buck.
-- [BMS (Battery Management System) || DIY or Buy || Properly protecting Li-Ion/Li-Po Battery Packs](https://www.youtube.com/watch?v=rT-1gvkFj60) — GreatScott!, tiếng Anh. Minh họa bố trí pack pin và BMS thực tế trên xe; chú ý cực tính và đầu giắc trước khi đóng nắp.
+- [BMS (Battery Management System) &#124;&#124; DIY or Buy &#124;&#124; Properly protecting Li-Ion/Li-Po Battery Packs](https://www.youtube.com/watch?v=rT-1gvkFj60) — GreatScott!, tiếng Anh. Minh họa bố trí pack pin và BMS thực tế trên xe; chú ý cực tính và đầu giắc trước khi đóng nắp.
 
 ## Bài tập
 

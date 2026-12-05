@@ -164,7 +164,7 @@ Sổ tay `lab-notes.md` ghi đầy đủ tên hóa học pin, ngưỡng điện 
 
 ## Video tham khảo
 
-- **Xem trước:** [BMS (Battery Management System) || DIY or Buy || Properly protecting Li-Ion/Li-Po Battery Packs](https://www.youtube.com/watch?v=rT-1gvkFj60) — GreatScott!, tiếng Anh. Giải thích cách BMS bảo vệ pack pin lithium trước quá áp, dưới áp và quá dòng; lưu ý không bỏ BMS cũng không dùng BMS thay cầu chì.
+- **Xem trước:** [BMS (Battery Management System) &#124;&#124; DIY or Buy &#124;&#124; Properly protecting Li-Ion/Li-Po Battery Packs](https://www.youtube.com/watch?v=rT-1gvkFj60) — GreatScott!, tiếng Anh. Giải thích cách BMS bảo vệ pack pin lithium trước quá áp, dưới áp và quá dòng; lưu ý không bỏ BMS cũng không dùng BMS thay cầu chì.
 - [LiPo C Rating Explained – No, a Higher C Rating Won't Hurt Your ESC or Motor](https://www.youtube.com/watch?v=4qIYyaRKGVE) — RcHelpDotCom, tiếng Anh. Giải thích ý nghĩa hệ số C trên nhãn LiPo — thông số này không dùng làm cỡ cầu chì.
 - [Buck Converter](https://www.youtube.com/watch?v=rfChSvb8FX0) — The Organic Chemistry Tutor, tiếng Anh. Nguyên lý mạch hạ áp buck xuống 5 V; luôn chỉnh điện áp ra trước khi nối ESP32.
 

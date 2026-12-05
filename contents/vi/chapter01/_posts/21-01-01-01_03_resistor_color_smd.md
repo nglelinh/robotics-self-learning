@@ -150,7 +150,7 @@ Khi đo kiểm trên đồng hồ, điện trở dung sai 5% chỉ cần rơi tr
 ## Video tham khảo
 
 - **Xem trước:** [Resistor Color Code Chart Tutorial Review - Physics](https://www.youtube.com/watch?v=G1mZutobxDU) — The Organic Chemistry Tutor, tiếng Anh. Hướng dẫn cách đọc điện trở 4 vạch màu và tính dung sai; hãy luôn đối chiếu lại bằng đồng hồ vạn năng.
-- [How to Read Resistor Color Codes | 4-Band Resistor Values and Tolerance](https://www.youtube.com/watch?v=GLD7AgAYqwA) — Engineering Technology Simulation Learning Videos, tiếng Anh. Giải mã chậm từng vạch màu trên điện trở 4 vạch, phù hợp làm đối chứng cho bài thực hành.
+- [How to Read Resistor Color Codes &#124; 4-Band Resistor Values and Tolerance](https://www.youtube.com/watch?v=GLD7AgAYqwA) — Engineering Technology Simulation Learning Videos, tiếng Anh. Giải mã chậm từng vạch màu trên điện trở 4 vạch, phù hợp làm đối chứng cho bài thực hành.
 
 ## Bài tập
 
