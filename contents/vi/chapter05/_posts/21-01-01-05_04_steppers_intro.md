@@ -77,7 +77,9 @@ $$
 
 Bạn đo $$V_{ref}$$ giữa đầu vít/chân giữa (wiper) của biến trở và `GND` khi mạch đã cấp nguồn theo hướng dẫn nhà sản xuất. Lưu ý nhiều bo clone sử dụng điện trở $$R_{sense} = 0.1~\Omega$$ (khi đó mẫu số là $$8 \times 0.1 = 0.8$$ thay vì 0,544), nên bắt buộc kiểm tra trị số $$R_{sense}$$ in trên bo mạch trước khi chỉnh. Không vặn biến trở hết cỡ vì dòng vượt định mức sẽ làm cháy cuộn dây hoặc quá nhiệt chip.
 
+<div class="textbook-statement" markdown="1">
 **Quy tắc an toàn bắt buộc:** không bao giờ rút hoặc cắm dây cuộn dây động cơ khi mạch lái đang cấp điện (`enable`). Ngắt mạch đột ngột cuộn cảm đang có dòng sẽ tạo xung điện áp ngược lớn làm hỏng chip lái ngay lập tức; luôn tắt `enable` hoặc ngắt nguồn `VM` trước khi thay đổi dây.
+</div>
 
 ## Động cơ bước đơn cực 28BYJ-48
 
