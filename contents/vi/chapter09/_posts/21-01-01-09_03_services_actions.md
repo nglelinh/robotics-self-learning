@@ -38,6 +38,14 @@ Việc truyền liên tục `cmd_vel` phù hợp với topic vì lệnh mới nh
 
 ![Một trả lời service so với dòng thời gian action]({{ site.imgurl }}/generated/ch09_svc_action.png)
 
+### Minh hoạ: Tại sao dùng ROS 2 cho robot tự hành
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/ros2-why-amr_vi.mp4"></video>
+</div>
+
+*Video khoảng 3 phút 56 giây (bản đầu chưa có lời).* Một robot trong kho đi từ A tới B qua năm việc: LiDAR quét, bản đồ ô lưới tô dần, định vị (SLAM), A* tìm đường và `/cmd_vel` điều khiển. Khi tự viết, năm khối cần 10 đường nối riêng (8 khối cần 28), đổi LiDAR là gãy. Với ROS 2, video cho thấy ba kênh: topic `/scan` một người đăng hai người nghe, service `/map_server/load_map` hỏi rồi đáp, action `/navigate_to_pose` gửi mục tiêu, nhận feedback quãng đường còn lại, hủy giữa chừng rồi gửi lại tới khi thành công. Đổi LiDAR A sang B vẫn chạy vì cùng kiểu `LaserScan`, nhưng khi LiDAR lắp quay ngược mà TF vẫn khai yaw 0° thì điểm quét lệch khỏi tường; sửa bằng TF `base_link → laser` yaw 180° (xem [09_05 TF2 và hệ tọa độ]({{ site.baseurl }}/contents/vi/chapter09/09_05_tf2_frames/)). Cuối video là SLAM Toolbox dựng bản đồ, Nav2 lập lại đường khi có thùng chắn, và RViz2 (dữ liệu minh họa). Đọc tiếp [11_01 Tổng quan SLAM]({{ site.baseurl }}/contents/vi/chapter11/11_01_slam_overview/) và [11_02 Tour stack Nav2]({{ site.baseurl }}/contents/vi/chapter11/11_02_nav2_tour/).
+
 ## Khái niệm
 
 **Service** hoạt động theo mô hình yêu cầu – phản hồi (request – response): client gửi một message yêu cầu, server xử lý rồi trả về một message kết quả và kết thúc lời gọi. Ví dụ `example_interfaces/srv/AddTwoInts` nhận hai số `a`, `b` và trả về `sum`. Cơ chế này chỉ phù hợp cho các tác vụ ngắn mà bên gọi có thể chờ; tuyệt đối không dùng cho luồng dữ liệu liên tục, vì một lời gọi service bị chặn bên trong vòng điều khiển động cơ sẽ làm trượt chu kỳ thời gian thực của bài 08-05.

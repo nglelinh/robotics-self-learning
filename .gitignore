@@ -65,3 +65,8 @@ scripts/__pycache__/
 # Python bytecode
 __pycache__/
 *.pyc
+
+# Manim render scratch
+manim/reels/_parts/
+manim/reels/_prev/
+manim/reels/media/
