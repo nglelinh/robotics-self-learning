@@ -170,4 +170,4 @@ Giá bán có thể thay đổi theo thời điểm.
 
 - [Gear ratio](https://en.wikipedia.org/wiki/Gear_ratio) — nguyên lý chuỗi bánh răng kép, áp dụng tương tự cho trường hợp hộp giảm tốc nối tiếp bộ đai.
 - [Công nghệ bánh răng SDP-SI](https://www.sdp-si.com/resources/elements-of-metric-gear-technology/index.php) — giải thích khái niệm độ rơ như một khe hở thiết kế có chủ đích.
-- [diff_drive_controller](https://github.com/ros-controls/ros2_controllers/tree/master/diff_drive_controller) — nơi nhập các tham số $$i$$, $$b$$ và $$r$$ đo được vào hệ thống ROS.
+- diff_drive_controller — nơi nhập các tham số $$i$$, $$b$$ và $$r$$ đo được vào hệ thống ROS.

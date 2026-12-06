@@ -160,6 +160,6 @@ Check that the motor slots match a TT gearbox and that a caster is included or s
 
 ## Further reading
 
-- [diff_drive_controller in ros2_controllers](https://github.com/ros-controls/ros2_controllers/tree/master/diff_drive_controller) — wheel separation and wheel radius are parameters of this package. Jazzy’s controller docs are generated from this tree; the package index also lives under [docs.ros.org/en/jazzy](https://docs.ros.org/en/jazzy/index.html).
+- diff_drive_controller in ros2_controllers — wheel separation and wheel radius are parameters of this package. Jazzy’s controller docs are generated from this tree; the package index also lives under [docs.ros.org/en/jazzy](https://docs.ros.org/en/jazzy/index.html).
 - [ROS 1 diff_drive_controller wiki](https://wiki.ros.org/diff_drive_controller) — parameter names in plain language. The page is ROS 1; the geometry it asks for is the geometry ROS 2 still uses.
 - [Nav2 odometry setup](https://navigation.ros.org/setup_guides/odom/setup_odom.html) — how a bad odometry source shows up once you leave teleop and ask the robot to navigate.

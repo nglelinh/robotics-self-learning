@@ -181,6 +181,6 @@ Suppose your desk robot has wheel radius $$R = 0.0325\text{ m}$$ (65 mm diameter
 ## Further reading
 
 - [ROS 2 Jazzy documentation](https://docs.ros.org/en/jazzy/) — the later messaging layer. Read the introduction if you want a picture of topics. Do not start an install from this lesson.
-- [LeRobot](https://github.com/huggingface/lerobot) — the library Chapters 11 and 12 will ask you to read carefully. Cloning it this week does not build the chassis.
+- LeRobot — the library Chapters 11 and 12 will ask you to read carefully. Cloning it this week does not build the chassis.
 - [Duckietown docs](https://docs.duckietown.com/) — a teaching robot with a published stack, useful as a picture of how a small wheeled robot is documented. It is not this course's bill of materials.
 - [MIT manipulation course](https://manipulation.mit.edu/) — a rigorous look at manipulation and learned policies. Treat it as a destination for careful reading after your own robot can stop.

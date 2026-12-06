@@ -202,5 +202,5 @@ The script prints `error: cannot open /dev/video0`. List three checks that teach
 ## Further reading
 
 - The OpenCV [thresholding tutorial](https://docs.opencv.org/4.x/d7/d4d/tutorial_py_thresholding.html) is the reference for `inRange` style segmentation and for looking at a mask before you trust a centroid.
-- [usb_cam](https://github.com/ros-drivers/usb_cam) documents `usb_cam_node_exe` and `camera.launch.py` for a V4L2 camera on ROS 2.
+- usb_cam documents `usb_cam_node_exe` and `camera.launch.py` for a V4L2 camera on ROS 2.
 - [REP-103](https://www.ros.org/reps/rep-0103.html) is the standard that separates body axes from the optical frame used on images.

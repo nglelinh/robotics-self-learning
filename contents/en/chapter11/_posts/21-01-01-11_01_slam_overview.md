@@ -174,7 +174,7 @@ Write the exact `ros2 topic info` commands you will run before `online_async_lau
 
 ## Further reading
 
-- [slam_toolbox](https://github.com/SteveMacenski/slam_toolbox) documents the online async launch and its scan plus odometry assumptions.
+- slam_toolbox documents the online async launch and its scan plus odometry assumptions.
 - [REP-105](https://www.ros.org/reps/rep-0105.html) defines `map`, `odom`, and `base_link`.
 - [Quality of service in Jazzy](https://docs.ros.org/en/jazzy/Concepts/Intermediate/About-Quality-of-Service-Settings.html) explains a reliable subscriber missing a best-effort scan.
 - The [TF-Luna listing](https://hshop.vn/cam-bien-khoang-cach-dfrobot-tf-luna-tof-micro-single-point-ranging-lidar) shows the single-point wording on the product page.

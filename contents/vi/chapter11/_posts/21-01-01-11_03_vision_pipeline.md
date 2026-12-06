@@ -210,5 +210,5 @@ Khi script báo `error: cannot open /dev/video0`, hãy liệt kê ba bước ki�
 ## Đọc thêm
 
 - [Bài ngưỡng của OpenCV](https://docs.opencv.org/4.x/d7/d4d/tutorial_py_thresholding.html) — hướng dẫn phân đoạn `inRange` và kiểm tra trực quan mặt nạ trước khi tính trọng tâm.
-- [usb_cam](https://github.com/ros-drivers/usb_cam) — tài liệu về `usb_cam_node_exe` và `camera.launch.py` cho camera V4L2 trên ROS 2.
+- usb_cam — tài liệu về `usb_cam_node_exe` và `camera.launch.py` cho camera V4L2 trên ROS 2.
 - [REP-103](https://www.ros.org/reps/rep-0103.html) — chuẩn phân tách hệ trục thân và hệ trục quang học của ảnh.

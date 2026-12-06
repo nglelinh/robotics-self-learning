@@ -181,7 +181,7 @@ Viết đầy đủ các lệnh `ros2 topic info` cần chạy trước khi kh�
 
 ## Đọc thêm
 
-- [slam_toolbox](https://github.com/SteveMacenski/slam_toolbox) — tài liệu về chế độ `online_async` và các yêu cầu đối với dữ liệu quét cùng odometry.
+- slam_toolbox — tài liệu về chế độ `online_async` và các yêu cầu đối với dữ liệu quét cùng odometry.
 - [REP-105](https://www.ros.org/reps/rep-0105.html) — quy chuẩn định nghĩa `map`, `odom` và `base_link`.
 - [Quality of service trên Jazzy](https://docs.ros.org/en/jazzy/Concepts/Intermediate/About-Quality-of-Service-Settings.html) — giải thích sự không tương thích giữa subscriber `reliable` và publisher `best_effort`.
 - [Trang TF-Luna](https://hshop.vn/cam-bien-khoang-cach-dfrobot-tf-luna-tof-micro-single-point-ranging-lidar) — thông số kỹ thuật xác nhận đây là cảm biến đo đơn điểm.

@@ -156,4 +156,4 @@ Prices move. Do not buy a second gearbox to avoid measuring the first one.
 
 - [Gear ratio](https://en.wikipedia.org/wiki/Gear_ratio) — compound trains, which is the gearbox-times-belt case.
 - [SDP-SI gear technology](https://www.sdp-si.com/resources/elements-of-metric-gear-technology/index.php) — backlash as a designed gap, in catalog language.
-- [diff_drive_controller](https://github.com/ros-controls/ros2_controllers/tree/master/diff_drive_controller) — where your measured $$i$$, $$b$$, and $$r$$ will be typed in.
+- diff_drive_controller — where your measured $$i$$, $$b$$, and $$r$$ will be typed in.

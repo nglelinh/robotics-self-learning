@@ -96,7 +96,7 @@ Software only. The base can stay on the shelf. `lab-notes.md` gets two artifacts
 
 **Docs map.** Open the [LeRobot docs index](https://huggingface.co/docs/lerobot/index). Copy the four verbs in order: teleoperate, record, train, deploy. Under them write: this course stops before train. Then list the headings you actually open for install, datasets, imitation learning, and robots. Date the note. If a heading was renamed, write the new name. Do not invent one to match this lesson.
 
-**One sentence from the repository.** Open [huggingface/lerobot](https://github.com/huggingface/lerobot). Under the repository name there is a one-line description. Copy that sentence into `lab-notes.md` in quotation marks, with the date. Do not paraphrase it. If the line has changed since these notes were written, today's line is the correct quotation.
+**One sentence from the repository.** Open huggingface/lerobot. Under the repository name there is a one-line description. Copy that sentence into `lab-notes.md` in quotation marks, with the date. Do not paraphrase it. If the line has changed since these notes were written, today's line is the correct quotation.
 
 **Dataset card.** Rewrite the worked example so it is clearly yours. Change one number and keep the arithmetic consistent. A fair edit is `fps: 5` and `episode_length_s: 3.0`, which is 15 rows. Keep the keys `observation.images.cam`, $$v$$ in m/s, and $$\omega$$ in rad/s. Add one row of numbers and one sentence that says those numbers are the same pair as `linear.x` and `angular.z` on the Capstone bridge.
 
@@ -141,4 +141,4 @@ Isaac Sim has its own hardware floor (RTX 4080, 16 GB VRAM, 32 GB RAM). If your 
 ## Further reading
 
 - [LeRobot documentation](https://huggingface.co/docs/lerobot/index). Use the index, then the sidebar you actually see. The train step is described there and is not this assignment.
-- [huggingface/lerobot on GitHub](https://github.com/huggingface/lerobot). The one-line description under the title is part of the lab.
+- huggingface/lerobot on GitHub. The one-line description under the title is part of the lab.

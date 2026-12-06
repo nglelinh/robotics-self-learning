@@ -179,6 +179,6 @@ Trước khi thanh toán, hãy xác nhận rãnh bắt động cơ khớp với 
 
 ## Đọc thêm
 
-- [diff_drive_controller trong ros2_controllers](https://github.com/ros-controls/ros2_controllers/tree/master/diff_drive_controller) — khoảng cách hai bánh và bán kính bánh là các tham số trực tiếp của gói này. Tài liệu bộ điều khiển bản Jazzy được sinh từ cây mã nguồn này; chỉ mục gói nằm tại [docs.ros.org/en/jazzy](https://docs.ros.org/en/jazzy/index.html).
+- diff_drive_controller trong ros2_controllers — khoảng cách hai bánh và bán kính bánh là các tham số trực tiếp của gói này. Tài liệu bộ điều khiển bản Jazzy được sinh từ cây mã nguồn này; chỉ mục gói nằm tại [docs.ros.org/en/jazzy](https://docs.ros.org/en/jazzy/index.html).
 - [Wiki diff_drive_controller ROS 1](https://wiki.ros.org/diff_drive_controller) — giải thích tên tham số bằng ngôn ngữ trực quan. Dù là trang của ROS 1, mô hình hình học vẫn giống hệt ROS 2.
 - [Thiết lập odometry trên Nav2](https://navigation.ros.org/setup_guides/odom/setup_odom.html) — minh họa cách sai số odometry ảnh hưởng khi chuyển từ điều khiển tay (teleop) sang điều hướng tự hành.

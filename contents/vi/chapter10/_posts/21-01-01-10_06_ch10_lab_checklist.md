@@ -96,5 +96,5 @@ use_sim_time tren robot that: khong
 ## Đọc thêm
 
 - [Gazebo Harmonic, bắt đầu](https://gazebosim.org/docs/harmonic/getstarted/)
-- [ros_gz](https://github.com/gazebosim/ros_gz)
+- ros_gz
 - [Bài sim-to-real]({% multilang_post_url contents/chapter10/10_05_sim_to_real %})

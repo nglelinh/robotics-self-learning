@@ -153,6 +153,6 @@ Prices move. Order the missing line before you book a Chapter 07 bench, and keep
 
 ## Further reading
 
-- [diff_drive_controller](https://github.com/ros-controls/ros2_controllers/tree/master/diff_drive_controller) — the file where this table’s $$b$$, $$r$$, and wheel ticks-per-revolution eventually go.
+- diff_drive_controller — the file where this table’s $$b$$, $$r$$, and wheel ticks-per-revolution eventually go.
 - [ROS 1 diff_drive_controller wiki](https://wiki.ros.org/diff_drive_controller) — parameter names in one page. ROS 1 text, same geometry.
 - [Nav2 odometry setup](https://navigation.ros.org/setup_guides/odom/setup_odom.html) — the consumer of the odometry those parameters create.

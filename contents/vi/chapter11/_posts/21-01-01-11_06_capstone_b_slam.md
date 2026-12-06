@@ -67,7 +67,7 @@ ros2 launch slam_toolbox online_async_launch.py
 
 Hai dòng lidar phổ thông phù hợp cho bài thực hành (tự tra giá hiện tại khi mua):
 
-**LD06** (cùng họ LD19 trong kho mã nguồn chính thức của LDRobot). Biên dịch workspace theo hướng dẫn [ldlidar_stl_ros2](https://github.com/ldrobotSensorTeam/ldlidar_stl_ros2) rồi chạy:
+**LD06** (cùng họ LD19 trong kho mã nguồn chính thức của LDRobot). Biên dịch workspace theo hướng dẫn ldlidar_stl_ros2 rồi chạy:
 
 ```bash
 ros2 launch ldlidar_stl_ros2 ld06.launch.py
@@ -75,7 +75,7 @@ ros2 launch ldlidar_stl_ros2 ld06.launch.py
 
 Tệp launch mặc định đặt `topic_name` là `scan`, `frame_id` là `base_laser`, tốc độ baud **230400**, và một phép biến đổi tĩnh `base_link → base_laser` với `z = 0.18`. Giá trị 0,18 m chỉ là ví dụ của hãng — bạn phải chỉnh lại `arguments` của `static_transform_publisher` trong `ld06.launch.py` theo kích thước đo thực tế (tính bằng mét) trên xe mình. Ngoài ra, dù README đề cập `chmod 777` cho cổng serial, khóa học thống nhất dùng nhóm `dialout` và luật `udev` như bài Linux chương 09 (chỉ dùng `chmod` tạm thời trên đúng cổng đã kiểm tra nếu chưa kịp tạo rule và ghi chú rõ trong sổ).
 
-**RPLIDAR A1.** Lấy mã nguồn từ [Slamtec rplidar_ros nhánh `ros2`](https://github.com/Slamtec/rplidar_ros):
+**RPLIDAR A1.** Lấy
 
 ```bash
 git clone -b ros2 https://github.com/Slamtec/rplidar_ros.git
@@ -165,7 +165,7 @@ Phần mô phỏng: tệp bản đồ `.yaml`/`.pgm` đã lưu (hoặc log lỗi
 ## Đọc thêm
 
 - [Nav2: Navigating while Mapping (Jazzy)](https://docs.nav2.org/jazzy/tutorials/general_tutorials/navigation2_with_slam/navigation2_with_slam/)
-- [slam_toolbox](https://github.com/SteveMacenski/slam_toolbox)
-- [ldlidar_stl_ros2](https://github.com/ldrobotSensorTeam/ldlidar_stl_ros2)
-- [rplidar_ros nhánh ros2](https://github.com/Slamtec/rplidar_ros)
+- slam_toolbox
+- ldlidar_stl_ros2
+- rplidar_ros nhánh ros2
 - [Trang A1 của Slamtec](https://www.slamtec.com/en/Lidar/A1)

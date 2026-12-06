@@ -183,4 +183,4 @@ Bài lab này thực hiện hoàn toàn bằng phần mềm trên laptop đã c�
 - [Bắt đầu với Gazebo Harmonic](https://gazebosim.org/docs/harmonic/getstarted/) — giới thiệu `gz sim`, world hình khối và cơ chế điều khiển chạy/tạm dừng.
 - [Gazebo Harmonic với ROS](https://gazebosim.org/docs/harmonic/ros_installation/) — bảng ghép đôi chính thức giữa Jazzy, Harmonic và họ gói `ros_gz`.
 - [Cài deb Jazzy trên Ubuntu](https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html) — kiểm tra lại nguồn `apt` nếu không tìm thấy `ros-jazzy-ros-gz`.
-- [README ros_gz_bridge](https://github.com/gazebosim/ros_gz/blob/ros2/ros_gz_bridge/README.md) — giải thích chi tiết các ký hiệu `@` và `[` trước khi áp dụng ở bài 10-02.
+- README ros_gz_bridge — giải thích chi tiết các ký hiệu `@` và `[` trước khi áp dụng ở bài 10-02.

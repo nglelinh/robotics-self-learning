@@ -194,7 +194,7 @@ Giá bán có thể thay đổi theo thời điểm. Hãy kiểm tra moay-ơ bá
 
 ## Đọc thêm
 
-- [diff_drive_controller (ROS 2)](https://github.com/ros-controls/ros2_controllers/tree/master/diff_drive_controller) — cách chuyển đổi `linear.x` và `angular.z` thành vận tốc hai bánh theo các phương trình trong bài.
+- diff_drive_controller (ROS 2) — cách chuyển đổi `linear.x` và `angular.z` thành vận tốc hai bánh theo các phương trình trong bài.
 - [Thiết lập odometry trên Nav2](https://navigation.ros.org/setup_guides/odom/setup_odom.html) — hướng dẫn xuất bản odometry sau khi các quy ước dấu và thông số bánh đã chính xác.
 - [Wiki diff_drive_controller ROS 1](https://wiki.ros.org/diff_drive_controller) — trình bày tương tự về việc tách khớp bánh trái và bánh phải (dù viết cho ROS 1 nhưng mô hình vẫn áp dụng đúng).
 

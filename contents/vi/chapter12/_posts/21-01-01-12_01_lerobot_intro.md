@@ -121,7 +121,7 @@ pages I opened:
 stopped before: any train command
 ```
 
-**2. Trích dẫn mô tả kho mã nguồn.** Mở [huggingface/lerobot](https://github.com/huggingface/lerobot), chép nguyên văn dòng mô tả ngắn ngay dưới tên kho lưu trữ đặt trong dấu ngoặc kép kèm ngày truy cập (không diễn giải lại).
+**2. Trích dẫn mô tả kho mã nguồn.** Mở huggingface/lerobot, chép nguyên văn dòng mô tả ngắn ngay dưới tên kho lưu trữ đặt trong dấu ngoặc kép kèm ngày truy cập (không diễn giải lại).
 
 **3. Viết dataset card.** Viết lại dataset card cho riêng bạn bằng cách thay đổi ít nhất một thông số nhưng vẫn đảm bảo phép nhân nhất quán (ví dụ `fps: 5`, `episode_length_s: 3.0`, tương ứng 15 dòng). Giữ nguyên khóa `observation.images.cam`, đơn vị m/s cho $$v$$ và rad/s cho $$\omega$$; bổ sung một dòng dữ liệu mẫu kèm câu giải thích rằng cặp giá trị đó tương ứng trực tiếp với `linear.x` và `angular.z` trên cầu nối Capstone.
 
@@ -169,4 +169,4 @@ Isaac Sim đòi sàn phần cứng riêng (RTX 4080, 16 GB VRAM, 32 GB RAM). Kh�
 ## Đọc thêm
 
 - [Tài liệu LeRobot](https://huggingface.co/docs/lerobot/index) — xem mục lục và các trang khái niệm chính (bước `train` chỉ đọc để nắm bức tranh tổng thể).
-- [huggingface/lerobot trên GitHub](https://github.com/huggingface/lerobot) — nguồn trích dẫn dòng mô tả ngắn cho bài lab.
+- huggingface/lerobot trên GitHub — nguồn trích dẫn dòng mô tả ngắn cho bài lab.

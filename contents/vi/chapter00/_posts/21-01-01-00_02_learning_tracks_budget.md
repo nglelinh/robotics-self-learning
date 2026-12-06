@@ -139,7 +139,7 @@ Minh tự kiểm tra phép tính sụt áp để việc chọn mạch lái dựa
 2. Nếu máy tính của bạn đã cài sẵn Ubuntu 24.04, vì sao bạn vẫn phải lắp khung xe theo Lộ trình A trước dù được phép cài song song ROS 2 Jazzy?
 3. Một bộ 4 pin AA tạo điện áp 6 V cấp qua L298N bị sụt khoảng 2 V. Điện áp thực tế tới động cơ là bao nhiêu? Vì sao đây là sự kết hợp kém với động cơ TT vốn đã yếu quanh mức 4 V?
 4. Một cửa hàng gợi ý thêm cảm biến LiDAR giá 3.500.000 ₫ vào bộ Lộ trình A. Việc này có giúp nghiệm thu Capstone A dễ hơn không, và LiDAR nên xuất hiện ở giai đoạn nào?
-5. micro-ROS nên được triển khai vào lúc nào so với ngày đầu tiên bánh xe đáp ứng lệnh serial? Nếu mở kho mã nguồn [linorobot2](https://github.com/linorobot/linorobot2) quá sớm, bạn dễ bị cuốn vào việc bỏ qua bước nền tảng nào?
+5. micro-ROS nên được triển khai vào lúc nào so với ngày đầu tiên bánh xe đáp ứng lệnh serial? Nếu mở kho mã nguồn linorobot2 quá sớm, bạn dễ bị cuốn vào việc bỏ qua bước nền tảng nào?
 
 <details>
 <summary>Gợi ý đáp án</summary>
@@ -154,7 +154,7 @@ Minh tự kiểm tra phép tính sụt áp để việc chọn mạch lái dựa
 
 ## Đọc thêm
 
-- [linorobot2](https://github.com/linorobot/linorobot2) — một hệ thống phần mềm xe vi sai mẫu cho ROS 2; nên đọc để hình dung đích đến của Lộ trình B thay vì coi là danh sách linh kiện tháng này.
+- linorobot2 — một hệ thống phần mềm xe vi sai mẫu cho ROS 2; nên đọc để hình dung đích đến của Lộ trình B thay vì coi là danh sách linh kiện tháng này.
 - [micro-ROS](https://micro.ros.org/) — tài liệu giới thiệu micro-ROS; hãy quay lại thực hành hướng dẫn sau khi khung xe đã vận hành độc lập.
 - [Cài ROS 2 Jazzy](https://docs.ros.org/en/jazzy/Installation.html) — hướng dẫn cài đặt chính thức trên Ubuntu 24.04; nếu bạn đang dùng Windows, hãy để dành cho máy lab về sau.
 - [Pololu TB6612FNG, sản phẩm 713](https://www.pololu.com/product/713) — tài liệu giải thích rõ lý do mạch lái MOSFET vượt trội hơn mạch Darlington ở điện áp thấp.

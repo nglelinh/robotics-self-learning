@@ -228,7 +228,7 @@ Software only. The lab runs on the same Ubuntu 24.04 laptop as lesson 10-01. You
 
 ## Further reading
 
-- [ros_gz_bridge README](https://github.com/gazebosim/ros_gz/blob/ros2/ros_gz_bridge/README.md) is the authority for the `@` and `[` forms used above. Re-read it if a bridge starts and the topic types do not match.
+- ros_gz_bridge README is the authority for the `@` and `[` forms used above. Re-read it if a bridge starts and the topic types do not match.
 - [Gazebo Harmonic getting started](https://gazebosim.org/docs/harmonic/getstarted/) covers the world process this spawn attaches to.
 - [Gazebo with ROS](https://gazebosim.org/docs/harmonic/ros_installation/) documents the `ros_gz_sim` launch and the Jazzy pairing.
 - [REP-103](https://www.ros.org/reps/rep-0103.html) is the axis convention behind “positive yaw means left.”

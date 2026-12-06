@@ -166,5 +166,5 @@ The dry run needs Docker on the laptop, not a new PCB. When you flash, use an ES
 ## Further reading
 
 - [micro-ROS](https://micro.ros.org/) is the project overview: client on the MCU, agent on the computer, XRCE-DDS in between.
-- [micro-ROS agent repository](https://github.com/micro-ROS/micro-ROS-Agent) holds the Docker commands this lesson copies, including the `udp4` and `serial` transports. Prefer it if a flag drifts.
+- micro-ROS agent repository holds the Docker commands this lesson copies, including the `udp4` and `serial` transports. Prefer it if a flag drifts.
 - [REP-105](https://www.ros.org/reps/rep-0105.html) is the frame-name contract the client plan reuses, so simulation and the board do not invent two trees.

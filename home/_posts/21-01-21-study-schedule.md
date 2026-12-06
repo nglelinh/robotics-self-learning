@@ -10,7 +10,7 @@ owner: Nguyen Le Linh
 
 Mỗi tuần dành **6–8 giờ**: giờ bài trong [mục lục]({{ site.baseurl }}/home/contents/) cộng thời gian ghi sổ và sửa lỗi. 96 bài cộng lại khoảng 135 giờ bài; phần sổ kéo mỗi tuần vào khoảng trên. Làm tuần nào xong tuần đó. Bài Lab cần bàn hoặc máy; bài Concept có thể đọc trước rồi quay lại khi có linh kiện.
 
-Đường chính của ROS 2 là **rclpy** và **rclcpp**. [rclgo](https://github.com/tiiuae/rclgo) là đường phụ cho người đã quen Go: đọc API sau khi topic bằng Python hoặc C++ đã chạy, không thay bài trên site.
+Đường chính của ROS 2 là **rclpy** và **rclcpp**. rclgo là đường phụ cho người đã quen Go: đọc API sau khi topic bằng Python hoặc C++ đã chạy, không thay bài trên site.
 
 Cột **Mua** là tuần cần hàng về trước khi làm phần cứng của tuần đó. Phần mô phỏng không chờ lidar hay tay máy. Giá để trống trong BOM; điền sau khi mở trang shop.
 

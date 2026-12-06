@@ -164,6 +164,6 @@ Giá bán có thể thay đổi theo thời điểm. Hãy đặt sớm các linh
 
 ## Đọc thêm
 
-- [diff_drive_controller](https://github.com/ros-controls/ros2_controllers/tree/master/diff_drive_controller) — tệp cấu hình nơi các tham số $$b$$, $$r$$ và số xung mỗi vòng của bảng tổng hợp này sẽ được nhập vào.
+- diff_drive_controller — tệp cấu hình nơi các tham số $$b$$, $$r$$ và số xung mỗi vòng của bảng tổng hợp này sẽ được nhập vào.
 - [Wiki diff_drive_controller ROS 1](https://wiki.ros.org/diff_drive_controller) — tổng hợp tên tham số trên một trang (tài liệu ROS 1 nhưng giữ nguyên mô hình hình học).
 - [Thiết lập odometry trên Nav2](https://navigation.ros.org/setup_guides/odom/setup_odom.html) — hệ thống tiêu thụ trực tiếp dữ liệu odometry sinh ra từ các tham số trên.

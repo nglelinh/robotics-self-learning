@@ -168,5 +168,5 @@ Buổi chạy thử nghiệm này chỉ cần Docker trên laptop, không cần 
 ## Đọc thêm
 
 - [micro-ROS](https://micro.ros.org/) — tài liệu tổng quan về kiến trúc client – XRCE-DDS – agent.
-- [Kho agent micro-ROS](https://github.com/micro-ROS/micro-ROS-Agent) — nơi lưu các câu lệnh Docker chuẩn cho cả `udp4` và `serial` (ưu tiên kiểm tra tại đây nếu cú pháp cờ thay đổi).
+- Kho agent micro-ROS — nơi lưu các câu lệnh Docker chuẩn cho cả `udp4` và `serial` (ưu tiên kiểm tra tại đây nếu cú pháp cờ thay đổi).
 - [REP-105](https://www.ros.org/reps/rep-0105.html) — chuẩn tên frame cần giữ đồng nhất giữa mô phỏng và vi điều khiển.

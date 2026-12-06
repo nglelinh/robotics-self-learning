@@ -39,7 +39,7 @@ The course ran from a diff-drive you can hold to papers that publish actions for
 
 Three paths. You will write one of them into the lab. You still need to recognize the other two, so a forum post does not drag you sideways in week one.
 
-**Path A, field base.** You already have the robot. Chapter 11 toured a map, a planner, and a controller on Jazzy and did not finish them. The matching tutorial is the [Nav2 getting started guide for Jazzy](https://docs.nav2.org/jazzy/getting_started/). Those pages expect a `LaserScan` from a small 360° lidar, not a single-point ranger. Budget 1.5–3.5 million VND and recheck when you are ready. Buying this week is not required to choose the path. [linorobot2](https://github.com/linorobot/linorobot2) is a reference for how a bringup, a URDF, and a Nav2 config sit together. You do not flash it over your firmware. Your bridge, your serial frame, and the 300 ms timeout stay. Two writers on the motors is a bug. One writer, yours, keeps the timeout in the process that writes PWM.
+**Path A, field base.** You already have the robot. Chapter 11 toured a map, a planner, and a controller on Jazzy and did not finish them. The matching tutorial is the [Nav2 getting started guide for Jazzy](https://docs.nav2.org/jazzy/getting_started/). Those pages expect a `LaserScan` from a small 360° lidar, not a single-point ranger. Budget 1.5–3.5 million VND and recheck when you are ready. Buying this week is not required to choose the path. linorobot2 is a reference for how a bringup, a URDF, and a Nav2 config sit together. You do not flash it over your firmware. Your bridge, your serial frame, and the 300 ms timeout stay. Two writers on the motors is a bug. One writer, yours, keeps the timeout in the process that writes PWM.
 
 **Path B, arm and data.** LeRobot is the software entry if you later want joint-space demonstrations. SO-100-class arms, Koch, and LeKiwi are that project's bodies. A dataset card comes before a payment: keys, units, fps, and the timeout still in firmware. An arm, a lidar, and a second computer do not arrive together. A leader-follower kit is often many millions of VND. These notes do not invent a shop URL. If you cannot name the action vector, you are not ready to shop.
 
@@ -140,12 +140,12 @@ The links the course actually uses, gathered so a later month does not depend on
 - [ROS 2 Jazzy documentation](https://docs.ros.org/en/jazzy/)
 - [Nav2 getting started, Jazzy](https://docs.nav2.org/jazzy/getting_started/)
 - [Installing Gazebo with ROS, Harmonic](https://gazebosim.org/docs/harmonic/ros_installation). Jazzy's paired simulator in that guide is Gazebo Harmonic.
-- [slam_toolbox](https://github.com/SteveMacenski/slam_toolbox)
-- [linorobot2](https://github.com/linorobot/linorobot2), a reference diff-drive stack. Keep your own bridge.
+- slam_toolbox
+- linorobot2, a reference diff-drive stack. Keep your own bridge.
 
 **Learning libraries and papers, for reading**
 
-- [LeRobot docs](https://huggingface.co/docs/lerobot/index) and [huggingface/lerobot](https://github.com/huggingface/lerobot)
+- [LeRobot docs](https://huggingface.co/docs/lerobot/index) and huggingface/lerobot
 - [Zhao et al., ACT, arXiv:2304.13705](https://arxiv.org/abs/2304.13705)
 - [Chi et al., Diffusion Policy, arXiv:2303.04137](https://arxiv.org/abs/2303.04137) and the [project page](https://diffusion-policy.cs.columbia.edu/)
 - [RT-1](https://robotics-transformer1.github.io/) and [arXiv:2212.06817](https://arxiv.org/abs/2212.06817)

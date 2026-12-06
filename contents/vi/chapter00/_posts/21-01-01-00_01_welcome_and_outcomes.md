@@ -187,6 +187,6 @@ Trong cùng mục sổ lab, Hà chép lại quy tắc 300 ms. Trường serial g
 ## Đọc thêm
 
 - [Tài liệu ROS 2 Jazzy](https://docs.ros.org/en/jazzy/) — tầng truyền thông sẽ dùng ở giai đoạn sau. Bạn có thể đọc phần giới thiệu để hình dung về topic, nhưng chưa cần cài đặt từ bài này.
-- [LeRobot](https://github.com/huggingface/lerobot) — thư viện dành cho Chương 11 và 12. Việc tải mã nguồn ngay tuần đầu không giúp lắp ráp khung xe.
+- LeRobot — thư viện dành cho Chương 11 và 12. Việc tải mã nguồn ngay tuần đầu không giúp lắp ráp khung xe.
 - [Tài liệu Duckietown](https://docs.duckietown.com/) — một hệ thống robot giáo dục có tài liệu công khai đầy đủ, hữu ích để tham khảo cách tổ chức tài liệu cho xe tự hành nhỏ (không phải danh sách mua sắm của khóa này).
 - [Khóa manipulation của MIT](https://manipulation.mit.edu/) — tài liệu chuyên sâu về điều khiển thao tác và chính sách học máy; phù hợp để đọc thêm sau khi robot của bạn đã biết dừng an toàn.

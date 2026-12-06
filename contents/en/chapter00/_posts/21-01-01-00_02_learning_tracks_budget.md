@@ -143,7 +143,7 @@ Notice the engineering lesson: adding a Linux SBC and LiDAR triples power draw, 
 2. You already have Ubuntu 24.04. Why is the first build still the Track A chassis if you are allowed to install Jazzy in parallel?
 3. A 6 V battery of four AA cells feeds an L298N that drops about 2 V. What voltage reaches the motor? Why is that a poor match for a TT motor whose useful range starts near 3 V but is already weak at 4 V?
 4. A listing adds a 3,500,000 ₫ LiDAR to a Track A plan "for only a bit more." Does Capstone A acceptance get easier? Where does the LiDAR sit relative to the acceptance test?
-5. Where does micro-ROS sit relative to the first day the wheels respond to a serial command? What would a [linorobot2](https://github.com/linorobot/linorobot2) repository tempt you to skip?
+5. Where does micro-ROS sit relative to the first day the wheels respond to a serial command? What would a linorobot2 repository tempt you to skip?
 
 <details>
 <summary>Suggested answers</summary>
@@ -158,7 +158,7 @@ Notice the engineering lesson: adding a Linux SBC and LiDAR triples power draw, 
 
 ## Further reading
 
-- [linorobot2](https://github.com/linorobot/linorobot2) — one concrete differential-drive stack for ROS 2. Read it as a picture of Track B's destination, not as this month's parts list.
+- linorobot2 — one concrete differential-drive stack for ROS 2. Read it as a picture of Track B's destination, not as this month's parts list.
 - [micro-ROS](https://micro.ros.org/) — what it is. Bring the tutorials back after the chassis moves without it.
 - [Install ROS 2 Jazzy](https://docs.ros.org/en/jazzy/Installation.html) — Ubuntu 24.04 is the supported path. If your daily machine is Windows, this page is a later lab-PC task.
 - [Pololu TB6612FNG carrier, product 713](https://www.pololu.com/product/713) — why a MOSFET carrier is the driver to compare against a Darlington module.

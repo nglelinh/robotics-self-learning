@@ -8,7 +8,7 @@ owner: Nguyen Le Linh
 
 ## Tài nguyên
 
-Link dưới đây trả về trang khi kiểm tra tháng 10 năm 2026. Trang shop là cổng tìm kiếm hoặc trang chủ: kết quả đổi theo tồn kho, không phải một món đã chốt giá. Giá điền vào BOM khi bạn mở listing. Đường ROS trên khóa là rclpy và rclcpp. [rclgo](https://github.com/tiiuae/rclgo) là đường phụ.
+Link dưới đây trả về trang khi kiểm tra tháng 10 năm 2026. Trang shop là cổng tìm kiếm hoặc trang chủ: kết quả đổi theo tồn kho, không phải một món đã chốt giá. Giá điền vào BOM khi bạn mở listing. Đường ROS trên khóa là rclpy và rclcpp. rclgo là đường phụ.
 
 ## Tài liệu chính
 
@@ -16,17 +16,17 @@ Link dưới đây trả về trang khi kiểm tra tháng 10 năm 2026. Trang sh
 
 Khung và thời gian: [About TF2](https://docs.ros.org/en/jazzy/Concepts/Intermediate/About-TF2.html), [ROS_DOMAIN_ID](https://docs.ros.org/en/jazzy/Concepts/Intermediate/About-Domain-ID.html), [URDF](https://docs.ros.org/en/jazzy/Tutorials/Intermediate/URDF/URDF-Main.html), [REP-103](https://www.ros.org/reps/rep-0103.html), [REP-105](https://www.ros.org/reps/rep-0105.html).
 
-Mô phỏng: [Gazebo Harmonic, bắt đầu](https://gazebosim.org/docs/harmonic/getstarted/), [cài với ROS](https://gazebosim.org/docs/harmonic/ros_installation), mã [ros_gz](https://github.com/gazebosim/ros_gz). Docker: [ảnh ros](https://hub.docker.com/_/ros) (chọn tag Jazzy đang liệt kê), [hai node trong container](https://docs.ros.org/en/jazzy/How-To-Guides/Run-2-nodes-in-single-or-separate-docker-containers.html), [Docker Engine trên Ubuntu](https://docs.docker.com/engine/install/ubuntu/).
+Mô phỏng: [Gazebo Harmonic, bắt đầu](https://gazebosim.org/docs/harmonic/getstarted/), [cài với ROS](https://gazebosim.org/docs/harmonic/ros_installation), mã ros_gz. Docker: [ảnh ros](https://hub.docker.com/_/ros) (chọn tag Jazzy đang liệt kê), [hai node trong container](https://docs.ros.org/en/jazzy/How-To-Guides/Run-2-nodes-in-single-or-separate-docker-containers.html), [Docker Engine trên Ubuntu](https://docs.docker.com/engine/install/ubuntu/).
 
-Định vị và đi: [Nav2](https://docs.nav2.org/), tutorial Jazzy [Navigation2 with SLAM](https://docs.nav2.org/jazzy/tutorials/general_tutorials/navigation2_with_slam/navigation2_with_slam/), mã [navigation2](https://github.com/ros-navigation/navigation2), [slam_toolbox](https://github.com/SteveMacenski/slam_toolbox). Tay và điều khiển khớp: [MoveIt 2](https://moveit.picknik.ai/main/index.html), [ros2_control](https://control.ros.org/), [ros2_controllers](https://github.com/ros-controls/ros2_controllers). Xe mẫu: [linorobot2](https://github.com/linorobot/linorobot2).
+Định vị và đi: [Nav2](https://docs.nav2.org/), tutorial Jazzy [Navigation2 with SLAM](https://docs.nav2.org/jazzy/tutorials/general_tutorials/navigation2_with_slam/navigation2_with_slam/), mã navigation2, slam_toolbox. Tay và điều khiển khớp: [MoveIt 2](https://moveit.picknik.ai/main/index.html), [ros2_control](https://control.ros.org/), ros2_controllers. Xe mẫu: linorobot2.
 
-micro-ROS: [micro.ros.org](https://micro.ros.org/), [micro-ROS-Agent](https://github.com/micro-ROS/micro-ROS-Agent), [micro_ros_setup](https://github.com/micro-ROS/micro_ros_setup). Đừng giả định gói `ros-jazzy-micro-ros-agent` có trên apt; tìm bằng `apt-cache`, không có thì build agent. Unit systemd: [systemd.service](https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html).
+micro-ROS: [micro.ros.org](https://micro.ros.org/), micro-ROS-Agent, micro_ros_setup. Đừng giả định gói `ros-jazzy-micro-ros-agent` có trên apt; tìm bằng `apt-cache`, không có thì build agent. Unit systemd: [systemd.service](https://www.freedesktop.org/software/systemd/man/latest/systemd.service.html).
 
 Nhúng: [ESP-IDF get started](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started/index.html), [PlatformIO](https://docs.platformio.org/), [Arduino docs](https://docs.arduino.cc/), [MQTT](https://mqtt.org/). Mức logic: [SparkFun logic levels](https://learn.sparkfun.com/tutorials/logic-levels). Driver tham chiếu: [Pololu 713, TB6612FNG](https://www.pololu.com/product/713).
 
 SBC NVIDIA: [Orin Nano quick start](https://docs.nvidia.com/jetson/orin-nano-devkit/user-guide/latest/quick_start.html), [JetPack install](https://docs.nvidia.com/jetson/jetpack/install-setup/index.html). Chủ đề diễn đàn [Jazzy với JetPack 7.2.1 trên Ubuntu 24.04](https://forums.developer.nvidia.com/t/is-ros2-jazzy-the-correct-version-to-use-with-jetpack-7-2-1-ubuntu-24-04/382439) (tháng 9 năm 2026) nói Jazzy là bản ROS khớp JetPack 7. JetPack 6 vẫn là Ubuntu 22.04.
 
-Lidar rẻ trong Capstone B: [RPLIDAR A1](https://www.slamtec.com/en/Lidar/A1), driver [rplidar_ros nhánh ros2](https://github.com/Slamtec/rplidar_ros), [LD06 / ldlidar_stl_ros2](https://github.com/ldrobotSensorTeam/ldlidar_stl_ros2), trang [LDRobot](https://www.ldrobot.com/). README Slamtec liệt kê Humble, Galactic, Foxy; nếu colcon lỗi trên Jazzy thì dừng và ghi log.
+Lidar rẻ trong Capstone B: [RPLIDAR A1](https://www.slamtec.com/en/Lidar/A1), driver rplidar_ros nhánh ros2, LD06 / ldlidar_stl_ros2, trang [LDRobot](https://www.ldrobot.com/). README Slamtec liệt kê Humble, Galactic, Foxy; nếu colcon lỗi trên Jazzy thì dừng và ghi log.
 
 Pin: [BU-205 các loại Li-ion](https://batteryuniversity.com/article/bu-205-types-of-lithium-ion), [BU-409 sạc Li-ion](https://batteryuniversity.com/article/bu-409-charging-lithium-ion), [BU-409b sạc LiFePO4](https://batteryuniversity.com/article/bu-409b-charging-lithium-iron-phosphate).
 
@@ -36,7 +36,7 @@ Pin: [BU-205 các loại Li-ion](https://batteryuniversity.com/article/bu-205-ty
 
 ## Robot learning
 
-[LeRobot](https://github.com/huggingface/lerobot), [cài đặt](https://huggingface.co/docs/lerobot/installation), [SO-101](https://huggingface.co/docs/lerobot/so101), [imitation trên robot](https://huggingface.co/docs/lerobot/il_robots). Trang imitation dùng `--policy.type=act` trong ví dụ train. [ALOHA / ACT](https://tonyzhaozh.github.io/aloha/), [Diffusion Policy](https://diffusion-policy.cs.columbia.edu/), bài [arxiv 2303.04137](https://arxiv.org/abs/2303.04137). VLA: [RT-1](https://robotics-transformer1.github.io/), [RT-2, arXiv:2307.15818](https://arxiv.org/abs/2307.15818), [Open X-Embodiment](https://robotics-transformer-x.github.io/), [OpenVLA](https://openvla.github.io/) và [arXiv:2406.09246](https://arxiv.org/abs/2406.09246), [π0](https://www.pi.website/blog/pi0).
+LeRobot, [cài đặt](https://huggingface.co/docs/lerobot/installation), [SO-101](https://huggingface.co/docs/lerobot/so101), [imitation trên robot](https://huggingface.co/docs/lerobot/il_robots). Trang imitation dùng `--policy.type=act` trong ví dụ train. [ALOHA / ACT](https://tonyzhaozh.github.io/aloha/), [Diffusion Policy](https://diffusion-policy.cs.columbia.edu/), bài [arxiv 2303.04137](https://arxiv.org/abs/2303.04137). VLA: [RT-1](https://robotics-transformer1.github.io/), [RT-2, arXiv:2307.15818](https://arxiv.org/abs/2307.15818), [Open X-Embodiment](https://robotics-transformer-x.github.io/), [OpenVLA](https://openvla.github.io/) và [arXiv:2406.09246](https://arxiv.org/abs/2406.09246), [π0](https://www.pi.website/blog/pi0).
 
 ## YouTube
 

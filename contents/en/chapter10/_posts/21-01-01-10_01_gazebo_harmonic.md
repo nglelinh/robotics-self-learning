@@ -182,4 +182,4 @@ This lab is software on the laptop you already use for Jazzy. No sensor and no E
 - [Gazebo Harmonic getting started](https://gazebosim.org/docs/harmonic/getstarted/) shows `gz sim`, the shapes world, and the play control this lesson uses.
 - [Gazebo Harmonic with ROS](https://gazebosim.org/docs/harmonic/ros_installation/) is the pairing note: Jazzy with Harmonic, and the `ros_gz` packages.
 - [Jazzy Ubuntu deb install](https://docs.ros.org/en/jazzy/Installation/Ubuntu-Install-Debs.html) is the apt-source page you need when `ros-jazzy-ros-gz` cannot be located.
-- [ros_gz_bridge README](https://github.com/gazebosim/ros_gz/blob/ros2/ros_gz_bridge/README.md) is the source of the `@` and `[` command lines. Read it before lesson 2 runs them.
+- ros_gz_bridge README is the source of the `@` and `[` command lines. Read it before lesson 2 runs them.

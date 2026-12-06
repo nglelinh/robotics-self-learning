@@ -230,7 +230,7 @@ Bài này hoàn toàn là mô phỏng phần mềm trên laptop Ubuntu 24.04 t�
 
 ## Đọc thêm
 
-- [README ros_gz_bridge](https://github.com/gazebosim/ros_gz/blob/ros2/ros_gz_bridge/README.md) — tài liệu chuẩn về cú pháp `@` và `[` khi bắc cầu topic.
+- README ros_gz_bridge — tài liệu chuẩn về cú pháp `@` và `[` khi bắc cầu topic.
 - [Bắt đầu với Gazebo Harmonic](https://gazebosim.org/docs/harmonic/getstarted/) — tổng quan về tiến trình world nơi mô hình được spawn.
 - [Gazebo với ROS](https://gazebosim.org/docs/harmonic/ros_installation/) — hướng dẫn launch `ros_gz_sim` và tích hợp với Jazzy.
 - [REP-103](https://www.ros.org/reps/rep-0103.html) — chuẩn quy ước hệ trục tọa độ và chiều quay yaw dương.

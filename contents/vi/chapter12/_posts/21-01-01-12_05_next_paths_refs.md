@@ -42,7 +42,7 @@ Khóa học đã đưa bạn đi từ khung xe vi sai thực tế, qua đồ th�
 
 Dưới đây là ba hướng đi để bạn chọn một cho kế hoạch tháng tới, đồng thời hiểu rõ hai hướng còn lại để không bị phân tâm giữa chừng:
 
-**Hướng A — Phát triển xe di động thực tế.** Tận dụng ngay khung xe Capstone sẵn có để hoàn thiện những phần mới tham quan ở chương 11: dựng bản đồ, lập kế hoạch và bám quỹ đạo trên ROS 2 Jazzy theo [hướng dẫn bắt đầu Nav2 cho Jazzy](https://docs.nav2.org/jazzy/getting_started/). Cảm biến phù hợp khi bạn sẵn sàng là lidar quét 360° cỡ nhỏ (phát `LaserScan`, giá tham khảo khoảng 1,5–3,5 triệu đồng — tự kiểm tra giá mới nhất khi mua; không bắt buộc mua ngay tuần này). Kho mã nguồn [linorobot2](https://github.com/linorobot/linorobot2) là tài liệu tham khảo hữu ích để xem cách tổ chức tệp launch bringup, URDF và cấu hình Nav2 cho xe vi sai. Tuy nhiên, không nạp đè firmware của dự án đó lên mạch của bạn: giữ nguyên cầu nối serial, khung dữ liệu và watchdog 300 ms để đảm bảo chỉ có duy nhất một tầng điều khiển ghi xung PWM.
+**Hướng A — Phát triển xe di động thực tế.** Tận dụng ngay khung xe Capstone sẵn có để hoàn thiện những phần mới tham quan ở chương 11: dựng bản đồ, lập kế hoạch và bám quỹ đạo trên ROS 2 Jazzy theo [hướng dẫn bắt đầu Nav2 cho Jazzy](https://docs.nav2.org/jazzy/getting_started/). Cảm biến phù hợp khi bạn sẵn sàng là lidar quét 360° cỡ nhỏ (phát `LaserScan`, giá tham khảo khoảng 1,5–3,5 triệu đồng — tự kiểm tra giá mới nhất khi mua; không bắt buộc mua ngay tuần này). Kho mã nguồn linorobot2 là tài liệu tham khảo hữu ích để xem cách tổ chức tệp launch bringup, URDF và cấu hình Nav2 cho xe vi sai. Tuy nhiên, không nạp đè firmware của dự án đó lên mạch của bạn: giữ nguyên cầu nối serial, khung dữ liệu và watchdog 300 ms để đảm bảo chỉ có duy nhất một tầng điều khiển ghi xung PWM.
 
 **Hướng B — Cánh tay robot và dữ liệu LeRobot.** Khi bạn muốn thực hành học bắt chước trong không gian khớp, LeRobot (bài 12-01) là điểm xuất phát với các mẫu phần cứng như SO-100/SO-101, Koch và LeKiwi. Chọn hướng này đồng nghĩa bạn hoàn thiện dataset card (tên khóa, đơn vị, `fps`) trước khi chi tiền. Cánh tay là nhánh tùy chọn có chi phí cao (một bộ kit leader-follower đầy đủ gồm servo và vận chuyển thường ở mức nhiều triệu đồng); không nên mua dồn dập cùng lúc cả cánh tay, lidar lẫn máy tính phụ khi chưa chốt rõ vector hành động cần thu thập.
 
@@ -152,12 +152,12 @@ Tổng hợp các liên kết cốt lõi của khóa học để tra cứu dài 
 - [Tài liệu ROS 2 Jazzy](https://docs.ros.org/en/jazzy/)
 - [Nav2 bắt đầu, Jazzy](https://docs.nav2.org/jazzy/getting_started/)
 - [Cài Gazebo cùng ROS, Harmonic](https://gazebosim.org/docs/harmonic/ros_installation) — bộ mô phỏng tương thích trực tiếp với Jazzy.
-- [slam_toolbox](https://github.com/SteveMacenski/slam_toolbox)
-- [linorobot2](https://github.com/linorobot/linorobot2) — kho mã nguồn xe vi sai để tham khảo (vẫn giữ nguyên cầu nối của bạn).
+- slam_toolbox
+- linorobot2 — kho mã nguồn xe vi sai để tham khảo (vẫn giữ nguyên cầu nối của bạn).
 
 **Thư viện và bài báo nghiên cứu**
 
-- [Docs LeRobot](https://huggingface.co/docs/lerobot/index) và [huggingface/lerobot](https://github.com/huggingface/lerobot)
+- [Docs LeRobot](https://huggingface.co/docs/lerobot/index) và huggingface/lerobot
 - [Zhao và cộng sự, ACT, arXiv:2304.13705](https://arxiv.org/abs/2304.13705)
 - [Chi và cộng sự, Diffusion Policy, arXiv:2303.04137](https://arxiv.org/abs/2303.04137) và [trang dự án](https://diffusion-policy.cs.columbia.edu/)
 - [RT-1](https://robotics-transformer1.github.io/) và [arXiv:2212.06817](https://arxiv.org/abs/2212.06817)

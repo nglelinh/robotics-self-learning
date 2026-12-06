@@ -172,7 +172,7 @@ Prices move. Match the hub to the TT D-shaft, or to the coupler bore you measure
 
 ## Further reading
 
-- [diff_drive_controller (ROS 2)](https://github.com/ros-controls/ros2_controllers/tree/master/diff_drive_controller) — linear.x and angular.z become two wheel velocities through the equations in this lesson.
+- diff_drive_controller (ROS 2) — linear.x and angular.z become two wheel velocities through the equations in this lesson.
 - [Nav2 odometry setup](https://navigation.ros.org/setup_guides/odom/setup_odom.html) — what you publish after the arrows are honest.
 - [ROS 1 diff_drive_controller wiki](https://wiki.ros.org/diff_drive_controller) — the same split into left and right wheel joints, documented for ROS 1 and still the right picture.
 

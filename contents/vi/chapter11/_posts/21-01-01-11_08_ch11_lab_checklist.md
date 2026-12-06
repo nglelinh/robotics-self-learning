@@ -97,4 +97,4 @@ Cong tat pin khi ha banh: co / chua ha
 ## Đọc thêm
 
 - [Nav2 với SLAM, tài liệu Jazzy](https://docs.nav2.org/jazzy/tutorials/general_tutorials/navigation2_with_slam/navigation2_with_slam/)
-- [slam_toolbox](https://github.com/SteveMacenski/slam_toolbox)
+- slam_toolbox
