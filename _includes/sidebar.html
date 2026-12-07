@@ -32,13 +32,6 @@
               <div class="sidebar-chapter-head">
                 <a class="sidebar-nav-item sidebar-chapter-link{% if page.url == node.url %} active{% endif %}" href="{{ node.url | absolute_url }}">
                   {{ node.chapter }}. {{ node.title }}
-                  {% if node.lesson_type %}
-                    {% if node.lesson_type == 'required' %}
-                      <span class="lesson-badge required">{% t required %}</span>
-                    {% elsif node.lesson_type == 'optional' %}
-                      <span class="lesson-badge optional">{% t optional %}</span>
-                    {% endif %}
-                  {% endif %}
                 </a>
                 {% if chapter_lessons.size > 0 %}
                   <label class="sidebar-chapter-toggle" for="sidebar-ch-{{ current_lang }}-{{ node.chapter }}">
