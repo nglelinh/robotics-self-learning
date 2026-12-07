@@ -3,7 +3,6 @@ layout: post
 title: "Chapter 02 lab checklist"
 chapter: "02"
 order: 6
-owner: "Nguyen Le Linh"
 lang: en
 categories: [chapter02]
 lesson_type: required

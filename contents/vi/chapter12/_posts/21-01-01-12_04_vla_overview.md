@@ -3,7 +3,6 @@ layout: post
 title: "Tổng quan Vision-Language-Action"
 chapter: "12"
 order: 4
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter12

@@ -3,7 +3,6 @@ layout: post
 title: "Giao thức serial ngoài println"
 chapter: "08"
 order: 1
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter08

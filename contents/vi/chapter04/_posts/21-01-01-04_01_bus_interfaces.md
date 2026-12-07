@@ -3,7 +3,6 @@ layout: post
 title: "Giao diện cảm biến: I2C, SPI, UART"
 chapter: "04"
 order: 1
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter04

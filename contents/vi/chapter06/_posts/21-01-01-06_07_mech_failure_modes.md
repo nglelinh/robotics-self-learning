@@ -3,7 +3,6 @@ layout: post
 title: "Hỏng hóc cơ khí và chống kéo dây"
 chapter: "06"
 order: 7
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter06

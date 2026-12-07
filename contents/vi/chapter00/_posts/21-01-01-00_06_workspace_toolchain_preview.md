@@ -3,7 +3,6 @@ layout: post
 title: "Không gian làm việc và toolchain"
 chapter: "00"
 order: 6
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter00

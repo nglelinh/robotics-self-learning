@@ -3,7 +3,6 @@ layout: post
 title: "Checklist lab chương 02"
 chapter: "02"
 order: 6
-owner: "Nguyen Le Linh"
 lang: vi
 categories: [chapter02]
 lesson_type: required

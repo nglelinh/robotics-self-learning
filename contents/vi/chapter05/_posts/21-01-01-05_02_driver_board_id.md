@@ -3,7 +3,6 @@ layout: post
 title: "Nhận diện driver: L298N, TB6612, DRV8833"
 chapter: "05"
 order: 2
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter05

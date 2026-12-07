@@ -3,7 +3,6 @@ layout: post
 title: "Chào mừng, kết quả học và cách học"
 chapter: "00"
 order: 1
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter00

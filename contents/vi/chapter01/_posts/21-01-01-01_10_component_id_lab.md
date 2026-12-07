@@ -3,7 +3,6 @@ layout: post
 title: "Lab — thông mạch, đo ohm và linh kiện dễ nhầm"
 chapter: "01"
 order: 10
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter01

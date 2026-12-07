@@ -3,7 +3,6 @@ layout: post
 title: "Vật liệu khung: in 3D vs cắt laser"
 chapter: "06"
 order: 6
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter06

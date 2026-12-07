@@ -6,8 +6,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 CUR = json.loads((ROOT / "scripts" / "curriculum.json").read_text(encoding="utf-8"))
-OWNER = "Nguyen Le Linh"
-EMAIL = "nglelinh@gmail.com"
+OWNER = ""
+EMAIL = ""
 BASE = "robotics-self-learning"
 URL = "https://nglelinh.github.io"
 
@@ -603,7 +603,6 @@ def front_matter(title, chapter, order, lang, lesson_type):
     title: "{title}"
     chapter: "{chapter}"
     order: {order}
-    owner: "{OWNER}"
     lang: {lang}
     categories:
       - chapter{chapter}
@@ -639,7 +638,7 @@ def render_lesson(slug, title, chapter, order, lang, lesson_type):
 3. List two failure modes related to this topic.
 4. Sketch one diagram from memory.
 5. Add a dated entry to `lab-notes.md`."""
-        header = f"Estimated time: **~60 minutes**. Owner: {OWNER}."
+        header = f"Estimated time: **~60 minutes**."
     else:
         objs = "1. Giải thích ý chính bằng lời của bạn.\n2. Hoàn thành lab/nhận diện nếu có.\n3. Viết 3 ý lấy đi và 1 câu hỏi mở.\n4. Liên hệ Capstone A / lộ trình ROS.\n5. Bookmark phần đọc thêm."
         further = "\n".join(f"- [{k}]({LINKS[k]})" for k in meta.get("links", []) if k in LINKS) or "- Xem COURSE_OUTLINE.md"
@@ -648,7 +647,7 @@ def render_lesson(slug, title, chapter, order, lang, lesson_type):
 3. Liệt kê 2 chế độ hỏng liên quan.
 4. Vẽ lại một sơ đồ từ trí nhớ.
 5. Ghi `lab-notes.md`."""
-        header = f"Thời lượng: **~60 phút**. Tác giả: {OWNER}."
+        header = f"Thời lượng: **~60 phút**."
 
     imgs = "\n\n".join(img(p,a) for p,a in meta.get("images", []))
     img_section = (f"\n## Figures\n\n{imgs}\n" if imgs else "")
@@ -689,7 +688,6 @@ def write_chapter_index(chap, lang):
     lang: {lang}
     title: "{title}"
     chapter: "{chap}"
-    owner: "{OWNER}"
     ---
     """)
 

@@ -3,7 +3,6 @@ layout: post
 title: "Cameras for robots: USB, CSI, bandwidth"
 chapter: "04"
 order: 6
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter04

@@ -3,7 +3,6 @@ layout: post
 title: "Lịch 24 tuần"
 chapter: home
 order: 6
-owner: Nguyen Le Linh
 ---
 
 ## Lịch 24 tuần

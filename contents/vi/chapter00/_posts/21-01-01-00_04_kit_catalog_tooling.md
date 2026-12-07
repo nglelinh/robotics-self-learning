@@ -3,7 +3,6 @@ layout: post
 title: "Danh mục dụng cụ bàn lab"
 chapter: "00"
 order: 4
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter00

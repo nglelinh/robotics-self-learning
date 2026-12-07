@@ -3,7 +3,6 @@ layout: post
 title: "Nodes, topics, and messages"
 chapter: "09"
 order: 2
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter09

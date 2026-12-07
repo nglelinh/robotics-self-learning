@@ -3,7 +3,6 @@ layout: post
 title: "Hàn dây và header cho robot"
 chapter: "01"
 order: 8
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter01

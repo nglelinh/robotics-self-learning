@@ -3,7 +3,6 @@ layout: post
 title: "Pipeline thị giác cơ bản"
 chapter: "11"
 order: 3
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter11

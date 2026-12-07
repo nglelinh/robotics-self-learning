@@ -3,7 +3,6 @@ layout: post
 title: "Lab: đo tỉ số truyền và checklist lắp"
 chapter: "06"
 order: 8
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter06

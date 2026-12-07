@@ -3,7 +3,6 @@ layout: post
 title: contents
 chapter: home
 order: 1
-owner: Nguyen Le Linh
 ---
 
 Mục lục tiếng Việt của khóa. Mỗi dòng là một bài, gắn nhãn **Lab** hoặc **Concept**, kèm giờ ước lượng cho người học lần đầu. Giờ là kế hoạch đọc và làm, không phải đồng hồ bấm.

@@ -3,7 +3,6 @@ layout: post
 title: "Lab — blink, serial, and a robot heartbeat"
 chapter: "02"
 order: 4
-owner: "Nguyen Le Linh"
 lang: en
 categories: [chapter02]
 lesson_type: required

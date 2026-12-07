@@ -3,7 +3,6 @@ layout: post
 title: "Resistor identification: color bands and SMD codes"
 chapter: "01"
 order: 3
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter01

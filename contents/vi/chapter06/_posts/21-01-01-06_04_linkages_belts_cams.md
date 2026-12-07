@@ -3,7 +3,6 @@ layout: post
 title: "Cơ cấu thanh, cam, đai và bánh răng-thanh răng"
 chapter: "06"
 order: 4
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter06

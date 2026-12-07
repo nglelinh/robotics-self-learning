@@ -1,7 +1,6 @@
 # COURSE_OUTLINE — Robotics Self-Learning
 **EN title:** Build & Program Robots: From Embedded Systems to ROS 2 and Robot Learning
 **VI title:** Lắp ráp & lập trình robot: Từ hệ thống nhúng đến ROS 2 và Robot Learning
-**Author:** Nguyen Le Linh `<nglelinh@gmail.com>`
 **Site:** https://nglelinh.github.io/robotics-self-learning/
 
 ## Chapter map

@@ -3,7 +3,6 @@ layout: post
 title: "Đọc datasheet và sơ đồ chân"
 chapter: "01"
 order: 7
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter01

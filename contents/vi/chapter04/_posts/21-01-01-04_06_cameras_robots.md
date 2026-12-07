@@ -3,7 +3,6 @@ layout: post
 title: "Camera cho robot: USB, CSI, băng thông"
 chapter: "04"
 order: 6
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter04

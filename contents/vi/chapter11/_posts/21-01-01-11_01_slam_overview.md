@@ -3,7 +3,6 @@ layout: post
 title: "Tổng quan SLAM cho người mới"
 chapter: "11"
 order: 1
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter11

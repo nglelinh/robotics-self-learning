@@ -3,7 +3,6 @@ layout: post
 title: "Encoders and raw odometry counts"
 chapter: "04"
 order: 3
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter04

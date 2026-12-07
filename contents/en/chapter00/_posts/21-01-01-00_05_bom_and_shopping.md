@@ -3,7 +3,6 @@ layout: post
 title: "Bill of materials and how to buy the kit in Vietnam"
 chapter: "00"
 order: 5
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter00

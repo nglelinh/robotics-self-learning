@@ -3,7 +3,6 @@ layout: post
 title: "Phòng lab mô phỏng tại nhà"
 chapter: "12"
 order: 8
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter12

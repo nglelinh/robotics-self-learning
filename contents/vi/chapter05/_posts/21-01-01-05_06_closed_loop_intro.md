@@ -3,7 +3,6 @@ layout: post
 title: "Lab: vòng kín cảm nhận → tính → tác động"
 chapter: "05"
 order: 6
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter05

@@ -3,7 +3,6 @@ layout: post
 title: "Voltage, current, power, and Ohm's law"
 chapter: "01"
 order: 1
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter01

@@ -3,7 +3,6 @@ layout: post
 title: "Trực giác Diffusion Policy"
 chapter: "12"
 order: 3
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter12

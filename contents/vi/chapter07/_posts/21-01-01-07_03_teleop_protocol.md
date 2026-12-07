@@ -3,7 +3,6 @@ layout: post
 title: "Teleop serial: thiết kế giao thức"
 chapter: "07"
 order: 3
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter07

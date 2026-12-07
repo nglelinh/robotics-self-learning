@@ -3,7 +3,6 @@ layout: post
 title: "Vòng teleop firmware (chưa ROS)"
 chapter: "07"
 order: 4
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter07

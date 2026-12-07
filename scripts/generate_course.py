@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 CUR = json.loads((ROOT / "scripts" / "curriculum.json").read_text(encoding="utf-8"))
-OWNER = "Nguyen Le Linh"
+OWNER = ""
 
 LINKS = {
     "ros2_jazzy": "https://docs.ros.org/en/jazzy/",

@@ -3,7 +3,6 @@ layout: post
 title: "Arduino IDE và PlatformIO với ESP32"
 chapter: "02"
 order: 2
-owner: "Nguyen Le Linh"
 lang: vi
 categories: [chapter02]
 lesson_type: required

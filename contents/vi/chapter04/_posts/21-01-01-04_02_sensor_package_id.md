@@ -3,7 +3,6 @@ layout: post
 title: "Nhận diện module: HC-SR04, ToF, IMU, IR, encoder, camera"
 chapter: "04"
 order: 2
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter04

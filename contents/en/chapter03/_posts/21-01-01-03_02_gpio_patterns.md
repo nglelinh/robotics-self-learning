@@ -3,7 +3,6 @@ layout: post
 title: "Lab — GPIO patterns for buttons and LEDs"
 chapter: "03"
 order: 2
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter03

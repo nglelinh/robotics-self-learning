@@ -3,7 +3,6 @@ layout: post
 title: "Linkages, cams, belts, and rack-and-pinion"
 chapter: "06"
 order: 4
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter06

@@ -32,9 +32,6 @@ t:
     required: "Bắt buộc"
     optional: "Tùy chọn"
 
-author:
-  name:              Nguyen Le Linh
-  email:             nglelinh@gmail.com
 
 plugins:
   - jekyll-paginate
@@ -66,6 +63,13 @@ exclude:
   - tests
   - MEZON_LOGIN.md
   - "2026"
+  - README.md
+  - AGENTS.md
+  - SETUP.md
+  - CONTRIBUTING.md
+  - DEPLOYMENT.md
+  - COURSE_OUTLINE.md
+  - GITHUB_SETUP.md
 
 include:
   - _routes.json

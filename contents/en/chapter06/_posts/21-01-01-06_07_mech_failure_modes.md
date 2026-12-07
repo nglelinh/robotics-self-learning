@@ -3,7 +3,6 @@ layout: post
 title: "Mechanical failure modes and strain relief"
 chapter: "06"
 order: 7
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter06

@@ -3,7 +3,6 @@ layout: post
 title: "Bánh xe, caster và sơ đồ cơ cấu vi sai"
 chapter: "06"
 order: 5
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter06

@@ -3,7 +3,6 @@ layout: post
 title: "Serial protocols beyond println"
 chapter: "08"
 order: 1
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter08

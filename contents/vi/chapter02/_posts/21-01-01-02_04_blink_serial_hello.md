@@ -3,7 +3,6 @@ layout: post
 title: "Lab — nhấp LED, serial và nhịp tim robot"
 chapter: "02"
 order: 4
-owner: "Nguyen Le Linh"
 lang: vi
 categories: [chapter02]
 lesson_type: required

@@ -3,7 +3,6 @@ layout: post
 title: "Bring-up URDF trong mô phỏng"
 chapter: "10"
 order: 2
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter10

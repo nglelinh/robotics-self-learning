@@ -3,7 +3,6 @@ layout: post
 title: "Điện áp, dòng điện, công suất và định luật Ohm"
 chapter: "01"
 order: 1
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter01

@@ -3,7 +3,6 @@ layout: post
 title: "LeRobot / Hugging Face robotics intro"
 chapter: "12"
 order: 1
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter12

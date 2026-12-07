@@ -3,7 +3,6 @@ layout: post
 title: "Tụ điện, diode và LED"
 chapter: "01"
 order: 4
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter01

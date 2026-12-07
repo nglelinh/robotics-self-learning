@@ -3,7 +3,6 @@ layout: post
 title: "State machines for robot firmware"
 chapter: "03"
 order: 5
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter03

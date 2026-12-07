@@ -3,7 +3,6 @@ layout: post
 title: "Sensor package ID: HC-SR04, ToF, IMU, IR, encoders, cameras"
 chapter: "04"
 order: 2
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter04

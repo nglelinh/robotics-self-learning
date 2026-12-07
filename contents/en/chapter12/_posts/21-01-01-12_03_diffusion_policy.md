@@ -3,7 +3,6 @@ layout: post
 title: "Diffusion Policy intuition"
 chapter: "12"
 order: 3
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter12

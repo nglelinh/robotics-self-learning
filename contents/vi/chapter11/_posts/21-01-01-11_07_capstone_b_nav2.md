@@ -3,7 +3,6 @@ layout: post
 title: "Capstone B: lab Nav2, sim rồi xe thật"
 chapter: "11"
 order: 7
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter11

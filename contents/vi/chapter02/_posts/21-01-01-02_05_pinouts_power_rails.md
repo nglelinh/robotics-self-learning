@@ -3,7 +3,6 @@ layout: post
 title: "Sơ đồ chân, mức logic và đường nguồn"
 chapter: "02"
 order: 5
-owner: "Nguyen Le Linh"
 lang: vi
 categories: [chapter02]
 lesson_type: required

@@ -3,7 +3,6 @@ layout: post
 title: "Encoder và đếm odometry thô"
 chapter: "04"
 order: 3
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter04

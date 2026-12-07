@@ -3,7 +3,6 @@ layout: post
 title: "Differential-drive chassis anatomy"
 chapter: "06"
 order: 1
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter06

@@ -3,7 +3,6 @@ layout: post
 title: "Checklist lab chương 00: bàn đã sẵn sàng"
 chapter: "00"
 order: 7
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter00

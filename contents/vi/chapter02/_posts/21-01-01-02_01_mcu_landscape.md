@@ -3,7 +3,6 @@ layout: post
 title: "Chọn vi điều khiển cho robot nhỏ"
 chapter: "02"
 order: 1
-owner: "Nguyen Le Linh"
 lang: vi
 categories: [chapter02]
 lesson_type: required

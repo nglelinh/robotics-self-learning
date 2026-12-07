@@ -3,7 +3,6 @@ layout: post
 title: "Interrupts, debouncing, and short ISRs"
 chapter: "03"
 order: 4
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter03

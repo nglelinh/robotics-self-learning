@@ -3,7 +3,6 @@ layout: post
 title: "Tài nguyên"
 chapter: home
 order: 7
-owner: Nguyen Le Linh
 ---
 
 ## Tài nguyên

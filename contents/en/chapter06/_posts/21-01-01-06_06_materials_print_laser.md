@@ -3,7 +3,6 @@ layout: post
 title: "Chassis materials: 3D-print vs laser-cut"
 chapter: "06"
 order: 6
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter06

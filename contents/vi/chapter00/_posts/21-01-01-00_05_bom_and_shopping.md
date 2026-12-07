@@ -3,7 +3,6 @@ layout: post
 title: "BOM và cách mua bộ kit robot ở Việt Nam"
 chapter: "00"
 order: 5
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter00

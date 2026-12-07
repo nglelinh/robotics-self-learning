@@ -3,7 +3,6 @@ layout: post
 title: "Giới hạn dòng, stall và nhiệt"
 chapter: "05"
 order: 5
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter05

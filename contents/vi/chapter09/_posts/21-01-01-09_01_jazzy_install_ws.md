@@ -3,7 +3,6 @@ layout: post
 title: "Cài ROS 2 Jazzy và workspace"
 chapter: "09"
 order: 1
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter09

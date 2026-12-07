@@ -3,7 +3,6 @@ layout: post
 title: "Fasteners, bearings, shafts, and couplings"
 chapter: "06"
 order: 2
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter06

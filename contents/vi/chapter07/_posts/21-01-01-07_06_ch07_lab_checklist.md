@@ -3,7 +3,6 @@ layout: post
 title: "Checklist capstone chương 07"
 chapter: "07"
 order: 6
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter07

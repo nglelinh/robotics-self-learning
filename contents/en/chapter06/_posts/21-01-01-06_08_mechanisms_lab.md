@@ -3,7 +3,6 @@ layout: post
 title: "Lab: gear ratio measurement and assembly checklist"
 chapter: "06"
 order: 8
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter06

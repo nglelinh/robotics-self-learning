@@ -3,7 +3,6 @@ layout: post
 title: "URDF bring-up in simulation"
 chapter: "10"
 order: 2
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter10

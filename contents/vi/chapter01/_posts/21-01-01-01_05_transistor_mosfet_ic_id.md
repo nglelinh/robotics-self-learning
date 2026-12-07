@@ -3,7 +3,6 @@ layout: post
 title: "Transistor, MOSFET, IC ổn áp và dạng vỏ"
 chapter: "01"
 order: 5
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter01

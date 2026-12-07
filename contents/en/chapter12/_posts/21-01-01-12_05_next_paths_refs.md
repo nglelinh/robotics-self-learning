@@ -3,7 +3,6 @@ layout: post
 title: "Curated next paths and full references"
 chapter: "12"
 order: 5
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter12

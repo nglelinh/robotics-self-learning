@@ -3,7 +3,6 @@ layout: post
 title: "Lab: closed-loop intro sense → compute → act"
 chapter: "05"
 order: 6
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter05

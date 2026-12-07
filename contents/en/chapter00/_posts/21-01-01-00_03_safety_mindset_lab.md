@@ -3,7 +3,6 @@ layout: post
 title: "A safety practice for the robot lab"
 chapter: "00"
 order: 3
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter00

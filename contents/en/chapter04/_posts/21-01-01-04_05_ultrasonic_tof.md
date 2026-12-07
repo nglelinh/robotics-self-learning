@@ -3,7 +3,6 @@ layout: post
 title: "Lab: ultrasonic and Time-of-Flight ranging"
 chapter: "04"
 order: 5
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter04

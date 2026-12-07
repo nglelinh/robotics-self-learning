@@ -3,7 +3,6 @@ layout: post
 title: "Chapter 00 lab checklist: the bench is ready"
 chapter: "00"
 order: 7
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter00

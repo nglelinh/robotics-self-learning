@@ -3,7 +3,6 @@ layout: post
 title: introduction
 order: 3
 chapter: home
-owner: Nguyen Le Linh
 ---
 
 # Welcome — Build & Program Robots

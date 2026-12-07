@@ -3,7 +3,6 @@ layout: post
 title: "micro-ROS on MCU (ESP32/Pico)"
 chapter: "10"
 order: 3
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter10

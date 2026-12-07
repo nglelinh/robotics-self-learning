@@ -3,7 +3,6 @@ layout: post
 title: "Pin, nguồn và an toàn trước khi lắp Capstone"
 chapter: "07"
 order: 0
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter07

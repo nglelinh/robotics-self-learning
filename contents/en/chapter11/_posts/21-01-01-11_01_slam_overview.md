@@ -3,7 +3,6 @@ layout: post
 title: "SLAM overview for beginners"
 chapter: "11"
 order: 1
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter11

@@ -3,7 +3,6 @@ layout: post
 title: "Raspberry Pi Pico và MicroPython"
 chapter: "02"
 order: 3
-owner: "Nguyen Le Linh"
 lang: vi
 categories: [chapter02]
 lesson_type: required

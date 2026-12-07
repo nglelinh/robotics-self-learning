@@ -3,7 +3,6 @@ layout: post
 title: "Máy trạng thái trong firmware robot"
 chapter: "03"
 order: 5
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter03

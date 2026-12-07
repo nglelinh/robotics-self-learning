@@ -3,7 +3,6 @@ layout: post
 title: "Hai lộ trình: MCU tiết kiệm và ROS"
 chapter: "00"
 order: 2
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter00

@@ -3,7 +3,6 @@
 **EN:** Build & Program Robots: From Embedded Systems to ROS 2 and Robot Learning  
 **VI:** Lắp ráp & lập trình robot: Từ hệ thống nhúng đến ROS 2 và Robot Learning  
 
-Author: **Nguyen Le Linh** (`nglelinh@gmail.com`)  
 GitHub Pages: https://nglelinh.github.io/robotics-self-learning/
 
 ## How to study

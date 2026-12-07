@@ -3,7 +3,6 @@ layout: post
 title: "Ốc vít, bạc đạn, trục và khớp nối"
 chapter: "06"
 order: 2
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter06

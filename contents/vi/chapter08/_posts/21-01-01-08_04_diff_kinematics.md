@@ -3,7 +3,6 @@ layout: post
 title: "Động học robot dẫn động vi sai"
 chapter: "08"
 order: 4
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter08

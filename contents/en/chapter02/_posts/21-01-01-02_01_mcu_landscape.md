@@ -3,7 +3,6 @@ layout: post
 title: "Choosing a microcontroller for a small robot"
 chapter: "02"
 order: 1
-owner: "Nguyen Le Linh"
 lang: en
 categories: [chapter02]
 lesson_type: required

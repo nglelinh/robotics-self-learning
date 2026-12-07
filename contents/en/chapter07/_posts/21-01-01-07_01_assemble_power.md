@@ -3,7 +3,6 @@ layout: post
 title: "Assemble chassis, motors, and power"
 chapter: "07"
 order: 1
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter07

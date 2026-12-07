@@ -3,7 +3,6 @@ layout: post
 title: "Test thực địa, log và nghiệm thu"
 chapter: "07"
 order: 5
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter07

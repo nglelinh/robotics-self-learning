@@ -3,7 +3,6 @@ layout: post
 title: "Connectors, motor drivers, and MCU boards"
 chapter: "01"
 order: 6
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter01

@@ -3,7 +3,6 @@ layout: post
 title: "Capstone B: lab SLAM, sim rồi lidar thật"
 chapter: "11"
 order: 6
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter11

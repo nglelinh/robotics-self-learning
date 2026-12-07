@@ -3,7 +3,6 @@ layout: post
 title: "Breadboards, multimeters, and safe probing"
 chapter: "01"
 order: 2
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter01

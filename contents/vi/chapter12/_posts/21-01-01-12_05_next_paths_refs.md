@@ -3,7 +3,6 @@ layout: post
 title: "Lộ trình tiếp theo và tài liệu"
 chapter: "12"
 order: 5
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter12

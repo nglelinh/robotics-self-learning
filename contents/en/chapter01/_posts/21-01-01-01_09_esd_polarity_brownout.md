@@ -3,7 +3,6 @@ layout: post
 title: "ESD, polarity, fuses, and brownouts"
 chapter: "01"
 order: 9
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter01

@@ -3,7 +3,6 @@ layout: post
 title: "Welcome, outcomes, and how to study"
 chapter: "00"
 order: 1
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter00

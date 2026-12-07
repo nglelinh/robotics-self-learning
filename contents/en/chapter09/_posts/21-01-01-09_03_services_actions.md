@@ -3,7 +3,6 @@ layout: post
 title: "Services and actions"
 chapter: "09"
 order: 3
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter09

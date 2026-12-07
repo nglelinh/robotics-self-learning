@@ -6,8 +6,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 CUR = json.loads((ROOT / "scripts" / "curriculum.json").read_text(encoding="utf-8"))
-OWNER = "Nguyen Le Linh"
-EMAIL = "nglelinh@gmail.com"
+OWNER = ""
+EMAIL = ""
 
 URLS = {
     "ros2": "https://docs.ros.org/en/jazzy/",
@@ -346,7 +346,6 @@ def render(slug, title, chap, order, lang, ltype):
     title: "{title}"
     chapter: "{chap}"
     order: {order}
-    owner: "{OWNER}"
     lang: {lang}
     categories:
       - chapter{chap}
@@ -381,7 +380,6 @@ def write_lessons():
             lang: {lang}
             title: "{title}"
             chapter: "{chap}"
-            owner: "{OWNER}"
             ---
             """), encoding="utf-8")
             for order,(slug,ten,tvi,ltype) in enumerate(info["lessons"],1):
@@ -396,7 +394,6 @@ def write_outline(counts):
     lines = ["# COURSE_OUTLINE — Robotics Self-Learning\n",
              f"**EN title:** Build & Program Robots: From Embedded Systems to ROS 2 and Robot Learning\n",
              f"**VI title:** Lắp ráp & lập trình robot: Từ hệ thống nhúng đến ROS 2 và Robot Learning\n",
-             f"**Author:** {OWNER} `<{EMAIL}>`\n",
              f"**Site:** https://nglelinh.github.io/{ROOT.name}/\n",
              "\n## Chapter map\n\n",
              "| Ch | EN | VI | Lessons |\n|----|----|----|--------:|\n"]
@@ -454,8 +451,6 @@ t:
     optional: "Tùy chọn"
 
 author:
-  name:              {OWNER}
-  email:             {EMAIL}
 
 plugins:
   - jekyll-paginate
@@ -479,7 +474,6 @@ google_analytics_id: ""
 **EN:** Build & Program Robots: From Embedded Systems to ROS 2 and Robot Learning  
 **VI:** Lắp ráp & lập trình robot: Từ hệ thống nhúng đến ROS 2 và Robot Learning  
 
-Author: **{OWNER}** (`{EMAIL}`)  
 GitHub Pages: https://nglelinh.github.io/robotics-self-learning/
 
 ## How to study
@@ -527,7 +521,6 @@ This tree may be built on the agent box. To place it on the Mac teaching folder,
     title: introduction
     order: 3
     chapter: home
-    owner: {OWNER}
     ---
 
     # Welcome — Build & Program Robots
@@ -551,7 +544,6 @@ This tree may be built on the agent box. To place it on the Mac teaching folder,
     title: contents
     chapter: home
     order: 1
-    owner: {OWNER}
     ---
 
     See [COURSE_OUTLINE.md]({{{{ site.baseurl }}}}/COURSE_OUTLINE.md) for the full bilingual map (Ch.00–12), labs, and references.
@@ -563,10 +555,8 @@ This tree may be built on the agent box. To place it on the Mac teaching folder,
     title: author-details
     chapter: home
     order: 5
-    owner: {OWNER}
     ---
 
-    **{OWNER}** — `{EMAIL}`
     """), encoding="utf-8")
 
     (home/"21-02-03-makers.md").write_text(textwrap.dedent(f"""\
@@ -575,10 +565,8 @@ This tree may be built on the agent box. To place it on the Mac teaching folder,
     title: makers
     chapter: home
     order: 4
-    owner: {OWNER}
     ---
 
-    Course maintained by {OWNER}. Contributions welcome via GitHub issues/PRs.
     """), encoding="utf-8")
 
 def write_credits_mac():
@@ -647,7 +635,6 @@ def write_credits_mac():
 
 def main():
     # authors
-    (ROOT/"AUTHORS.md").write_text(f"# Authors\n\n- {OWNER} <{EMAIL}>\n", encoding="utf-8")
     counts, missing = write_lessons()
     write_outline(counts)
     write_config_readme_home()

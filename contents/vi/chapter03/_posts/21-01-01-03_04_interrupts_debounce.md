@@ -3,7 +3,6 @@ layout: post
 title: "Ngắt, chống dội tiếp điểm và ISR ngắn"
 chapter: "03"
 order: 4
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter03

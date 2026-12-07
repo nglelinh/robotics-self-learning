@@ -3,7 +3,6 @@ layout: post
 title: "ESD, cực tính, cầu chì và sụt áp"
 chapter: "01"
 order: 9
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter01

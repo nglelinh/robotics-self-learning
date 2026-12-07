@@ -3,7 +3,6 @@ layout: post
 title: "Imitation learning and ACT overview"
 chapter: "12"
 order: 2
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter12

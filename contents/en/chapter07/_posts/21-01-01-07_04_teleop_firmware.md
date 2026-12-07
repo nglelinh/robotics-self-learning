@@ -3,7 +3,6 @@ layout: post
 title: "Firmware teleop loop (no ROS yet)"
 chapter: "07"
 order: 4
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter07

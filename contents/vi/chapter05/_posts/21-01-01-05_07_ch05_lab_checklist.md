@@ -3,7 +3,6 @@ layout: post
 title: "Checklist lab chương 05"
 chapter: "05"
 order: 7
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter05

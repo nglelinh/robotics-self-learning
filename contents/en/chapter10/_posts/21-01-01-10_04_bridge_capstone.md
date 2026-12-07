@@ -3,7 +3,6 @@ layout: post
 title: "Bridging Capstone A firmware to ROS 2"
 chapter: "10"
 order: 4
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter10

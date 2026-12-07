@@ -3,7 +3,6 @@ layout: post
 title: "Lab — continuity, ohms, and lookalikes"
 chapter: "01"
 order: 10
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter01

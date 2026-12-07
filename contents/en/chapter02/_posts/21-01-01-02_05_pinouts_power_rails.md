@@ -3,7 +3,6 @@ layout: post
 title: "Pinouts, logic levels, and power rails"
 chapter: "02"
 order: 5
-owner: "Nguyen Le Linh"
 lang: en
 categories: [chapter02]
 lesson_type: required

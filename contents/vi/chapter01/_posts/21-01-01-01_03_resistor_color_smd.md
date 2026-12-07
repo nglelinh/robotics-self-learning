@@ -3,7 +3,6 @@ layout: post
 title: "Nhận điện trở: vạch màu và mã SMD"
 chapter: "01"
 order: 3
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter01

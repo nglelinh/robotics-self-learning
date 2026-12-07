@@ -3,7 +3,6 @@ layout: post
 title: "Install ROS 2 Jazzy and a workspace"
 chapter: "09"
 order: 1
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter09

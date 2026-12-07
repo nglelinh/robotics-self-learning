@@ -3,7 +3,6 @@ layout: post
 title: "Chapter 06 lab checklist"
 chapter: "06"
 order: 9
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter06

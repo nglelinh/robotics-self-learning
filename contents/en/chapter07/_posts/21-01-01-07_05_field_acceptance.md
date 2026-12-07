@@ -3,7 +3,6 @@ layout: post
 title: "Field test, debug log, and acceptance"
 chapter: "07"
 order: 5
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter07

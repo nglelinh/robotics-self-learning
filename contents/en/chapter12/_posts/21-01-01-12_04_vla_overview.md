@@ -3,7 +3,6 @@ layout: post
 title: "Vision-Language-Action models overview"
 chapter: "12"
 order: 4
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter12

@@ -3,7 +3,6 @@ layout: post
 title: "C++ and MicroPython on a robot"
 chapter: "03"
 order: 1
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter03

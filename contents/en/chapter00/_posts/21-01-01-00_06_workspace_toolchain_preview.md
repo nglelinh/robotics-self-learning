@@ -3,7 +3,6 @@ layout: post
 title: "Workspace folders and a toolchain preview"
 chapter: "00"
 order: 6
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter00

@@ -3,7 +3,6 @@ layout: post
 title: "Two tracks: a budget MCU robot and ROS 2 later"
 chapter: "00"
 order: 2
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter00

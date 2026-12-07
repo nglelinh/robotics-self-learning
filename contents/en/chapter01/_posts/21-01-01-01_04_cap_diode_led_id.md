@@ -3,7 +3,6 @@ layout: post
 title: "Capacitors, diodes, and LEDs"
 chapter: "01"
 order: 4
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter01

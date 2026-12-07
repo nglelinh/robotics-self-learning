@@ -3,7 +3,6 @@ layout: post
 title: "Tư duy an toàn cho lab robot"
 chapter: "00"
 order: 3
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter00

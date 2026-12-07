@@ -3,7 +3,6 @@ layout: post
 title: "Breadboard, đồng hồ vạn năng và cách đo an toàn"
 chapter: "01"
 order: 2
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter01

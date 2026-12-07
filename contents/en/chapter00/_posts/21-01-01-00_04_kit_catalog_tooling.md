@@ -3,7 +3,6 @@ layout: post
 title: "The bench catalog: tools you can trust"
 chapter: "00"
 order: 4
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter00

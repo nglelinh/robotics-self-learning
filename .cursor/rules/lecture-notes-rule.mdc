@@ -14,7 +14,6 @@ layout: post
 title: "Tiêu đề tiếng Việt"
 chapter: "08"          # chuỗi hai chữ số
 order: 3               # số nguyên, không trùng trong cùng chương và ngôn ngữ
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter08

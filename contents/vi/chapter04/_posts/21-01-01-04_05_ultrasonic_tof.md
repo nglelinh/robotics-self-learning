@@ -3,7 +3,6 @@ layout: post
 title: "Lab: siêu âm và đo khoảng cách ToF"
 chapter: "04"
 order: 5
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter04

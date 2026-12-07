@@ -3,7 +3,6 @@ layout: post
 title: "Differential-drive kinematics"
 chapter: "08"
 order: 4
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter08

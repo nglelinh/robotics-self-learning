@@ -3,7 +3,6 @@ layout: post
 title: "Transistors, MOSFETs, regulators, and IC packages"
 chapter: "01"
 order: 5
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter01

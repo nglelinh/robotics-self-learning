@@ -3,7 +3,6 @@ layout: post
 title: "Motor driver board ID: L298N, TB6612, DRV8833"
 chapter: "05"
 order: 2
-owner: "Nguyen Le Linh"
 lang: en
 categories:
   - chapter05

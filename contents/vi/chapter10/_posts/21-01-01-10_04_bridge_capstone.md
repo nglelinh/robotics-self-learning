@@ -3,7 +3,6 @@ layout: post
 title: "Nối Capstone A với ROS 2"
 chapter: "10"
 order: 4
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter10

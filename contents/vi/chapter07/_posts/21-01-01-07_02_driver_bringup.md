@@ -3,7 +3,6 @@ layout: post
 title: "Lab: bring-up driver và test quay"
 chapter: "07"
 order: 2
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter07

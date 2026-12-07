@@ -3,7 +3,6 @@ layout: post
 title: "Giắc nối, driver động cơ và mạch vi điều khiển"
 chapter: "01"
 order: 6
-owner: "Nguyen Le Linh"
 lang: vi
 categories:
   - chapter01
