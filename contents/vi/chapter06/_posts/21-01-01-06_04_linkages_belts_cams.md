@@ -55,7 +55,7 @@ Các bạn đã biết tính tỉ số truyền $$i = N_{\text{out}}/N_{\text{in
 
 Hệ truyền động của Capstone A dùng hai bánh xe gắn qua hộp giảm tốc chứ không dùng cơ cấu thanh. Tuy nhiên, các cơ cấu trong bài này giúp bạn hiểu bản chất các loại khớp sẽ mô tả trong ROS về sau. Trong ROS, mỗi khớp được định nghĩa bằng tên, loại khớp và cặp giới hạn chuyển động. Một cơ cấu bốn thanh chỉ có thể lắc qua lại bắt buộc phải được khai báo giới hạn góc tương ứng; nếu không, bộ điều khiển sẽ ra lệnh tư thế vượt quá khả năng cơ khí mà mô hình bìa cứng đã chỉ ra.
 
-Nếu bạn đặt thêm bộ truyền đai GT2 giữa động cơ và bánh xe, tỉ số của đai sẽ nhân thêm vào tỉ số hộp giảm tốc ở Bài 03. Bỏ quên tỉ số đai sẽ khiến cùng một số xung encoder tương ứng với góc bánh sai lệch, làm tỉ lệ odometry sai giống hệt trường hợp đảo ngược $$i$$. Cơ cấu cam thường xuất hiện ở công tắc hành trình hoặc một số tay kẹp; dù không cần cam để hoàn thành Capstone A, bạn cần hình thành thói quen ghi đầy đủ mọi tỉ số truyền nằm giữa encoder và mặt sàn.
+Nếu bạn đặt thêm bộ truyền đai GT2 giữa động cơ và bánh xe, tỉ số của đai sẽ nhân thêm vào tỉ số hộp giảm tốc ở Bài 03. Bỏ quên tỉ số đai sẽ khiến cùng một số xung encoder tương ứng với góc bánh sai lệch, làm tỷ lệ odometry sai giống hệt trường hợp đảo ngược $$i$$. Cơ cấu cam thường xuất hiện ở công tắc hành trình hoặc một số tay kẹp; dù không cần cam để hoàn thành Capstone A, bạn cần hình thành thói quen ghi đầy đủ mọi tỉ số truyền nằm giữa encoder và mặt sàn.
 
 ## Bốn thanh, đai răng, thanh răng, và cam
 
@@ -133,7 +133,7 @@ Nửa vòng quay tương ứng hành trình khoảng 18,8 mm. Lưu ý phải dù
 1. Cắt bốn thanh bìa với khoảng cách tâm lỗ đúng như ví dụ: 30, 55, 70 và 90 mm. Ghim chúng thành vòng kín, cố định thanh 70 mm xuống mặt bàn rồi xoay maniven 30 mm để quan sát chuyển động lắc của khâu đối diện.
 2. Thay khâu dài nhất thành 110 mm (giữ nguyên ba khâu kia) và thử xoay để cảm nhận vị trí kẹt. Phác họa cả hai cơ cấu vào sổ và ghi rõ trường hợp nào thỏa mãn $$s + l < p + q$$.
 3. Nếu có sẵn phần cứng GT2, đếm số răng pulley dẫn và pulley bị dẫn, tính tỉ số $$i$$ và ghi nhận độ căng khi búng đai (chùng, ngân cao hay trầm vừa). Bạn có thể bỏ bước cắt bìa nếu thực hành trên pulley, nhưng vẫn cần phác họa một cơ cấu thỏa và một cơ cấu không thỏa Grashof kèm kích thước từng khâu.
-4. Nếu không có cả pulley lẫn đinh ghim, hãy tính ví dụ thanh răng đường kính 12 mm và vẽ đúng tỉ lệ cả hai cơ cấu bốn thanh trên giấy, dán nhãn “bản vẽ”.
+4. Nếu không có cả pulley lẫn đinh ghim, hãy tính ví dụ thanh răng đường kính 12 mm và vẽ đúng tỷ lệ cả hai cơ cấu bốn thanh trên giấy, dán nhãn “bản vẽ”.
 5. Viết một câu kết luận về tỉ số truyền tổng từ encoder tới bánh xe của Capstone A (chỉ nhân thêm tỉ số đai nếu robot của bạn thực sự dùng đai).
 
 ### Kết quả mong đợi

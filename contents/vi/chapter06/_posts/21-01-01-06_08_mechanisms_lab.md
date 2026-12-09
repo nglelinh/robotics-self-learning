@@ -95,7 +95,7 @@ Nguồn điện luôn tắt; pin đã ngắt kết nối và đặt xa vị trí
 
 | Hạng mục | Vai trò |
 |------|------|
-| Động cơ giảm tốc hoặc một bản vẽ bánh răng đúng tỉ lệ | Tỉ số |
+| Động cơ giảm tốc hoặc một bản vẽ bánh răng đúng tỷ lệ | Tỉ số |
 | Hai kim: cờ băng dính hoặc mũi tên bìa | Đầu vào và đầu ra |
 | Thước đo góc, hoặc một thước in | Góc đầu ra và độ rơ |
 | Lục giác cho vít cố định trục | Mặt vát |

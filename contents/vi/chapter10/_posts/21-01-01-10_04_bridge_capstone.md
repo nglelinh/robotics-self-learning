@@ -55,7 +55,7 @@ $$
 n = \mathrm{clip}\left(\mathrm{round}\left(v_{\mathrm{wheel}} \cdot \frac{100}{0.5}\right), -100, 100\right)
 $$
 
-Theo đó, 0,5 m/s tương ứng 100 và 0,2 m/s tương ứng 40. Hằng số `0.5` được khai báo rõ ở đầu tệp; nếu phép đo thực tế ở chương 07 cho tốc độ vành bánh khác tại mức 100, hãy cập nhật đồng thời hằng số và ghi chú ở cả hai phía. Tránh lỗi ép kiểu `int` trước khi nhân tỉ lệ (`int(0.2)` bằng `0`), vì khi đó robot sẽ đứng yên dù dữ liệu trên topic hoàn toàn đúng.
+Theo đó, 0,5 m/s tương ứng 100 và 0,2 m/s tương ứng 40. Hằng số `0.5` được khai báo rõ ở đầu tệp; nếu phép đo thực tế ở chương 07 cho tốc độ vành bánh khác tại mức 100, hãy cập nhật đồng thời hằng số và ghi chú ở cả hai phía. Tránh lỗi ép kiểu `int` trước khi nhân tỷ lệ (`int(0.2)` bằng `0`), vì khi đó robot sẽ đứng yên dù dữ liệu trên topic hoàn toàn đúng.
 
 Payload có định dạng ASCII `V,{left},{right}` (bánh trái đứng trước), bọc trong khung cố định gồm byte mở đầu `0xAA`, một byte độ dài payload, chuỗi payload, một byte checksum XOR trên toàn bộ payload và byte kết thúc `0x0A`:
 

@@ -34,7 +34,7 @@ Hãy đối chiếu 4 chỉ số thực đo từ bo mạch của bạn với ng�
 | Hạng mục kiểm tra | Cách đo / Bằng chứng | Ngưỡng đạt chuẩn | Ví dụ thực đo ĐẠT |
 |---|---|---|---|
 | **1. Chu kỳ log nhịp tim (500 ms)** | Hiệu 2 dòng `t_ms` liên tiếp trên Serial | $$[495\text{ ms},\ 505\text{ ms}]$$ | `t_ms = 1000, 1500, 2001` ($$\Delta = 500\text{–}501\text{ ms}$$) |
-| **2. Tỉ lệ lỗi khung Serial** | Quan sát 60 dòng log ở `115200 bps` | **0%** ký tự rác | 60/60 dòng sạch CSV |
+| **2. Tỷ lệ lỗi khung Serial** | Quan sát 60 dòng log ở `115200 bps` | **0%** ký tự rác | 60/60 dòng sạch CSV |
 | **3. Điện áp đường `3V3` chạy tải logic** | Đo DC V tại chân `3V3–GND` | $$[3.20\text{ V},\ 3.40\text{ V}]$$ | $$3.31\text{ V}$$ |
 | **4. Số lần tự reset trong 5 phút** | Theo dõi dòng `BOOT` trên Serial | **0 lần** | 0 lần reset bất thường |
 

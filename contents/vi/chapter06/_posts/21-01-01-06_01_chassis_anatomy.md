@@ -10,7 +10,7 @@ lesson_type: required
 draft: false
 ---
 
-Thời lượng ước tính: **70–90 phút**, bao gồm thời gian đo trực tiếp trên khung xe 2WD thực tế hoặc đo trên bản vẽ đúng tỉ lệ nếu bộ kit chưa về tới xưởng.
+Thời lượng ước tính: **70–90 phút**, bao gồm thời gian đo trực tiếp trên khung xe 2WD thực tế hoặc đo trên bản vẽ đúng tỷ lệ nếu bộ kit chưa về tới xưởng.
 
 Nhìn thoáng qua, khung xe robot vi sai hai bánh trông chỉ như một tấm nhựa phẳng gắn hai động cơ và một bánh đa hướng (caster). Nhưng chỉ cần bạn đặt cục pin nặng lệch về phía sau vài centimet, robot bỗng mất bám đường, bánh chủ động quay tít tại chỗ khi tăng tốc, hoặc chúi mũi xuống sàn mỗi khi phanh gấp! **Giải phẫu khung robot** chính là bài toán cân bằng cơ học giữa vị trí trọng tâm (CoM), khoảng sáng gầm, độ cứng vững và cách bố trí không gian cho điện tử – cảm biến.
 
@@ -47,7 +47,7 @@ Sau bài này, các bạn xác định được hai kích thước hình học m
 
 ## Kiến thức cần có
 
-Các bạn biết đọc thước milimét và không nhầm lẫn giữa milimét với centimét khi ghi chép. Các bạn đã hiểu động cơ giảm tốc một chiều làm quay bánh xe (Chương 05) và xung encoder về sau sẽ đại diện cho góc quay của trục (Chương 04). Chưa cần cài đặt ROS; nếu chưa có khung xe trên bàn, một bản vẽ đúng tỉ lệ vẫn đủ để thực hành, miễn là ghi chú rõ số liệu lấy từ bản vẽ.
+Các bạn biết đọc thước milimét và không nhầm lẫn giữa milimét với centimét khi ghi chép. Các bạn đã hiểu động cơ giảm tốc một chiều làm quay bánh xe (Chương 05) và xung encoder về sau sẽ đại diện cho góc quay của trục (Chương 04). Chưa cần cài đặt ROS; nếu chưa có khung xe trên bàn, một bản vẽ đúng tỷ lệ vẫn đủ để thực hành, miễn là ghi chú rõ số liệu lấy từ bản vẽ.
 
 ## Vì sao bài này quan trọng với Capstone A và ROS
 
@@ -97,7 +97,7 @@ Nếu cùng cặp vận tốc bánh đó nhưng khổ vết bị nhập sai thà
 
 ![Vận tốc thân và vận tốc góc vẽ từ hai vận tốc bánh]({{ site.imgurl }}/generated/diff_drive_kinematics.png)
 
-Hình thứ nhất minh họa cách đặt thước: $$b$$ đo giữa hai tâm mặt lốp và $$r$$ lấy từ bán kính lốp khi đã chịu nén. Hình thứ hai biểu diễn trực quan hai phương trình vận tốc: hai vectơ vận tốc tiến bằng nhau cho $$\omega = 0$$, còn khi hai vectơ khác nhau, robot quay quanh một tâm nằm trên đường kéo dài của trục bánh. Chương 08 sẽ định nghĩa rõ tâm quay tức thời và bán kính quỹ đạo này. Trong bài hôm nay, các bạn chỉ cần ghi đầy đủ $$b$$, $$r$$, $$v$$ và $$\omega$$ kèm đơn vị vào sổ tay, đồng thời nêu rõ số liệu đo từ phần cứng hay bản vẽ.
+Hình thứ nhất minh họa cách đặt thước: $$b$$ đo giữa hai tâm mặt lốp và $$r$$ lấy từ bán kính lốp khi đã chịu nén. Hình thứ hai biểu diễn trực quan hai phương trình vận tốc: hai vector vận tốc tiến bằng nhau cho $$\omega = 0$$, còn khi hai vector khác nhau, robot quay quanh một tâm nằm trên đường kéo dài của trục bánh. Chương 08 sẽ định nghĩa rõ tâm quay tức thời và bán kính quỹ đạo này. Trong bài hôm nay, các bạn chỉ cần ghi đầy đủ $$b$$, $$r$$, $$v$$ và $$\omega$$ kèm đơn vị vào sổ tay, đồng thời nêu rõ số liệu đo từ phần cứng hay bản vẽ.
 
 ## Lab: đo b và r
 
@@ -109,7 +109,7 @@ Hình thứ nhất minh họa cách đặt thước: $$b$$ đo giữa hai tâm m
 
 | Hạng mục | Vai trò |
 |------|------|
-| Khung 2WD, hoặc bản vẽ tỉ lệ của bộ kit đã đặt | Vật được đo |
+| Khung 2WD, hoặc bản vẽ tỷ lệ của bộ kit đã đặt | Vật được đo |
 | Thước hoặc thước kẹp, đơn vị milimét | Khổ vết |
 | Giấy, băng dính, bút | Lăn một vòng để lấy $$r$$ |
 | `lab-notes.md` | Các số Chương 07 và ROS sẽ chép |
@@ -121,7 +121,7 @@ Hình thứ nhất minh họa cách đặt thước: $$b$$ đo giữa hai tâm m
 3. Đánh dấu một điểm trên lốp và điểm tương ứng trên tờ giấy. Lăn bánh đúng một vòng dưới tải trọng xấp xỉ tải thực tế của bánh đó, rồi đo chiều dài quãng đường $$s$$.
 4. Tính $$r = s / (2\pi)$$, làm tròn đến một chữ số thập phân theo milimét. Lặp lại quy trình với bánh còn lại.
 5. Dùng tay ấn nhẹ tại vị trí bánh caster để kiểm tra độ chịu tải. Nếu chưa có pin, phác thảo vị trí đặt pin sao cho trọng tâm nằm gọn trong tam giác đỡ.
-6. Nếu bộ kit chưa về, thực hiện các bước 2–5 trên bản vẽ đúng tỉ lệ và ghi rõ tiêu đề: “bản vẽ, chưa phải phần cứng”.
+6. Nếu bộ kit chưa về, thực hiện các bước 2–5 trên bản vẽ đúng tỷ lệ và ghi rõ tiêu đề: “bản vẽ, chưa phải phần cứng”.
 
 ### Kết quả mong đợi
 

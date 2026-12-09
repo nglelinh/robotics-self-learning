@@ -33,7 +33,7 @@ Hoàn thành bài 10-01: world trống chạy ổn định và `gz topic -l` hi�
 
 ## Vì sao bài này nằm trên lộ trình
 
-Ở chương 09, `xacro` mới chỉ cung cấp bản vẽ hình học và cây TF tĩnh; sang Harmonic, mô hình lần đầu tiên có khối lượng, va chạm vật lý và đồng hồ mô phỏng. Về sau, Nav2 sẽ xuất bản `geometry_msgs/Twist` lên `/cmd_vel`: trong mô phỏng, bộ nhận lệnh là plugin diff-drive của Gazebo, còn trên xe Capstone thật là cầu nối serial ở bài 10-04. Nếu thông số khoảng cách hai bánh hoặc bán kính trong plugin lệch với `xacro`, mọi dữ liệu bag ghi lại sau này đều bị sai tỉ lệ. Ngoài ra, thứ tự khởi chạy các tiến trình là kỹ năng cốt lõi vì việc bật ngược trình tự thường tạo ra hiện tượng giống hệt lỗi vật lý.
+Ở chương 09, `xacro` mới chỉ cung cấp bản vẽ hình học và cây TF tĩnh; sang Harmonic, mô hình lần đầu tiên có khối lượng, va chạm vật lý và đồng hồ mô phỏng. Về sau, Nav2 sẽ xuất bản `geometry_msgs/Twist` lên `/cmd_vel`: trong mô phỏng, bộ nhận lệnh là plugin diff-drive của Gazebo, còn trên xe Capstone thật là cầu nối serial ở bài 10-04. Nếu thông số khoảng cách hai bánh hoặc bán kính trong plugin lệch với `xacro`, mọi dữ liệu bag ghi lại sau này đều bị sai tỷ lệ. Ngoài ra, thứ tự khởi chạy các tiến trình là kỹ năng cốt lõi vì việc bật ngược trình tự thường tạo ra hiện tượng giống hệt lỗi vật lý.
 
 ![Thứ tự từ xacro tới mô hình lăn trong Harmonic]({{ site.imgurl }}/generated/ch10_sim_bringup.png)
 

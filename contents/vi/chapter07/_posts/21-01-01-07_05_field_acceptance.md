@@ -54,7 +54,7 @@ Các bài 07-01 đến 07-04 đã hoàn thiện toàn bộ hệ thống cơ sở
 
 ## Vì sao bài này quan trọng với Capstone A và ROS
 
-Bộ điều khiển PID ở Chương 08 hoạt động dựa trên giả định chiều quay hai bánh đã đúng dấu và bánh tự dừng khi mất lệnh. Nếu bánh phải bị đảo chiều, khâu tỉ lệ sẽ khuếch đại sai số quay theo hướng ngược lại. Tương tự, Chương 09 giả định khung xe luôn dừng an toàn khi node phát lệnh bị tắt (hoặc laptop rơi vào chế độ ngủ). Buổi nghiệm thu này là cổng kiểm tra cuối cùng của phần cứng cơ bản: bốn hướng khớp bảng dấu, dừng an toàn khi mất tín hiệu, pin cố định an toàn và sổ tay lưu đủ ảnh đi dây, đặc tả giao thức, điện áp cùng $$b$$, $$r$$.
+Bộ điều khiển PID ở Chương 08 hoạt động dựa trên giả định chiều quay hai bánh đã đúng dấu và bánh tự dừng khi mất lệnh. Nếu bánh phải bị đảo chiều, khâu tỷ lệ sẽ khuếch đại sai số quay theo hướng ngược lại. Tương tự, Chương 09 giả định khung xe luôn dừng an toàn khi node phát lệnh bị tắt (hoặc laptop rơi vào chế độ ngủ). Buổi nghiệm thu này là cổng kiểm tra cuối cùng của phần cứng cơ bản: bốn hướng khớp bảng dấu, dừng an toàn khi mất tín hiệu, pin cố định an toàn và sổ tay lưu đủ ảnh đi dây, đặc tả giao thức, điện áp cùng $$b$$, $$r$$.
 
 ![Hình học log phải dẫn: $$b$$ giữa hai vết lốp, $$r$$ từ phép lăn]({{ site.imgurl }}/generated/chassis_measures.png)
 

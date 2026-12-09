@@ -49,7 +49,7 @@ Kiểm tra trực giác: bánh trái quay nhanh hơn bánh phải nên robot r�
 
 ## Mục tiêu học
 
-Sau bài này, các bạn vẽ được sơ đồ vectơ vận tốc hai bánh cho ba trạng thái: đi thẳng, quẹo nhẹ và xoay tại chỗ, đồng thời tính được vận tốc góc xoay tại chỗ $$\omega = 2 v_r / b$$. Các bạn giải thích được vai trò của khoảng đuôi (trail) trên bánh caster, lý do caster lắp ngược bị rung lắc và vì sao cơ cấu bốn bánh cố định tiêu tốn dòng điện gần mức dòng kẹt (Chương 05). Cuối cùng, các bạn xác định đúng trung điểm trục làm tâm quay và liên hệ trực tiếp `cmd_vel` (`linear.x` và `angular.z`) với hai động cơ.
+Sau bài này, các bạn vẽ được sơ đồ vector vận tốc hai bánh cho ba trạng thái: đi thẳng, quẹo nhẹ và xoay tại chỗ, đồng thời tính được vận tốc góc xoay tại chỗ $$\omega = 2 v_r / b$$. Các bạn giải thích được vai trò của khoảng đuôi (trail) trên bánh caster, lý do caster lắp ngược bị rung lắc và vì sao cơ cấu bốn bánh cố định tiêu tốn dòng điện gần mức dòng kẹt (Chương 05). Cuối cùng, các bạn xác định đúng trung điểm trục làm tâm quay và liên hệ trực tiếp `cmd_vel` (`linear.x` và `angular.z`) với hai động cơ.
 
 ## Kiến thức cần có
 
@@ -91,7 +91,7 @@ Lưu ý rằng đường kính cao su ghi trên bao bì vẫn không phải là 
 
 ![Mũi tên bằng nhau, mũi tên lệch nhau, và cú xoay đặt tâm quay đúng trung điểm trục]({{ site.imgurl }}/generated/diff_drive_kinematics.png)
 
-Hãy đối chiếu đồng thời cả hai hình: hình đầu tiên giúp đo đúng $$b$$ và $$r$$, còn hình thứ hai minh họa ngôn ngữ vectơ vận tốc cho ba trạng thái tiến, xoay tại chỗ và quẹo. Khi đấu dây động cơ ở Chương 07, hãy dán nhãn dây theo đúng quy ước mũi tên này trước khi mặc định tín hiệu PWM dương luôn làm xe chạy tiến.
+Hãy đối chiếu đồng thời cả hai hình: hình đầu tiên giúp đo đúng $$b$$ và $$r$$, còn hình thứ hai minh họa ngôn ngữ vector vận tốc cho ba trạng thái tiến, xoay tại chỗ và quẹo. Khi đấu dây động cơ ở Chương 07, hãy dán nhãn dây theo đúng quy ước mũi tên này trước khi mặc định tín hiệu PWM dương luôn làm xe chạy tiến.
 
 ## Ví dụ tính tay
 
@@ -125,7 +125,7 @@ Khi xoay robot đã lắp bằng tay, luôn ngắt kết nối pin để tránh 
 
 | Hạng mục | Vai trò |
 |------|------|
-| Khung từ Bài 01, hoặc bản vẽ nhìn từ trên đúng tỉ lệ | Cơ cấu |
+| Khung từ Bài 01, hoặc bản vẽ nhìn từ trên đúng tỷ lệ | Cơ cấu |
 | Băng dính và bút | Tâm quay dự đoán |
 | `lab-notes.md` | Phác mũi tên hoặc ghi chú thử bằng tay |
 

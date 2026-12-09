@@ -24,7 +24,7 @@ Mọi sự cố cháy LED, sập nguồn vi điều khiển hay nóng rực dây
 
 ## Kiến thức cần nhớ: Vật lý Mạch điện Một chiều (DC) trên Robot
 
-1. **Điện áp ($$V$$), Dòng điện ($$I$$) và Điện trở ($$R$$):** Hãy ví điện áp như *áp suất nước*, dòng điện như *lưu lượng nước chảy qua ống*, và điện trở như *độ hẹp của van*. Định luật Ohm $$I = V / R$$ khẳng định dòng điện tăng tỉ lệ thuận với hiệu điện thế và tỉ lệ nghịch với điện trở cản dòng.
+1. **Điện áp ($$V$$), Dòng điện ($$I$$) và Điện trở ($$R$$):** Hãy ví điện áp như *áp suất nước*, dòng điện như *lưu lượng nước chảy qua ống*, và điện trở như *độ hẹp của van*. Định luật Ohm $$I = V / R$$ khẳng định dòng điện tăng tỷ lệ thuận với hiệu điện thế và tỷ lệ nghịch với điện trở cản dòng.
 2. **Công suất Tiêu tán & Giới hạn Nhiệt ($$P = V I = I^2 R$$):** Mọi dòng điện đi qua điện trở đều biến thành nhiệt. Điện trở chân cắm thông thường chỉ chịu được **$$0.25\text{ W}$$** (1/4 W); vượt ngưỡng đó điện trở sẽ đổi màu nâu và cháy đứt!
 3. **Giới hạn Dòng Chân GPIO & Mạch Phân áp:** Chân GPIO của ESP32/Pico chỉ là chân *tín hiệu* (cấp tối đa ~$$12\text{–}20\text{ mA}$$), tuyệt đối không đủ kéo động cơ ($$500\text{–}1{,}500\text{ mA}$$). Đồng thời, hai điện trở mắc nối tiếp tạo thành **mạch phân áp** $$V_{\text{out}} = V_{\text{in}}\frac{R_2}{R_1+R_2}$$ giúp hạ tín hiệu 5 V xuống mức an toàn 3,3 V.
 

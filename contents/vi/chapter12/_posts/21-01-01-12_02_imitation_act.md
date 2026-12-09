@@ -92,7 +92,7 @@ $$
 
 cửa sổ hở vòng lên tới 2 giây nếu không lập kế hoạch lại sớm — hoàn toàn không an toàn cho xe di động chạy trong hành lang. Do đó không thể áp dụng máy móc độ dài chunk của bài báo gốc sang xe Capstone.
 
-Xét thêm tác động của temporal ensemble tại một thời điểm chồng lấp: chunk cũ dự đoán $$v = 0.25$$ m/s tại $$t = 0.20$$ s, còn chunk mới (sau khi thấy vật cản) dự đoán $$v = 0.00$$ m/s. Trung bình cộng vẫn cho ra $$0.125$$ m/s; ngay cả khi dùng trung bình có trọng số nghiêng về chunk mới (tỉ lệ 3/4 mới và 1/4 cũ), kết quả vẫn là $$0.0625$$ m/s — xe vẫn tiến lên. Ensemble chỉ làm mượt lệnh chứ không thay thế được lệnh dừng `0`.
+Xét thêm tác động của temporal ensemble tại một thời điểm chồng lấp: chunk cũ dự đoán $$v = 0.25$$ m/s tại $$t = 0.20$$ s, còn chunk mới (sau khi thấy vật cản) dự đoán $$v = 0.00$$ m/s. Trung bình cộng vẫn cho ra $$0.125$$ m/s; ngay cả khi dùng trung bình có trọng số nghiêng về chunk mới (tỷ lệ 3/4 mới và 1/4 cũ), kết quả vẫn là $$0.0625$$ m/s — xe vẫn tiến lên. Ensemble chỉ làm mượt lệnh chứ không thay thế được lệnh dừng `0`.
 
 ### Giải thích: Tính tay trọng số Tổ hợp Thời gian (Temporal Ensembling) trong ACT
 

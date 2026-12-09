@@ -77,7 +77,7 @@ $$
 
 Tốc độ lý thuyết của USB 2.0 là 480 Mbit/s, nhưng khi trừ phần mào đầu giao thức và chia sẻ bus với hub hay bộ chuyển đổi USB-serial, thông lượng thực tế cho video chỉ vào khoảng 280–300 Mbit/s. Như vậy, chỉ một luồng YUYV 640×480 đã chiếm gần một nửa ngân sách thực tế, không còn đủ chỗ cho luồng thô thứ hai. Hơn nữa, video trên USB dùng chế độ truyền đẳng thời (isochronous): gói đến trễ sẽ bị bỏ qua thay vì truyền lại, gây rách hoặc mất khung hình.
 
-Nếu dùng nén MJPEG với tỉ lệ nén khoảng 10:1 trên cùng độ phân giải và tốc độ khung:
+Nếu dùng nén MJPEG với tỷ lệ nén khoảng 10:1 trên cùng độ phân giải và tốc độ khung:
 
 $$
 147 / 10 \approx 15~\mathrm{Mbit/s}.
@@ -150,7 +150,7 @@ Không cần mua camera để hoàn thành Chương 04 hay bắt đầu Chương
 ## Bài tập
 
 1. Tính tốc độ theo byte/s và Mbit/s của luồng ảnh YUYV 640×480 ở 30 fps.
-2. Nén luồng trên bằng MJPEG tỉ lệ 10:1 (khoảng 15 Mbit/s). Mức này có chạy thoải mái trên bus USB 2.0 thực tế 300 Mbit/s cùng một đường serial 12 Mbit/s không? Ngược lại, có thể chạy đồng thời hai luồng thô 147 Mbit/s trên cùng bus đó không?
+2. Nén luồng trên bằng MJPEG tỷ lệ 10:1 (khoảng 15 Mbit/s). Mức này có chạy thoải mái trên bus USB 2.0 thực tế 300 Mbit/s cùng một đường serial 12 Mbit/s không? Ngược lại, có thể chạy đồng thời hai luồng thô 147 Mbit/s trên cùng bus đó không?
 3. Với chế độ nhỏ hơn là 320×240, định dạng RGB (3 byte/điểm ảnh) ở 15 fps, tính băng thông $$B$$ theo Mbit/s và so sánh với luồng 147 Mbit/s.
 4. Vì sao camera CSI của Raspberry Pi không tiêu tốn băng thông USB (nhưng cũng không dùng được trên ESP32), và vì sao ESP32-CAM vẫn không phù hợp làm bộ điều khiển Chương 07 dù luồng JPEG khá nhỏ?
 5. Viết một câu quyết định hoãn camera đạt yêu cầu checklist Chương 04 (có chứa con số 147 Mbit/s).

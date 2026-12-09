@@ -36,7 +36,7 @@ Xét động cơ NEMA 17 chuẩn (**$$1{,}8^\circ/\text{bước}$$**, tức **20
    $$f_{\text{step}} = 2\text{ vòng/s} \times 3\,200\text{ vi bước/vòng} = 6\,400\text{ Hz} \implies T_{\text{step}} = \frac{1}{6\,400} = 156{,}25\,\mu\text{s}.$$
    Nếu vi điều khiển bận in `Serial.println()` chậm mất $$1\text{ ms}$$, động cơ sẽ lập tức khựng và trượt bước!
 3. **Kiểm chứng độ sụt mô-men gia tăng (Incremental Torque) ở vi bước 1/16:**
-   Mô-men kéo roto nhảy đúng 1 vi bước tỉ lệ với $$\sin\!\left(\frac{90^\circ}{M}\right)$$ (với $$M = 16$$ là hệ số vi bước):
+   Mô-men kéo roto nhảy đúng 1 vi bước tỷ lệ với $$\sin\!\left(\frac{90^\circ}{M}\right)$$ (với $$M = 16$$ là hệ số vi bước):
    $$\frac{\tau_{\text{inc}}}{\tau_{\text{hold}}} = \sin\!\left(\frac{90^\circ}{16}\right) = \sin(5{,}625^\circ) \approx 0{,}098 = 9{,}8\%!$$
    Nghĩa là mỗi vi bước 1/16 chỉ tạo được chưa đầy **10%** mô-men giữ toàn phần — nếu ma sát trục lớn hơn $$9{,}8\%$$ mô-men giữ, roto sẽ đứng im vài vi bước rồi mới nhảy cục bộ!
 

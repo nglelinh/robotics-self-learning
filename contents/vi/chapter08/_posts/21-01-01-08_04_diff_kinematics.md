@@ -33,7 +33,7 @@ Bạn xác định đúng bánh trái và bánh phải theo hướng nhìn từ 
 
 ## Vì sao bài này nằm trên lộ trình
 
-Thông điệp `geometry_msgs/Twist` không gửi trực tiếp lệnh “động cơ trái” hay “động cơ phải”. Nav2, `teleop_twist_keyboard` và các chính sách điều khiển về sau đều xuất vận tốc tịnh tiến và vận tốc góc trong hệ tọa độ thân robot; tầng điều khiển dưới phải giải động học nghịch để tính tốc độ hai bánh. Nếu nhập sai khổ vết bánh, bản đồ Chương 11 sẽ sai tỉ lệ dù thuật toán SLAM hoạt động chuẩn xác; nếu ngược dấu $$\omega$$, robot sẽ quay ra xa mục tiêu khiến bộ lập kế hoạch thất bại. Hãy viết hàm động học nghịch một lần duy nhất, ghi rõ đơn vị và gọi lại thống nhất từ node cầu nối serial.
+Thông điệp `geometry_msgs/Twist` không gửi trực tiếp lệnh “động cơ trái” hay “động cơ phải”. Nav2, `teleop_twist_keyboard` và các chính sách điều khiển về sau đều xuất vận tốc tịnh tiến và vận tốc góc trong hệ tọa độ thân robot; tầng điều khiển dưới phải giải động học nghịch để tính tốc độ hai bánh. Nếu nhập sai khổ vết bánh, bản đồ Chương 11 sẽ sai tỷ lệ dù thuật toán SLAM hoạt động chuẩn xác; nếu ngược dấu $$\omega$$, robot sẽ quay ra xa mục tiêu khiến bộ lập kế hoạch thất bại. Hãy viết hàm động học nghịch một lần duy nhất, ghi rõ đơn vị và gọi lại thống nhất từ node cầu nối serial.
 
 ![Nhìn từ trên: khẩu độ và tốc độ hai bánh]({{ site.imgurl }}/generated/ch08_diff_kinematics.png)
 
@@ -251,7 +251,7 @@ Sai lệch bán kính khoảng 10% trên nền thảm là do trượt lốp, kh�
 | Lệnh đi thẳng lại thành vòng | Thang PWM một bánh mềm hơn, hoặc một lốp nhỏ hơn. Động học không giấu được việc đó; PID thì có thể |
 | Bán kính bằng một nửa dự đoán | Bạn đo chiều ngang tấm, hoặc dùng đường kính làm $$L$$ |
 | Cả hai bánh lùi khi cua trái | Bạn đặt $$v_L = v + \omega L/2$$ |
-| Về sau tỉ lệ bản đồ vô nghĩa | $$L$$ hoặc $$r$$ đang là centimét trong công thức mét |
+| Về sau tỷ lệ bản đồ vô nghĩa | $$L$$ hoặc $$r$$ đang là centimét trong công thức mét |
 
 ## Mua ở Việt Nam
 

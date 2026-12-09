@@ -22,7 +22,7 @@ Bạn chỉ cần đọc hiểu được tài liệu kỹ thuật ở tốc đ�
 
 ---
 
-Hãy tưởng tượng khoảnh khắc đầu tiên chiếc xe robot hai bánh bạn tự tay lắp ráp chạy thẳng đúng một mét, dừng êm ái trước vật cản rồi quay góc $$90^\circ$$ mà không cần bạn chạm vào bàn phím. Đằng sau khoảnh khắc kỳ diệu ấy không phải là phép màu lập trình, mà là sự phối hợp nhịp nhàng giữa **điện tử cơ bản**, **vi điều khiển thời gian thực**, **toán học động học–điều khiển** và **kỷ luật kiểm thử phần cứng**. Bài mở đầu này đặt ra bản đồ tư duy để bạn bước từ bàn học lý thuyết sang bàn lab cơ điện tử một cách chắc chắn nhất.
+Hãy tưởng tượng khoảnh khắc đầu tiên chiếc xe robot hai bánh bạn tự tay lắp ráp chạy thẳng đúng một mét, dừng êm ái trước vật cản rồi quay góc $$90^\circ$$ mà không cần bạn chạm vào bàn phím. Đằng sau kết quả trực quan ấy không phải là phép màu lập trình, mà là sự phối hợp nhịp nhàng giữa **điện tử cơ bản**, **vi điều khiển thời gian thực**, **toán học động học–điều khiển** và **kỷ luật kiểm thử phần cứng**. Bài mở đầu này đặt ra bản đồ tư duy để bạn bước từ bàn học lý thuyết sang bàn lab cơ điện tử một cách chắc chắn nhất.
 
 ## Kiến thức cần nhớ: Kỹ thuật Robot (Robotics) là gì và nghiên cứu những gì?
 

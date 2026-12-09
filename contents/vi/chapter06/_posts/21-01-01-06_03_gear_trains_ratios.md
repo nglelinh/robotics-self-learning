@@ -57,7 +57,7 @@ Các bạn đã biết đo khổ vết và bán kính lăn (Bài 01) và hiểu 
 
 Encoder (Chương 04) thường đếm số vòng quay trên trục động cơ hoặc một trục trung gian trong hộp số, trong khi bánh xe chạm sàn đã được giảm tốc qua tỉ số truyền $$i$$. Bộ điều khiển `diff_drive_controller` chỉ quy đổi chính xác số xung thành mét khi cả tỉ số truyền $$i$$ và bán kính lăn $$r$$ đều đúng.
 
-Nếu nhầm lẫn giữa bánh đầu vào và bánh đầu ra, bạn sẽ đảo ngược giá trị $$i$$. Khi đó, quãng đường odometry bị sai lệch theo hệ số $$i^2$$: chẳng hạn tỉ số thật bằng 3 nhưng lưu nhầm thành $$1/3$$ sẽ làm quãng đường ước lượng bị kéo giãn hoặc co ngắn tới 9 lần. Tương tự như lỗi khổ vết ở Bài 01 khiến xe chạy lệch thành đường cong, lỗi tỉ số truyền sẽ làm toàn bộ tỉ lệ bản đồ bị sai lệch. Hãy ghi $$i$$ ngay cạnh $$b$$ và $$r$$ trong `lab-notes.md`.
+Nếu nhầm lẫn giữa bánh đầu vào và bánh đầu ra, bạn sẽ đảo ngược giá trị $$i$$. Khi đó, quãng đường odometry bị sai lệch theo hệ số $$i^2$$: chẳng hạn tỉ số thật bằng 3 nhưng lưu nhầm thành $$1/3$$ sẽ làm quãng đường ước lượng bị kéo giãn hoặc co ngắn tới 9 lần. Tương tự như lỗi khổ vết ở Bài 01 khiến xe chạy lệch thành đường cong, lỗi tỉ số truyền sẽ làm toàn bộ tỷ lệ bản đồ bị sai lệch. Hãy ghi $$i$$ ngay cạnh $$b$$ và $$r$$ trong `lab-notes.md`.
 
 ## Cặp ăn, worm, hành tinh, và vùng chết
 
@@ -75,7 +75,7 @@ $$
 i_{\text{wheel}} = i_{\text{gearbox}} \cdot i_{\text{belt}}.
 $$
 
-Bỏ sót một trong hai thừa số là lỗi sai tỉ lệ thường gặp nhất.
+Bỏ sót một trong hai thừa số là lỗi sai tỷ lệ thường gặp nhất.
 
 Bộ truyền trục vít – bánh vít (worm) gồm một trục vít ăn khớp với bánh vít. Cơ cấu này đạt tỉ số truyền rất cao (thường hàng chục lần chỉ trong một cấp) và nhiều cặp có tính tự hãm (không thể xoay ngược từ phía bánh vít), giúp tay máy nhỏ giữ nguyên tư thế ngay cả khi mất nguồn động cơ. Nhược điểm là hiệu suất thấp: phần lớn năng lượng điện dự trù ở Chương 05 bị chuyển thành nhiệt do ma sát trượt. Vì vậy, bộ truyền worm thích hợp cho cơ cấu kẹp cần giữ chặt, nhưng không phù hợp cho bánh chủ động của Capstone A — nơi ta cần chuyển tối đa năng lượng pin thành chuyển động. Bạn có thể thử xoay trục đầu ra của một bộ worm bằng tay: thông thường bánh vít sẽ không quay được.
 

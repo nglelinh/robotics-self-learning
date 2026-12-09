@@ -53,7 +53,7 @@ Chương 12 sẽ chuyển sang các chính sách học máy (policy), nhưng pol
 | :--- | :---: | :--- |
 | Sai số vị trí khi dừng tại mục tiêu | $$\le 10\text{ cm}$$ và góc $$\le 10^\circ$$ | Đối chiếu tâm xe thực/mô phỏng với mũi tên `Goal Pose` |
 | Số lần va chạm vật cản tĩnh & động | **0 lần** | Đặt thêm 1 thùng các-tông giữa đường sau khi đã lưu bản đồ |
-| Độ ổn định tỉ lệ thành công | **3/3 lần** liên tiếp đi qua 2 điểm đích | Chạy liên tục không chỉnh sửa tham số giữa các lượt |
+| Độ ổn định tỷ lệ thành công | **3/3 lần** liên tiếp đi qua 2 điểm đích | Chạy liên tục không chỉnh sửa tham số giữa các lượt |
 
 ## Lab
 

@@ -130,7 +130,7 @@ Sổ thực hành phần mô phỏng có mẫu log `/cmd_vel` thể hiện rõ t
 1. Vì sao bài lab cấm chạy AMCL cùng lúc với `slam_toolbox` (`online_async`)?
 2. RViz vẽ ra tuyến đường dẫn nhưng `ros2 topic echo /cmd_vel` toàn số 0. Bạn nên kiểm tra gì tiếp theo?
 3. Với watchdog 300 ms và tần số gửi `/cmd_vel` của Nav2 là mỗi 50 ms, watchdog có ngắt động cơ trong lúc xe đang bám goal không?
-4. Tệp `.yaml` ghi `resolution: 0.05`. Một hành lang dài 2 m tương ứng bao nhiêu ô lưới nếu tỉ lệ bản đồ chính xác?
+4. Tệp `.yaml` ghi `resolution: 0.05`. Một hành lang dài 2 m tương ứng bao nhiêu ô lưới nếu tỷ lệ bản đồ chính xác?
 5. Trong lần đầu hạ bánh chạy tự hành trên sàn, vị trí đứng an toàn là ở đâu?
 
 ### Gợi ý đáp án
@@ -138,7 +138,7 @@ Sổ thực hành phần mô phỏng có mẫu log `/cmd_vel` thể hiện rõ t
 1. Cả hai đều xuất bản cạnh `map → odom`, gây xung đột vì mỗi cạnh TF chỉ được có một nguồn phát.
 2. Kiểm tra tên topic và namespace mà cầu nối hoặc controller đang dùng bằng `ros2 topic info -v`.
 3. Không, miễn là luồng lệnh cập nhật đều đặn mỗi 50 ms — watchdog chỉ kích hoạt khi mất tín hiệu quá 300 ms.
-4. $2 / 0{,}05 = 40$ ô lưới theo chiều dài (nếu tỉ lệ odometry chuẩn).
+4. $2 / 0{,}05 = 40$ ô lưới theo chiều dài (nếu tỷ lệ odometry chuẩn).
 5. Đứng sát công tắc ngắt nguồn pin của xe để kịp thời can thiệp, không ngồi cố định sau laptop.
 
 ## Đọc thêm

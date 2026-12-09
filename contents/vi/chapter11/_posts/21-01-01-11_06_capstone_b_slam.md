@@ -90,7 +90,7 @@ Kiểm tra ảnh hướng trục quét (`rplidar-frame.png`) trong kho mã ngu�
 
 Kiểm tra dữ liệu quét bằng `ros2 topic echo /scan --once`: message hợp lệ phải có `angle_min`, `angle_increment` và mảng `ranges`. Việc xuất hiện một số giá trị `inf` là bình thường (tia vượt quá tầm đo tối đa); ngược lại, nếu toàn bộ mảng là `inf` hoặc toàn `0` thì cần kiểm tra lại cáp, tốc độ baud hoặc xem cửa sổ quét có bị che chắn không.
 
-### Giải thích: Đọc nhanh tệp `map.yaml` và kiểm tra sai số tỉ lệ bản đồ bằng tay
+### Giải thích: Đọc nhanh tệp `map.yaml` và kiểm tra sai số tỷ lệ bản đồ bằng tay
 
 Sau khi lưu bản đồ bằng `map_saver_cli`, bạn nhận được `lab_map.pgm` (kích thước `400 × 300 pixel`) và `lab_map.yaml` với `resolution: 0.05` (mỗi pixel = `5 cm`):
 - Chiều rộng vật lý của vùng bản đồ: $$400 \times 0{,}05 = \mathbf{20{,}0\text{ m}}$$.

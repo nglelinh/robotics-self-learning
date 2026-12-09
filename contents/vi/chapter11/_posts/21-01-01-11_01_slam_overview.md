@@ -57,7 +57,7 @@ $$
 \Delta s = \frac{\Delta s_r + \Delta s_l}{2}, \qquad \Delta \theta = \frac{\Delta s_r - \Delta s_l}{b}.
 $$
 
-Thay số ta thu được $$\Delta s = 0$$ và $$\Delta \theta = -10$$ rad: robot thực tế đã đi thẳng dọc hành lang, nhưng odometry lại báo nó đang đứng yên xoay tại chỗ. Thuật toán ghép quét sẽ kéo bức tường xoay theo góc quay ảo này, khiến hành lang trên bản đồ bị uốn cong. Do đó luôn phải kiểm tra và sửa dấu encoder (hoặc thứ tự trái/phải) trước khi tinh chỉnh tham số SLAM. Ngược lại, lỗi hệ số tỉ lệ (cả hai bánh cùng sai một hệ số nhân) tạo ra biểu hiện khác: hành lang vẫn thẳng nhưng chiều dài trên bản đồ bị kéo giãn hoặc co ngắn so với thực tế.
+Thay số ta thu được $$\Delta s = 0$$ và $$\Delta \theta = -10$$ rad: robot thực tế đã đi thẳng dọc hành lang, nhưng odometry lại báo nó đang đứng yên xoay tại chỗ. Thuật toán ghép quét sẽ kéo bức tường xoay theo góc quay ảo này, khiến hành lang trên bản đồ bị uốn cong. Do đó luôn phải kiểm tra và sửa dấu encoder (hoặc thứ tự trái/phải) trước khi tinh chỉnh tham số SLAM. Ngược lại, lỗi hệ số tỷ lệ (cả hai bánh cùng sai một hệ số nhân) tạo ra biểu hiện khác: hành lang vẫn thẳng nhưng chiều dài trên bản đồ bị kéo giãn hoặc co ngắn so với thực tế.
 
 Message `sensor_msgs/msg/LaserScan` chứa các trường `angle_min`, `angle_max`, `angle_increment`, giới hạn tầm đo, mảng khoảng cách `ranges` và `frame_id` đã khai báo trên cây TF. Một cảm biến lidar 360° với độ phân giải góc 0,5° cung cấp khoảng 720 điểm đo mỗi vòng quét. Trong khi đó, TF-Luna chỉ đo duy nhất một khoảng cách dọc một tia — phù hợp để phát hiện vật cản phía trước, nhưng không thể cấp dữ liệu đầu vào cho `slam_toolbox`.
 

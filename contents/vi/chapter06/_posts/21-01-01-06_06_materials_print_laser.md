@@ -25,7 +25,7 @@ Chi tiết in 3D được đắp từng lớp nhựa nóng chảy chồng lên n
 - **Acrylic (Mica) & Gỗ dán cắt laser:** cắt xong cả bộ khung 2 tầng chỉ trong **5 phút** (so với 8 tiếng in 3D!), độ cứng phẳng cực tốt, nhưng Acrylic giòn khi khoan/va chạm mạnh ở góc vuông sắc (luôn bo góc `fillet`!).
 
 ### 3. Quy luật lập phương của độ cứng uốn ($$I = \frac{b h^3}{12}$$)
-Độ chống võng của một tấm khung phẳng tỉ lệ với mô-men quán tính mặt cắt $$I = \frac{b h^3}{12}$$ (với $$h$$ là chiều dày tấm). Tăng độ dày tấm lên gấp đôi khiến khối lượng tăng **2 lần**, nhưng độ cứng chống uốn tăng vọt lên tới **$$2^3 = 8$$ lần**!
+Độ chống võng của một tấm khung phẳng tỷ lệ với mô-men quán tính mặt cắt $$I = \frac{b h^3}{12}$$ (với $$h$$ là chiều dày tấm). Tăng độ dày tấm lên gấp đôi khiến khối lượng tăng **2 lần**, nhưng độ cứng chống uốn tăng vọt lên tới **$$2^3 = 8$$ lần**!
 
 ### Giải thích: Cầm tay so sánh độ cứng uốn và khối lượng giữa tấm khung in 3D và tấm cắt laser
 

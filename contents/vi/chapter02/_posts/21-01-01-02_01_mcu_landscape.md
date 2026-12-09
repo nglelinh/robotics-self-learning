@@ -74,7 +74,7 @@ Nút BOOTSEL, cổng micro-USB và các nhãn `3V3`, `VSYS`, `VBUS` là những 
 
 ## Mức logic được xác định bằng con số
 
-Với ngõ vào CMOS, mức logic cao được tính theo tỉ lệ với điện áp nguồn của chính vi mạch đó. Một quy tắc ước lượng thường dùng trong học tập (không thay thế thông số $$V_{IH}$$ chính thức trong datasheet) là chỉ coi chân ở mức cao khi điện áp đạt tối thiểu khoảng $$0{,}7$$ lần điện áp nguồn:
+Với ngõ vào CMOS, mức logic cao được tính theo tỷ lệ với điện áp nguồn của chính vi mạch đó. Một quy tắc ước lượng thường dùng trong học tập (không thay thế thông số $$V_{IH}$$ chính thức trong datasheet) là chỉ coi chân ở mức cao khi điện áp đạt tối thiểu khoảng $$0{,}7$$ lần điện áp nguồn:
 
 $$
 0{,}7 \times 3{,}3\,\mathrm{V} \approx 2{,}3\,\mathrm{V}.
