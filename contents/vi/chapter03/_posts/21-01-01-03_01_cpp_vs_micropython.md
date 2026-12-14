@@ -57,7 +57,7 @@ Capstone A sử dụng khung xe hai bánh vi sai: các lệnh điều khiển t�
 
 ## Nội dung
 
-Cả hai ngôn ngữ đều chạy trên cùng vi điều khiển bạn đã chuẩn bị ở chương 02, dùng chung sơ đồ chân GPIO, đường nguồn logic 3,3 V và cổng serial USB. Yêu cầu phần chính của Capstone A không nằm ở sở thích ngôn ngữ mà ở khả năng liên tục kiểm tra xem lệnh gần nhất đã quá hạn hay chưa.
+Cả hai ngôn ngữ đều chạy trên cùng vi điều khiển bạn đã chuẩn bị ở chương 02, dùng chung sơ đồ chân GPIO, đường nguồn logic 3,3 V và cổng serial USB. Yêu cầu chính của Capstone A không nằm ở sở thích ngôn ngữ mà ở khả năng liên tục kiểm tra xem lệnh gần nhất đã quá hạn hay chưa.
 
 MicroPython duy trì môi trường tương tác đọc–thực thi–in (REPL) trực tiếp trên chip: bạn có thể dán một hàm, gọi thử, xem kết quả ngay rồi mới lưu vào `main.py`. Chu kỳ thử nghiệm ngắn này rất tiện khi đang kiểm tra đấu dây cảm biến mới. Đánh đổi nằm ở trình thực thi: bộ thu gom rác (garbage collector) đôi lúc tạm dừng chương trình trong vài mili giây — thỉnh thoảng vài chục mili giây — ngoài lịch bạn chủ động thiết lập. Tần số gửi lệnh teleop thủ công trong môn học nằm quanh 20 đến 50 Hz, tương ứng chu kỳ:
 

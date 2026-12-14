@@ -144,7 +144,7 @@ Mỗi câu hỏi tương ứng với một hướng cụ thể (không viết c�
 
 ## Tài liệu tuyển
 
-Tổng hợp các liên kết phần chính của khóa học để tra cứu dài hạn (chỉ mở sâu các mục khớp với hướng bạn chọn):
+Tổng hợp các liên kết chính của khóa học để tra cứu dài hạn (chỉ mở sâu các mục khớp với hướng bạn chọn):
 
 **Ngăn xếp kỹ thuật đã thực hành**
 
