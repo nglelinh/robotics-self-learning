@@ -12,9 +12,9 @@ draft: false
 
 Thời lượng ước tính: **~70 phút** nếu máy đã cài và nạp sẵn ROS 2 Jazzy, hoặc khoảng 50 phút nếu bạn dừng ở bước kiểm tra giao diện do chưa có lidar thật trên bàn.
 
-Hãy tưởng tượng bạn bị bịt mắt thả vào một căn phòng lạ hoàn toàn mới, trong tay chỉ có cây gậy dò khoảng cách. Muốn biết mình đang đứng ở đâu, bạn cần một tấm bản đồ; nhưng muốn vẽ được tấm bản đồ chính xác, bạn lại phải biết mình đang đứng ở đâu! Nghịch lý "con gà và quả trứng" nổi tiếng đó chính là bài toán **SLAM (Simultaneous Localization and Mapping — Định vị và Xây dựng Bản đồ Đồng thời)**, viên gạch nền của mọi robot tự hành hiện đại.
+Hãy tưởng tượng bạn bị bịt mắt thả vào một căn phòng lạ hoàn toàn mới, trong tay chỉ có cây gậy dò khoảng cách. Muốn biết mình đang đứng ở đâu, bạn cần một tấm bản đồ; nhưng muốn vẽ được tấm bản đồ chính xác, bạn lại phải biết mình đang đứng ở đâu! Nghịch lý "con gà và quả trứng" nổi tiếng đó chính là bài toán **SLAM (Simultaneous Localization and Mapping — Định vị và Xây dựng Bản đồ Đồng thời)**, thành phần cơ bản của mọi robot tự hành hiện đại.
 
-## Kiến thức cần nhớ: Bốn trụ cột của Bài toán SLAM 2D (`slam_toolbox`)
+## Kiến thức cần nhớ: Bốn phần chính của Bài toán SLAM 2D (`slam_toolbox`)
 
 1. **Khớp quét (Scan Matching — Front-end)**:
    So khớp hai lát cắt LiDAR liên tiếp (ICP hoặc Correlative Scan Matching) để ước lượng độ dịch chuyển thực tế của xe, sửa sai số trượt bánh của odometry.

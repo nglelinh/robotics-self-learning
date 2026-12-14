@@ -53,7 +53,7 @@ Các bạn đã nắm hình học khung xe ở Bài 01 và quy cách ốc M3 ở
 
 Capstone A cần lăn bánh được trong tháng này. In 3D toàn bộ khung xe sẽ tốn nhiều thời gian trên máy in (thậm chí bạn chưa có máy), và khung bằng nhựa PLA dễ bị cong vênh nếu để trong ô tô đỗ dưới nắng trước khi kịp hoàn thiện URDF. Phương án hợp lý nhất là mua sẵn khung mica 2WD, chỉ in 3D những chi tiết bộ kit không có như giá gắn cảm biến siêu âm, đai cố định pin (Bài 07) hoặc nắp che mối hàn.
 
-ROS không quan tâm vật liệu khung là loại nhựa nào; nó chỉ phụ thuộc vào vị trí chính xác của hai bánh xe. Nếu giá động cơ bị nứt hoặc biến dạng, vị trí bánh thay đổi và khổ vết $$b$$ đã đo không còn đúng nữa. Chọn đúng vật liệu và hướng in chính là cách giữ giá trị $$b$$ ổn định đúng như tham số trong `diff_drive_controller`.
+ROS không quan tâm vật liệu khung là loại nhựa nào; nó chỉ phụ thuộc vào vị trí chính xác của hai bánh xe. Nếu giá động cơ bị nứt hoặc biến dạng, vị trí bánh thay đổi và khổ vết $$b$$ đã đo không còn đúng nữa. Chọn vật liệu và hướng in chính là cách giữ giá trị $$b$$ ổn định đúng như tham số trong `diff_drive_controller`.
 
 ## Tấm mica, giá in
 

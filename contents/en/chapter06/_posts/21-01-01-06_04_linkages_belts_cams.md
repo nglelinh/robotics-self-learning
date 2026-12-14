@@ -25,7 +25,7 @@ You can form a gear ratio $$i = N_{\text{out}}/N_{\text{in}}$$ (Lesson 03) and y
 
 ## Key ideas: Planar Mechanisms, Mobility Analysis, and Synchronous Transmission
 
-Designing non-wheel mechanisms rests on three foundational pillars of kinematics of machinery:
+Designing non-wheel mechanisms rests on three foundational main parts of kinematics of machinery:
 
 - **Planar Mobility (Grübler–Kutzbach Criterion):** A planar linkage with $$N$$ links (including the fixed ground frame), $$J_1$$ one-DOF joints (revolute pins or prismatic sliders), and $$J_2$$ two-DOF joints (cams/gears) has mobility $$M = 3(N-1) - 2J_1 - J_2$$. A standard four-bar linkage ($$N=4, J_1=4, J_2=0$$) has $$M = 3(3) - 8 = 1$$: a single motor uniquely determines the entire mechanism's pose.
 - **Grashof's Law for Four-Bar Linkages:** Ordering the four link lengths from shortest $$s$$ to longest $$l$$ with intermediates $$p, q$$, at least one link can make a full $$360^\circ$$ rotation if and only if $$s + l \le p + q$$. Violating this turns a crank-rocker into a double-rocker that jams if driven by a continuous-rotation motor.

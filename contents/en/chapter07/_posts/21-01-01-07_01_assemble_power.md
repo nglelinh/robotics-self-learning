@@ -28,7 +28,7 @@ Chapter 04 taught you that a sensor and a microcontroller share one ground. Chap
 
 ## Key ideas: Power-Tree Architecture, Buck Regulation, and Common-Ground Reference
 
-Safe mobile-robot wiring stands on three electrical and mechanical pillars:
+Safe mobile-robot wiring stands on three electrical and mechanical main parts:
 
 - **Power-Tree Topology & Voltage Regulation:** A 2S Li-Ion/LiPo battery swings from 8.4 V (full) down to ~6.4 V (discharged). Motor drivers handle this unregulated battery bus directly, while the microcontroller (3.3 V or 5 V) requires a switching buck regulator (high efficiency $$\eta \approx 85\text{–}92\%$$) or low-dropout linear regulator to stay within strict voltage limits.
 - **Star Grounding & Ground-Bounce Prevention:** High motor currents (1–3 A) returning through a thin wire shared with the MCU create a voltage drop $$\Delta V = I R_{\text{wire}}$$ that lifts the MCU's ground reference and corrupts serial/sensor signals. Routing motor-driver ground and logic ground separately back to a single star point at the battery/switch eliminates ground bounce.

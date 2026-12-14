@@ -14,7 +14,7 @@ Thời lượng: **~150 phút** cho phần mô phỏng, cộng thêm một buổ
 
 Mọi mảnh ghép từ Chương 08 đến Bài 11-01 hội tụ tại đây: lần đầu tiên chiếc xe Capstone của bạn tự chạy quanh một không gian chưa biết (trong Gazebo hoặc phòng lab thật), quét LiDAR liên tục và **tự dựng nên tấm bản đồ 2D hoàn chỉnh** bằng `slam_toolbox`. Đây là bài kiểm chứng khắt khe nhất cho chất lượng odometry, cây TF2 và cách lái thu thập dữ liệu của bạn.
 
-## Kiến thức cần nhớ: Ba trụ cột Thực chiến Dựng bản đồ SLAM (Capstone B)
+## Kiến thức cần nhớ: Ba phần chính Thực chiến Dựng bản đồ SLAM (Capstone B)
 
 1. **Chuỗi Dữ liệu Đầu vào Sạch (`/scan` + `/odom` + `/tf`)**:
    `slam_toolbox` yêu cầu tia `/scan` gắn đúng khung `laser_frame` đã nối vào `base_link`, odometry không bị ngược dấu $$\omega$$ và đồng bộ thời gian chuẩn (`use_sim_time`).
@@ -39,7 +39,7 @@ Capstone A chứng minh xe di chuyển chính xác theo lệnh vận tốc, còn
 
 ## Khái niệm
 
-`slam_toolbox` yêu cầu hai đầu vào cốt lõi: dữ liệu `LaserScan` và odometry liên tục (không nhảy gián đoạn). Nó xuất bản bản đồ `/map` cùng phép biến đổi `map → odom`; robot (hoặc Gazebo) xuất bản `odom → base_link`; còn URDF xuất bản phép biến đổi tĩnh `base_link → khung laser`. Thiếu bất kỳ cạnh nào, toàn bộ tia quét sẽ dồn về gốc tọa độ.
+`slam_toolbox` yêu cầu hai đầu vào phần chính: dữ liệu `LaserScan` và odometry liên tục (không nhảy gián đoạn). Nó xuất bản bản đồ `/map` cùng phép biến đổi `map → odom`; robot (hoặc Gazebo) xuất bản `odom → base_link`; còn URDF xuất bản phép biến đổi tĩnh `base_link → khung laser`. Thiếu bất kỳ cạnh nào, toàn bộ tia quét sẽ dồn về gốc tọa độ.
 
 Cài đặt các gói cho Jazzy theo [tutorial Nav2 với SLAM](https://docs.nav2.org/jazzy/tutorials/general_tutorials/navigation2_with_slam/navigation2_with_slam/):
 

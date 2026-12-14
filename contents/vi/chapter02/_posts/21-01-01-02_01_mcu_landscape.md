@@ -37,7 +37,7 @@ So sánh ngưỡng nhận diện mức `HIGH` ($$V_{IH}$$) và giới hạn an t
 | **Arduino Uno (5 V) → ESP32 (3,3 V)** | $$\approx 4.8\text{–}5.0\text{ V}$$ | $$0.75 \times 3.3 = 2.48\text{ V}$$ | **$$3.6\text{ V}$$** | **NGUY HIỂM!** Vượt trần $$1.4\text{ V}$$ → hỏng chân ESP32! |
 | **ESP32 (3,3 V) ↔ Cảm biến IMU (3,3 V)** | $$\approx 3.3\text{ V}$$ | $$2.31\text{ V}$$ | $$3.6\text{ V}$$ | **An toàn & biên nhiễu rộng $$+1.0\text{ V}$$!** |
 
-### Giải thích: 4 bước chọn đúng bo mạch MCU ngay từ tuần 1
+### Giải thích: 4 bước chọn bo mạch MCU ngay từ tuần 1
 
 1. **Bước 1 — Ưu tiên chuẩn logic 3,3 V cho robot hiện đại:** ESP32 và Pico giao tiếp trực tiếp với gần như toàn bộ cảm biến số hiện đại (I2C/SPI) mà không lo cháy chân.
 2. **Bước 2 — Đếm đủ số chân ngoại vi *trước* khi chốt bo:** Liệt kê ra giấy: 4 chân driver + 2 chân PWM + 4 chân encoder + 2 chân I2C + 2 chân UART = **14 chân GPIO an toàn** (đã trừ các chân strapping và input-only).

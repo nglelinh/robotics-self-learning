@@ -14,7 +14,7 @@ Thời lượng: **~75 phút**.
 
 Ở Chương 08, ta đã tự viết giao thức serial văn bản nối MCU (ESP32) với máy tính chủ — gọn gàng nhưng mỗi lần thêm một cảm biến mới bạn lại phải tự định nghĩa cú pháp chuỗi, tự parse và tự viết node ROS 2 trung gian. **micro-ROS** mang chính mô hình Node–Topic–Service của ROS 2 xuống tận vi điều khiển có vài trăm kilobyte RAM, biến ESP32 thành một "công dân hạng nhất" ngay trên đồ thị ROS 2.
 
-## Kiến thức cần nhớ: Ba trụ cột của micro-ROS trên Vi điều khiển (MCU)
+## Kiến thức cần nhớ: Ba phần chính của micro-ROS trên Vi điều khiển (MCU)
 
 1. **Kiến trúc Client–Agent trên chuẩn XRCE-DDS**:
    Vì DDS đầy đủ quá nặng cho MCU, micro-ROS chạy thư viện nhẹ **XRCE-DDS Client** trên ESP32, nói chuyện qua UART/USB hoặc Wi-Fi UDP với một tiến trình **micro-ROS Agent** trên SBC/laptop — chính Agent làm cầu nối đại diện cho MCU tham gia mạng DDS của ROS 2.

@@ -14,7 +14,7 @@ Hãy dành khoảng 90 phút cho bài học này. Bạn chỉ cần một trình
 
 ## Mục tiêu học
 
-Sau bài học này, bạn sẽ **trình bày** được cấu trúc cốt lõi của khóa học, từ bước nhận diện linh kiện, vượt qua mốc điều khiển từ xa (teleop) ở Chương 07, cho đến việc đọc hiểu các tài liệu về học máy cho robot (robot learning) về sau. Bạn sẽ **tính toán** được nhịp học 4–6 giờ mỗi tuần trong 12–16 tuần và phân bổ các mốc chương lên lịch cá nhân. Bạn cũng sẽ **tạo** sổ lab gồm sáu trường thông tin bắt buộc: ngày, ảnh chụp, sơ đồ dây, đoạn log serial, lỗi gặp phải và cách khắc phục; đồng thời **phân biệt** được ghi chép có bằng chứng với nhận xét cảm tính dựa trên việc có kèm log serial và mô tả lỗi hay không. Cuối cùng, bạn sẽ biết cách **tìm** bản tiếng Việt hoặc tiếng Anh của cùng một bài học theo `chapter` và `order`, và chủ động **hoãn** việc mua LiDAR, dùng Nav2 hay cài đặt ROS 2 đầy đủ cho tới khi xe vi sai biết tự dừng khi mất lệnh điều khiển.
+Sau bài học này, bạn sẽ **trình bày** được cấu trúc phần chính của khóa học, từ bước nhận diện linh kiện, vượt qua mốc điều khiển từ xa (teleop) ở Chương 07, cho đến việc đọc hiểu các tài liệu về học máy cho robot (robot learning) về sau. Bạn sẽ **tính toán** được nhịp học 4–6 giờ mỗi tuần trong 12–16 tuần và phân bổ các mốc chương lên lịch cá nhân. Bạn cũng sẽ **tạo** sổ lab gồm sáu trường thông tin bắt buộc: ngày, ảnh chụp, sơ đồ dây, đoạn log serial, lỗi gặp phải và cách khắc phục; đồng thời **phân biệt** được ghi chép có bằng chứng với nhận xét cảm tính dựa trên việc có kèm log serial và mô tả lỗi hay không. Cuối cùng, bạn sẽ biết cách **tìm** bản tiếng Việt hoặc tiếng Anh của cùng một bài học theo `chapter` và `order`, và chủ động **hoãn** việc mua LiDAR, dùng Nav2 hay cài đặt ROS 2 đầy đủ cho tới khi xe vi sai biết tự dừng khi mất lệnh điều khiển.
 
 ## Cần có trước
 
@@ -26,7 +26,7 @@ Hãy tưởng tượng khoảnh khắc đầu tiên chiếc xe robot hai bánh b
 
 ## Kiến thức cần nhớ: Kỹ thuật Robot (Robotics) là gì và nghiên cứu những gì?
 
-Với sinh viên đại học, robot học là giao điểm thực chiến của ba trụ cột kỹ thuật cốt lõi:
+Với sinh viên đại học, robot học là giao điểm thực chiến của ba phần chính kỹ thuật chính:
 
 1. **Vòng lặp Cảm nhận – Lập kế hoạch – Hành động (Sense–Plan–Act):** Mọi robot tự hành đều lặp đi lặp lại một chu trình kín ở tần số cố định: cảm biến đo thế giới thực (*Sense*) → thuật toán ước lượng trạng thái và tính lệnh điều khiển (*Plan*) → động cơ thực thi lực/mô-men (*Act*).
 2. **Sự ràng buộc của Vật lý và Thời gian thực (Real-Time Constraints):** Khác với phần mềm web có thể chờ 200 ms không sao, một robot tự cân bằng hay xe chạy $$1\text{ m/s}$$ bị trễ 200 ms đã lao thẳng vào tường (đi thêm $$20\text{ cm}$$ mất kiểm soát!).
@@ -60,9 +60,9 @@ Tổng thời gian tính toán là $$2.5 + 0.8 + 0.7 = \mathbf{4.0\text{ ms}} \l
 
 ## Vì sao bài này gắn liền với Capstone
 
-Chương 07 là mốc **Capstone A**: một xe dẫn động vi sai gồm hai bánh chủ động và một bánh đa hướng (caster), được bạn điều khiển thủ công khi bánh xe đang nhấc khỏi mặt bàn. Điều khiển từ xa (teleop) nghĩa là bạn trực tiếp gửi lệnh lái chứ chưa để robot tự tìm đường. Quy tắc an toàn cốt lõi là nếu không có lệnh mới trong hơn 300 ms, chu kỳ xung (duty PWM) phải tự động đưa về 0. ROS 2 Jazzy chỉ xuất hiện sau khi bạn vượt qua bài kiểm tra này. Về bản chất, một topic trong ROS 2 chỉ là một kênh truyền thông điệp có tên nằm phía trên phần cứng mà bạn đã kiểm chứng, chứ bản thân topic không tạo ra mô-men xoắn. Gazebo Harmonic và micro-ROS cũng tuân theo nguyên tắc đó ở tầng mô phỏng và vi điều khiển. Nếu ngay từ bây giờ bạn chưa nắm rõ quy tắc dừng 300 ms, mọi việc cài đặt phần mềm về sau rất dễ trở thành cách né tránh thực hành trên bàn lab.
+Chương 07 là mốc **Capstone A**: một xe dẫn động vi sai gồm hai bánh chủ động và một bánh đa hướng (caster), được bạn điều khiển thủ công khi bánh xe đang nhấc khỏi mặt bàn. Điều khiển từ xa (teleop) nghĩa là bạn trực tiếp gửi lệnh lái chứ chưa để robot tự tìm đường. Quy tắc an toàn chính là nếu không có lệnh mới trong hơn 300 ms, chu kỳ xung (duty PWM) phải tự động đưa về 0. ROS 2 Jazzy chỉ xuất hiện sau khi bạn vượt qua bài kiểm tra này. Về bản chất, một topic trong ROS 2 chỉ là một kênh truyền thông điệp có tên nằm phía trên phần cứng mà bạn đã kiểm chứng, chứ bản thân topic không tạo ra mô-men xoắn. Gazebo Harmonic và micro-ROS cũng tuân theo nguyên tắc đó ở tầng mô phỏng và vi điều khiển. Nếu ngay từ bây giờ bạn chưa nắm rõ quy tắc dừng 300 ms, mọi việc cài đặt phần mềm về sau rất dễ trở thành cách né tránh thực hành trên bàn lab.
 
-## Lộ trình cốt lõi của khóa học
+## Lộ trình phần chính của khóa học
 
 Khóa học được thiết kế theo một tuyến thống nhất, với một số chương mở rộng tùy chọn ở giai đoạn cuối.
 

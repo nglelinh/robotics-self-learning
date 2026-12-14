@@ -34,7 +34,7 @@ with $$b$$ the track you measured (example $$b = 0.15~\mathrm{m}$$, $$r = 31.2~\
 
 ## Key ideas: Serial Framing, Deterministic Parsing, and Fail-Safe Watchdogs
 
-Designing a clean host-to-MCU command protocol draws on three pillars of embedded communications:
+Designing a clean host-to-MCU command protocol draws on three main parts of embedded communications:
 
 - **Packet Framing & Delimiters:** UART delivers an unstructured byte stream, not discrete messages. Adding a clear frame boundary (newline-terminated ASCII lines like `L,R\n` or binary start-byte + length + checksum) lets the parser resynchronize cleanly after a corrupted or truncated packet.
 - **Range Clamping & Sign Conventions:** Never trust incoming bytes blindly. Clamping every parsed command to a known safe envelope (e.g., $$[-100, +100]$$) and locking a single sign convention (positive = forward on *both* wheels, matching REP-103) prevents runaway PWM and inverted turns.

@@ -28,7 +28,7 @@ You can count edges on a GPIO and print them (Chapter 03), and you can tell a Ha
 
 ## Key ideas: Quadrature Phase Decoding, Differential-Drive Kinematics, and Velocity Quantization
 
-Three kinematic and signal-processing pillars underlie encoder odometry:
+Three kinematic and signal-processing main parts underlie encoder odometry:
 
 - **Quadrature Decoding (1×, 2×, 4×):** Two Hall or optical channels `A` and `B` sit $$90^\circ$$ out of phase. When `A` leads `B`, the wheel spins forward (`+1`); when `B` leads `A`, it spins backward (`-1`). Counting every rising and falling edge on both channels (4× decoding) quadruples spatial resolution to $$N_{\text{wheel}} = 4 \times \text{PPR} \times G_{\text{gear}}$$ counts per wheel revolution.
 - **Differential-Drive Odometry Update in $$\mathrm{SE}(2)$$:** Given left/right arc displacements $$\Delta s_L, \Delta s_R$$ over $$\Delta t$$, chassis center travel is $$\Delta s = \frac{\Delta s_R + \Delta s_L}{2}$$ and heading change is $$\Delta \theta = \frac{\Delta s_R - \Delta s_L}{L}$$, updating pose via midpoint integration:

@@ -28,7 +28,7 @@ You can create directories and you can paste text into `notes/lab-notes.md`. Les
 
 ## Key ideas: Cross-Compilation, Flashing Pipelines, and Telemetry Analysis
 
-Three software-engineering pillars separate reliable robotics code from fragile hobby sketches:
+Three software-engineering main parts separate reliable robotics code from fragile hobby sketches:
 
 - **Cross-Compilation & Toolchains:** Your laptop (x86_64 or ARM64) compiles C++ source code using a target compiler (`xtensa-esp32-elf-g++` or `arm-none-eabi-gcc`) into machine binary instructions for a completely different CPU architecture on the microcontroller, then flashes that binary over UART/USB.
 - **Deterministic Project Configuration:** Pinning board definitions, library versions, and compiler flags in a manifest (such as `platformio.ini`) guarantees that rebuilding a project six months later produces identical timing and behavior.

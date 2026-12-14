@@ -14,7 +14,7 @@ Thời lượng: **~120 phút** cho phần mô phỏng, thêm một buổi trên
 
 Tấm bản đồ `lab_map.yaml` bạn vừa lưu giờ trở thành trí nhớ dài hạn cho robot. Trong bài Capstone B phần 2 này, bạn nạp bản đồ vào **Nav2**, cung cấp tư thế khởi đầu cho **AMCL**, rồi chỉ bằng một cú nhấp chuột đặt mũi tên `2D Goal Pose` trên RViz2 — chiếc xe tự tính đường đi, né vật cản phát sinh và tiến gọn vào vị trí đích.
 
-## Kiến thức cần nhớ: Ba trụ cột Triển khai Điều hướng Tự hành Nav2 (Capstone B)
+## Kiến thức cần nhớ: Ba phần chính Triển khai Điều hướng Tự hành Nav2 (Capstone B)
 
 1. **Tải Bản đồ & Khởi tạo AMCL (`map_server` + `amcl`)**:
    Đặt `2D Pose Estimate` gần đúng vị trí xe, sau đó lái nhích nhẹ để đám mây hạt AMCL co cụm chặt quanh đúng vị trí và hướng mũi xe trên bản đồ.

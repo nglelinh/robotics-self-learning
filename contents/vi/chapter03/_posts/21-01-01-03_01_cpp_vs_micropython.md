@@ -20,7 +20,7 @@ Bạn cần đã có bo mạch in ra mốc thời gian mili giây tăng đều v
 
 ---
 
-Một câu hỏi kinh điển khiến nhiều kỹ sư robot trẻ tranh luận sôi nổi: *nên viết firmware robot bằng **C++** (Arduino/ESP-IDF) hay **MicroPython**?* Nếu chỉ nói chung chung "C++ nhanh hơn còn Python dễ viết hơn" thì vẫn quá mơ hồ — dưới góc nhìn điều khiển thời gian thực, sự khác biệt sinh tử nằm ở **tính tất định về thời gian (timing determinism)** và **độ trễ dọn rác bộ nhớ (garbage collection pause)**!
+Một câu hỏi kinh điển khiến nhiều kỹ sư robot trẻ tranh luận sôi nổi: *nên viết firmware robot bằng **C++** (Arduino/ESP-IDF) hay **MicroPython**?* Nếu chỉ nói chung chung "C++ nhanh hơn còn Python dễ viết hơn" thì vẫn quá mơ hồ — dưới cách nhìn điều khiển thời gian thực, sự khác biệt sinh tử nằm ở **tính tất định về thời gian (timing determinism)** và **độ trễ dọn rác bộ nhớ (garbage collection pause)**!
 
 ## Kiến thức cần nhớ: Biên dịch Tĩnh (C++) vs. Thông dịch Quản lý Bộ nhớ Tự động (MicroPython)
 
@@ -40,7 +40,7 @@ Giả sử bạn chạy vòng lặp điều khiển động cơ ở **$$100\text
 
 Kết luận bằng con số: ở **50–100 Hz** cho xe vi sai cơ bản, *cả hai* ngôn ngữ đều chạy mượt (miễn là trong MicroPython bạn gọi `gc.collect()` có kiểm soát và tránh tạo list/string mới trong vòng lặp nhanh!). Nhưng nếu làm drone tự cân bằng chạy **1.000 Hz** ($$T = 1.0\text{ ms}$$), chỉ **C++** mới giữ được độ trễ dưới 1 ms không bị GC phá vỡ!
 
-### Giải thích: 4 tiêu chí chọn đúng ngôn ngữ cho từng tầng robot
+### Giải thích: 4 tiêu chí chọn ngôn ngữ cho từng tầng robot
 
 1. **Bước 1 — Đo chu kỳ thực tế thay vì đoán:** Dùng `micros()` hoặc `ticks_us()` đo trực tiếp thời gian chạy vòng lặp lớn nhất (`max_loop_us`) để biết bạn còn bao nhiêu phần trăm dự phòng.
 2. **Bước 2 — Không cấp phát bộ nhớ động (heap) trong vòng lặp điều khiển nhanh:** Dù viết C++ (tránh lớp `String` gây phân mảnh heap!) hay MicroPython (tránh tạo mảng mới mỗi vòng), hãy dùng mảng tĩnh cấp phát sẵn từ `setup()`.
@@ -57,7 +57,7 @@ Capstone A sử dụng khung xe hai bánh vi sai: các lệnh điều khiển t�
 
 ## Nội dung
 
-Cả hai ngôn ngữ đều chạy trên cùng vi điều khiển bạn đã chuẩn bị ở chương 02, dùng chung sơ đồ chân GPIO, đường nguồn logic 3,3 V và cổng serial USB. Yêu cầu cốt lõi của Capstone A không nằm ở sở thích ngôn ngữ mà ở khả năng liên tục kiểm tra xem lệnh gần nhất đã quá hạn hay chưa.
+Cả hai ngôn ngữ đều chạy trên cùng vi điều khiển bạn đã chuẩn bị ở chương 02, dùng chung sơ đồ chân GPIO, đường nguồn logic 3,3 V và cổng serial USB. Yêu cầu phần chính của Capstone A không nằm ở sở thích ngôn ngữ mà ở khả năng liên tục kiểm tra xem lệnh gần nhất đã quá hạn hay chưa.
 
 MicroPython duy trì môi trường tương tác đọc–thực thi–in (REPL) trực tiếp trên chip: bạn có thể dán một hàm, gọi thử, xem kết quả ngay rồi mới lưu vào `main.py`. Chu kỳ thử nghiệm ngắn này rất tiện khi đang kiểm tra đấu dây cảm biến mới. Đánh đổi nằm ở trình thực thi: bộ thu gom rác (garbage collector) đôi lúc tạm dừng chương trình trong vài mili giây — thỉnh thoảng vài chục mili giây — ngoài lịch bạn chủ động thiết lập. Tần số gửi lệnh teleop thủ công trong môn học nằm quanh 20 đến 50 Hz, tương ứng chu kỳ:
 

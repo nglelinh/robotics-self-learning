@@ -39,7 +39,7 @@ Trên Raspberry Pi Pico, hàm `time.ticks_ms()` đếm từ $$0$$ đến $$2^{30
 
 ### Giải thích: 4 bước làm chủ Raspberry Pi Pico và MicroPython trên robot
 
-1. **Bước 1 — Chọn đúng tệp `.uf2` theo phần cứng (Pico vs. Pico W):** Trên Pico thường, LED trên bo nối vào `GP25`; trên **Pico W**, LED nối qua chip Wi-Fi nên phải gọi `Pin("LED", Pin.OUT)` — nạp nhầm bản `.uf2` sẽ không điều khiển được LED!
+1. **Bước 1 — Chọn tệp `.uf2` theo phần cứng (Pico vs. Pico W):** Trên Pico thường, LED trên bo nối vào `GP25`; trên **Pico W**, LED nối qua chip Wi-Fi nên phải gọi `Pin("LED", Pin.OUT)` — nạp nhầm bản `.uf2` sẽ không điều khiển được LED!
 2. **Bước 2 — Tận dụng REPL để kiểm thử từng linh kiện rời:** Trước khi viết chương trình dài, gõ 3 dòng trực tiếp trong REPL (Thonny) để quét địa chỉ I2C hoặc thử quay từng bánh xe giúp tiết kiệm hàng giờ gỡ lỗi.
 3. **Bước 3 — Luôn cấp nguồn pin ngoài vào chân `VSYS`, không cấp vào `3V3`:** Chân `VSYS` đi qua mạch Buck-Boost nội bộ của Pico tạo ra nguồn 3,3 V sạch và có diode bảo vệ khi cắm đồng thời cáp USB (`VBUS`).
 4. **Bước 4 — Chừa đường thoát an toàn trong `main.py`:** Chèn `time.sleep(1)` ở đầu `main.py` để nếu code lỡ kẹt vòng lặp vô hạn, bạn vẫn kịp bấm `Ctrl+C` trong Thonny giành lại quyền điều khiển REPL!
@@ -52,7 +52,7 @@ Trên Raspberry Pi Pico, hàm `time.ticks_ms()` đếm từ $$0$$ đến $$2^{30
 
 Nếu chọn Pico làm bộ điều khiển chính, tệp UF2 MicroPython và cửa sổ REPL này sẽ là môi trường phát triển cho firmware điều khiển từ xa (teleop) ở chương 07: nhận lệnh hai bánh, xuất PWM tới mạch cầu H TB6612 và chạy vòng lặp giám sát để đưa cả hai duty về 0 sau khoảng 300 ms không có lệnh mới (với quy tắc nhấc bánh khỏi bàn ở lần thử đầu tiên). MicroPython rút ngắn thời gian kiểm thử vì bạn có thể tương tác trực tiếp với vi điều khiển trước khi chạy tệp hoàn chỉnh. Lưu ý rằng các bản Pico không có chữ W không tích hợp Wi-Fi, nên đến bài kết nối không dây ở chương 08, bạn sẽ cần Pico W, Pico 2 W hoặc chuyển sang ESP32.
 
-## Chế độ BOOTSEL và chọn đúng tệp UF2
+## Chế độ BOOTSEL và chọn tệp UF2
 
 Cả RP2040 lẫn RP2350 đều có thể khởi động từ bộ nhớ ROM nạp sẵn (bootloader) thông qua thao tác vật lý: rút hẳn cáp khỏi bo mạch, nhấn giữ nút BOOTSEL, cắm cáp USB vào máy tính trong khi vẫn giữ nút, sau đó thả nút BOOTSEL. Máy tính sẽ nhận diện một ổ đĩa gắn ngoài tương tự USB nhỏ: trên Pico bản gốc và Pico W (chip RP2040), ổ có tên `RPI-RP2`; trên Pico 2 và Pico 2 W (chip RP2350), ổ có tên `RP2350`. Dù tên ổ phân biệt được thế hệ chip RP2040 với RP2350, nó vẫn không phân biệt bản không W với bản có W trong cùng thế hệ, nên bạn luôn phải đối chiếu tên tệp UF2 với đúng nhãn in trên bo mạch.
 
@@ -147,7 +147,7 @@ An toàn: mọi chân GP chỉ chịu tối đa 3,3 V. Không nối pin, động
 
 ## Bài tập
 
-1. Nêu bốn thao tác để vào chế độ BOOTSEL và tên ổ đĩa bootloader xuất hiện trên Pico (RP2040) cũng như Pico 2 (RP2350). Vì sao chỉ dựa vào tên ổ đĩa vẫn chưa đủ để chọn đúng tệp UF2 cho mọi phiên bản?
+1. Nêu bốn thao tác để vào chế độ BOOTSEL và tên ổ đĩa bootloader xuất hiện trên Pico (RP2040) cũng như Pico 2 (RP2350). Vì sao chỉ dựa vào tên ổ đĩa vẫn chưa đủ để chọn tệp UF2 cho mọi phiên bản?
 2. Đoạn mã dùng `Pin(25)` trên Pico W nhưng đèn tích hợp không sáng. Hãy viết lại dòng khởi tạo đúng và cho biết GPIO 25 trên Pico W thực chất là chân gì.
 3. Bạn lỡ chép tệp `RPI_PICO-....uf2` lên Pico 2, ổ đĩa biến mất nhưng không thấy cổng REPL. Cần thay bằng tệp nào và tệp cũ thuộc dòng chip nào?
 4. Thonny báo không tìm thấy mô-đun `machine`. Nguyên nhân cấu hình nằm ở đâu?

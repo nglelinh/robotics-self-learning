@@ -14,7 +14,7 @@ Thời lượng: **60–80 phút**. Đây là bài thực hành nhận diện li
 
 ## Mục tiêu học
 
-Sau bài này, bạn nhận diện được đúng loại cảm biến dựa trên hình dáng vật lý và nhãn chân trước khi cấp điện, xác định được điện áp nuôi và chuẩn giao tiếp (trig/echo, I2C, analog hay USB), đồng thời tuyệt đối không đưa tín hiệu Echo 5 V trực tiếp vào chân ESP32. Bạn lập được một phiếu nhận diện dùng lại cho Capstone A để chọn đúng cảm biến đo khoảng cách và encoder bánh xe, cũng như phân biệt rõ linh kiện cần chuẩn bị trước Chương 07 với các thiết bị thị giác để dành cho Chương 11.
+Sau bài này, bạn nhận diện được đúng loại cảm biến dựa trên hình dáng vật lý và nhãn chân trước khi cấp điện, xác định được điện áp nuôi và chuẩn giao tiếp (trig/echo, I2C, analog hay USB), đồng thời tuyệt đối không đưa tín hiệu Echo 5 V trực tiếp vào chân ESP32. Bạn lập được một phiếu nhận diện dùng lại cho Capstone A để chọn cảm biến đo khoảng cách và encoder bánh xe, cũng như phân biệt rõ linh kiện cần chuẩn bị trước Chương 07 với các thiết bị thị giác để dành cho Chương 11.
 
 ## Kiến thức cần có
 
@@ -24,7 +24,7 @@ Bạn đã hoàn thành bài 04-01 (I2C, SPI, UART), nắm thói quen đọc sơ
 
 Trên bàn linh kiện robot, năm loại cảm biến phổ biến nhất — **siêu âm HC-SR04**, **laser ToF (VL53L0X)**, **IMU (MPU6050)**, **cảm biến hồng ngoại dò line (IR)** và **encoder bánh xe** — đều có kích thước chỉ bằng đồng xu, nhưng nguyên lý vật lý, điện áp làm việc và điểm mù của chúng lại khác nhau một trời một vực! Nhận diện đúng từng module bằng mắt thường và hiểu rõ giới hạn vật lý của nó giúp bạn chọn đúng "đôi mắt" cho từng nhiệm vụ.
 
-## Kiến thức cần nhớ: Năm Giác quan Cốt lõi của Robot Di động
+## Kiến thức cần nhớ: Năm Giác quan Phần chính của Robot Di động
 
 1. **Đo Khoảng cách (Siêu âm HC-SR04 vs. Laser ToF VL53L0X):** HC-SR04 phát sóng âm 40 kHz hình nón rộng (~$$15^\circ$$), hoạt động tốt với kính trong suốt nhưng dễ bị hấp thụ bởi rèm vải mềm và dùng logic **5 V**; VL53L0X đo thời gian bay của tia laser hồng ngoại chùm hẹp ($$t \sim$$ nano-giây), dùng **3,3 V I2C** và cực chính xác ở cự ly gần (< 1,2 m) nhưng kém hơn dưới ánh nắng gắt.
 2. **Đo Chuyển động Nội tại (IMU 6 bậc tự do & Encoder):** IMU đo gia tốc tuyến tính ($$a_x, a_y, a_z$$) và vận tốc góc ($$\omega_x, \omega_y, \omega_z$$) trực tiếp trên thân xe; Encoder đếm số vòng quay từng bánh xe để tính quãng đường (odometry) nhưng bị sai khi bánh xe trượt trên sàn trơn!

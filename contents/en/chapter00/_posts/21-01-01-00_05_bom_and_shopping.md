@@ -28,7 +28,7 @@ You only need the habit of writing things down. Lesson 00-02 (which track you ar
 
 ## Key ideas: Systems Integration, Electrical Compatibility, and BOM Verification
 
-Building a robot from off-the-shelf modules is an exercise in **interface matching** across three pillars:
+Building a robot from off-the-shelf modules is an exercise in **interface matching** across three main parts:
 
 - **Electrical Rail & Current Matching:** Every load has a supply voltage window $$[V_{\min}, V_{\max}]$$ and peak current $$I_{\text{peak}}$$. Your battery and buck converters must supply $$\sum I_{\text{peak}}$$ with headroom while staying inside every IC's absolute maximum rating.
 - **Logic-Level Compatibility:** Modern MCUs (ESP32, RP2040) operate at $$3.3\text{ V}$$ logic and are *not* 5 V tolerant on GPIO inputs. Mixing a 5 V ultrasonic sensor (HC-SR04 `ECHO` pin) with a 3.3 V MCU requires a resistive voltage divider or logic level shifter.

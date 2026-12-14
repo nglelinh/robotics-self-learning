@@ -26,7 +26,7 @@ You can use a multimeter for continuity and DC voltage (Chapter 01), you know wh
 
 ## Key ideas: Synchronous vs. Asynchronous Buses, Open-Drain Pull-Ups, and Bus Bandwidth
 
-Three digital-communications pillars govern sensor integration in robotics:
+Three digital-communications main parts govern sensor integration in robotics:
 
 - **I2C (2-Wire, Addressed, Open-Drain):** Uses `SDA` + `SCL` with pull-up resistors (typically $$2.2\text{–}4.7\text{ k}\Omega$$). Multiple sensors share two pins via 7-bit addresses (`0x68` for MPU6050, `0x29` for VL53L0X), running at `100 kHz` (standard) or `400 kHz` (fast mode). Sensitive to long cable capacitance and address collisions.
 - **SPI (4-Wire, Push-Pull, High-Speed):** Uses `MOSI`, `MISO`, `SCLK`, plus one dedicated `CS` (chip select) per device. Because outputs are actively driven push-pull, SPI runs cleanly at `1–20 MHz` — ideal for high-rate IMUs, SD logging, and displays.

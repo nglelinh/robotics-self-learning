@@ -27,7 +27,7 @@ Bắt vít chí lên trục tròn trơn rất dễ trượt xoay khi gặp mô-m
 
 ### Giải thích: Cầm tay kiểm tra chiều dài ăn ren M3 và mô-men uốn trên trục bánh xe
 
-**Phần A — Chọn đúng chiều dài ốc `M3` (bước ren $$p = 0{,}5\text{ mm/vòng}$$):**
+**Phần A — Chọn chiều dài ốc `M3` (bước ren $$p = 0{,}5\text{ mm/vòng}$$):**
 - Quy tắc bền cơ khí: chiều dài ăn ren tối thiểu trong nhôm/nhựa cứng nên đạt **$$1{,}5\text{–}2{,}0 \times d$$**, tức với ốc M3 cần tối thiểu $$4{,}5\text{–}6{,}0\text{ mm}$$ (tương đương $$6{,}0 / 0{,}5 = 12$$ vòng ren ăn khớp!).
 - Nếu bạn bắt một tấm khung dày $$4\text{ mm}$$ kèm long-đen $$0{,}5\text{ mm}$$ vào trụ đồng có lỗ ren sâu $$6\text{ mm}$$, chiều dài ốc lý tưởng là $$4 + 0{,}5 + 5{,}5 = 10\text{ mm}$$ (`M3 × 10`). Dùng ốc `M3 × 6` chỉ ăn được $$1{,}5\text{ mm}$$ (3 vòng ren) sẽ tuôn ren ngay khi siết!
 

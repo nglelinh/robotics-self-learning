@@ -14,7 +14,7 @@ Thời lượng: **~70 phút** (khoảng 25 phút đọc tài liệu và kho mã
 
 Suốt 11 chương vừa qua, ta lập trình robot theo lối cổ điển: tự viết phương trình động học, tự thiết kế bản đồ và tự chỉnh hàng chục tham số PID/Nav2. Cách tiếp cận đó cực kỳ chính xác với xe chạy trong hành lang, nhưng lại bó tay trước những thao tác tưởng chừng đơn giản với trẻ lên 5: *gấp một chiếc áo sơ mi, nhặt một sợi dây cáp mềm hay múc một thìa cà phê*. Chương 12 mở ra làn sóng **Robot Học (Robot Learning)** với hệ sinh thái mã nguồn mở **LeRobot (Hugging Face)** — nơi robot học kỹ năng trực tiếp từ dữ liệu trình diễn của con người.
 
-## Kiến thức cần nhớ: Ba trụ cột của Hệ sinh thái LeRobot
+## Kiến thức cần nhớ: Ba phần chính của Hệ sinh thái LeRobot
 
 1. **Chuẩn Dữ liệu Tập trình diễn (`LeRobotDataset`)**:
    Lưu trữ đồng bộ từng khung hình camera (video nén MP4/AV1), trạng thái góc khớp `observation.state` và hành động mục tiêu `action` theo đúng khung thời gian (ví dụ 30 Hz) dưới dạng Parquet + Video chuẩn hóa, dễ chia sẻ trên Hugging Face Hub.
@@ -45,7 +45,7 @@ Capstone A vận hành nhờ firmware nhận $$(v, \omega)$$, còn ROS 2 Jazzy �
 
 **Robot** trong LeRobot bao gồm phần cứng kèm tệp cấu hình (động cơ, camera và các khóa dữ liệu tương ứng). Trên tài liệu chính thức, SO-101 là mẫu cánh tay chi phí thấp chủ lực (kế nhiệm SO-100), Koch v1.1 là cánh tay cộng đồng được hỗ trợ, còn LeKiwi là đế di động có gắn thêm cánh tay — đó là các hình thái phần cứng (*embodiment*) của dự án. Trong khi đó, xe Capstone chỉ có hai bánh dẫn động, không có tay kẹp, nhận lệnh $$(v, \omega)$$ và có watchdog 300 ms. Vector góc khớp của SO-101 không tương thích `/cmd_vel`, và ngay cả LeKiwi cũng chứa thêm chiều hành động của cánh tay nên không thể dùng chung khóa trực tiếp với Capstone.
 
-Nguyên tắc cốt lõi là sự đồng nhất giữa lúc ghi và lúc phát: lúc ghi, người lái điều khiển và logger lưu lại; lúc phát, policy xuất lệnh và firmware thực thi — cả hai phải dùng chính xác cùng tên khóa và cùng đơn vị. Chỉ cần camera gắn thấp hơn 15 cm hoặc đảo dấu góc yaw, cột dữ liệu vẫn mang tên `w` nhưng chuyển động thực tế đã đổi ngược. Ngoài ra, `fps: 10` đồng nghĩa khoảng cách giữa các lệnh là 0,1 s; nếu camera chạy 30 Hz mà không đồng bộ dấu thời gian, ảnh sẽ bị ghép lệch với lệnh. Đặc biệt, phải giữ nguyên watchdog 300 ms trong lúc ghi dữ liệu để phản ánh đúng đặc tính an toàn của robot thật (nếu đường truyền bị gián đoạn khiến log xuất hiện các đoạn $$(0, 0)$$, hãy đánh dấu lọc frame chứ không tắt watchdog).
+Nguyên tắc chính là sự đồng nhất giữa lúc ghi và lúc phát: lúc ghi, người lái điều khiển và logger lưu lại; lúc phát, policy xuất lệnh và firmware thực thi — cả hai phải dùng chính xác cùng tên khóa và cùng đơn vị. Chỉ cần camera gắn thấp hơn 15 cm hoặc đảo dấu góc yaw, cột dữ liệu vẫn mang tên `w` nhưng chuyển động thực tế đã đổi ngược. Ngoài ra, `fps: 10` đồng nghĩa khoảng cách giữa các lệnh là 0,1 s; nếu camera chạy 30 Hz mà không đồng bộ dấu thời gian, ảnh sẽ bị ghép lệch với lệnh. Đặc biệt, phải giữ nguyên watchdog 300 ms trong lúc ghi dữ liệu để phản ánh đúng đặc tính an toàn của robot thật (nếu đường truyền bị gián đoạn khiến log xuất hiện các đoạn $$(0, 0)$$, hãy đánh dấu lọc frame chứ không tắt watchdog).
 
 ## Hình
 

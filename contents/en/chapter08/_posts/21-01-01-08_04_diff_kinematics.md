@@ -25,7 +25,7 @@ You can identify which wheel is left when you sit on the robot looking forward. 
 
 ## Key ideas: Nonholonomic Constraints, Jacobian Mapping, and Dead-Reckoning Odometry
 
-Differential-drive kinematics bridges planar geometry and state estimation across three pillars:
+Differential-drive kinematics bridges planar geometry and state estimation across three main parts:
 
 - **Nonholonomic Rolling Constraint:** A rolling tire cannot slide sideways ($$\dot{y}_{\text{body}} = 0$$). In world coordinates $$(x, y, \theta)$$, this imposes the Pfaffian constraint $$-\dot{x}\sin\theta + \dot{y}\cos\theta = 0$$—meaning the robot can reach any $$(x, y, \theta)$$ pose (via parallel-parking maneuvers) but cannot instantaneously move sideways.
 - **Forward & Inverse Velocity Jacobian:** The invertible $$2\times 2$$ matrix $$J = \begin{bmatrix} 1/2 & 1/2 \\ 1/L & -1/L \end{bmatrix}$$ maps wheel linear speeds $$(v_R, v_L)$$ to body twist $$(v, \omega)$$, and its inverse $$J^{-1} = \begin{bmatrix} 1 & L/2 \\ 1 & -L/2 \end{bmatrix}$$ converts `cmd_vel` into wheel setpoints.

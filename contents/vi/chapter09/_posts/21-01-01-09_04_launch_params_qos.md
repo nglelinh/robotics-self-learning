@@ -14,7 +14,7 @@ Thời lượng: **~90 phút**.
 
 Một robot tự hành thực thụ thường có từ 8 đến 20 node chạy song song. Bạn không thể mở 15 cửa sổ terminal để gõ tay từng lệnh `ros2 run` kèm chục tham số mỗi lần khởi động! **Launch files** (viết bằng Python/YAML), hệ thống **Parameters** động và chính sách chất lượng dịch vụ **QoS (Quality of Service)** chính là bộ ba công cụ biến các node rời rạc thành một hệ thống robot vận hành tin cậy chỉ bằng một lệnh duy nhất.
 
-## Kiến thức cần nhớ: Ba trụ cột Vận hành Hệ thống ROS 2
+## Kiến thức cần nhớ: Ba phần chính Vận hành Hệ thống ROS 2
 
 1. **Launch System (Khởi chạy đồng bộ & Remapping)**:
    Khởi chạy nhiều node, nạp tệp cấu hình YAML chung và đổi tên topic (*remapping*) mà không phải sửa lại mã nguồn C++/Python.

@@ -25,7 +25,7 @@ You can run a short Python script and you know that an image is an array. You ha
 
 ## Key ideas: Pinhole Camera Geometry, Lens Calibration, and Visual Servoing
 
-Robotic computer vision connects projective geometry to real-time control across three pillars:
+Robotic computer vision connects projective geometry to real-time control across three main parts:
 
 - **Pinhole Projection & Intrinsic Matrix $$K$$:** A 3D point $$P_c = (X, Y, Z)^\top$$ in the camera frame projects to pixel coordinates $$(u, v)$$ via $$s\,[u, v, 1]^\top = K P_c$$, where $$K = \begin{bmatrix} f_x & 0 & c_x \\ 0 & f_y & c_y \\ 0 & 0 & 1 \end{bmatrix}$$ encodes focal lengths (in pixels) and principal point $$(c_x, c_y)$$.
 - **Radial/Tangential Distortion & Calibration:** Wide-angle robot cameras bend straight edges into barrel curves. Calibrating with a checkerboard estimates $$K$$ and distortion coefficients $$(k_1, k_2, p_1, p_2)$$ so `image_proc` can undistort pixels before geometry estimation.

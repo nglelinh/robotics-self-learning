@@ -14,7 +14,7 @@ Thời lượng: **~75 phút**.
 
 Nếu bạn viết toàn bộ mã đọc LiDAR, chạy SLAM, tính đường đi và điều khiển động cơ vào một tệp `main.py` khổng lồ, chỉ cần camera bị treo một nhịp là cả động cơ cũng đứng hình theo. **ROS 2** giải quyết triệt để vấn đề đó bằng kiến trúc đồ thị tính toán phân tán: chia robot thành hàng chục tiến trình nhỏ độc lập gọi là **Node**, nói chuyện với nhau qua các kênh dữ liệu có kiểu định nghĩa chặt chẽ gọi là **Topic**.
 
-## Kiến thức cần nhớ: Ba trụ cột của Node và Topic trong ROS 2
+## Kiến thức cần nhớ: Ba phần chính của Node và Topic trong ROS 2
 
 1. **Tách rời hoàn toàn (Decoupling) bằng Publish / Subscribe**:
    Node phát (`Publisher`) chỉ gửi thông điệp lên tên topic (ví dụ `/scan`) mà không cần biết có bao nhiêu node đang nghe; node nhận (`Subscriber`) đăng ký topic đó mà không phụ thuộc ngôn ngữ lập trình của bên phát (C++ nói chuyện tự nhiên với Python).

@@ -28,7 +28,7 @@ Lessons 05-01 through 05-06 are the source of every row. You need `lab-notes.md`
 
 ## Key ideas: Electromechanical Verification, Power Budgets, and Gate Discipline
 
-A checklist is not bureaucracy; it compresses three pillars of robotics engineering into a single auditable table:
+A checklist is not bureaucracy; it compresses three main parts of robotics engineering into a single auditable table:
 
 - **Electromechanical Actuation (DC Motors & H-Bridges):** A brushed DC motor converts electrical power $$P_e = V I$$ into mechanical power $$P_m = \tau \omega$$ minus copper losses $$I^2 R_a$$. At stall ($$\omega = 0$$), back-EMF vanishes and current spikes to $$I_{\text{stall}} = V / R_a$$, which dictates your H-bridge peak-current rating and thermal margin.
 - **Power Distribution & Decoupling:** Inductive loads inject voltage spikes and current dips onto the supply rail whenever PWM switches. Separating logic rails (3.3 V / 5 V) from motor rails with a common star ground and bulk capacitance prevents brownout resets on the microcontroller.

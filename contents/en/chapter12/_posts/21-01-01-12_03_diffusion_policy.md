@@ -25,7 +25,7 @@ Lessons 12-01 and 12-02 are done. You can say what a dataset key is, and you can
 
 ## Key ideas: Multimodal Action Distributions, Score Matching, and Iterative Denoising (DDPM/DDIM)
 
-Diffusion Policy brings generative modeling directly into visuomotor control through three pillars:
+Diffusion Policy brings generative modeling directly into visuomotor control through three main parts:
 
 - **Multimodality & Failure of L2 Regression:** Minimizing mean-squared error $$\mathbb{E}[\lVert \hat{a} - a \rVert^2]$$ always outputs the conditional *mean* $$\mathbb{E}[a \mid o]$$. When $$p(a \mid o)$$ has two peaks (e.g., $$a = -1$$ and $$a = +1$$), the mean is $$0$$—a catastrophic collision! Generative policies sample from the full distribution instead of averaging modes.
 - **Forward Noising & Learned Noise Predictor $$\epsilon_\theta$$:** During training, Gaussian noise $$\epsilon \sim \mathcal{N}(0, I)$$ is added to an expert action chunk $$a^0$$ at noise level $$k$$: $$a^k = \sqrt{\bar\alpha_k} a^0 + \sqrt{1 - \bar\alpha_k}\,\epsilon$$. The network learns to predict $$\epsilon$$ conditioned on image observations $$o_t$$.

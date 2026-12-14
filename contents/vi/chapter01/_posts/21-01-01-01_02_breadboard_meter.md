@@ -16,7 +16,7 @@ Sau bài học này, bạn sẽ nhận diện chính xác cấu trúc dải năm
 
 ## Cần có gì trước
 
-Bạn đã nắm được khái niệm vôn, ampe và lý do đèn LED báo trạng thái phải có điện trở nối tiếp. Bài này không lặp lại định luật Ohm mà tập trung vào kỹ năng thao tác trên bàn lab: hiểu rõ sơ đồ nối lỗ của breadboard và chọn đúng thang đo trên đồng hồ để không vô tình gây ngắn mạch. Bạn chỉ cần một đồng hồ vạn năng số và một breadboard không hàn.
+Bạn đã nắm được khái niệm vôn, ampe và lý do đèn LED báo trạng thái phải có điện trở nối tiếp. Bài này không lặp lại định luật Ohm mà tập trung vào kỹ năng thao tác trên bàn lab: hiểu rõ sơ đồ nối lỗ của breadboard và chọn thang đo trên đồng hồ để không vô tình gây ngắn mạch. Bạn chỉ cần một đồng hồ vạn năng số và một breadboard không hàn.
 
 ---
 

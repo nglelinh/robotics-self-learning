@@ -85,7 +85,7 @@ Hãy hình dung cấu tạo mạch theo chức năng từng khối: cổng USB t
 
 ![Raspberry Pi Pico, board MicroPython bắt đầu bằng USB]({{ site.imgurl }}/wikimedia/Raspberry_Pi_Pico.jpg)
 
-Hai bức ảnh trên đại diện cho hai lựa chọn vi điều khiển chính của khóa học. Mạch ESP32 thuận tiện nếu bạn định triển khai teleop qua Wi-Fi về sau, còn mạch dòng Pico (bao gồm Pico 2) phù hợp để bắt đầu ngay với MicroPython qua kết nối USB. Hãy chọn đúng theo mục tiêu đã viết trong lộ trình thay vì chạy theo sản phẩm đang giảm giá.
+Hai bức ảnh trên đại diện cho hai lựa chọn vi điều khiển chính của khóa học. Mạch ESP32 thuận tiện nếu bạn định triển khai teleop qua Wi-Fi về sau, còn mạch dòng Pico (bao gồm Pico 2) phù hợp để bắt đầu ngay với MicroPython qua kết nối USB. Hãy chọn theo mục tiêu đã viết trong lộ trình thay vì chạy theo sản phẩm đang giảm giá.
 
 ## Nhánh ESP32: tổng quan công cụ
 

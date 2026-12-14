@@ -14,7 +14,7 @@ Thời lượng ước tính: **~75 phút** khi camera USB nhận diện tại `
 
 LiDAR 2D đo khoảng cách tường cực chuẩn nhưng lại hoàn toàn "mù màu" và "mù ngữ nghĩa": nó không phân biệt được đâu là một chiếc hộp các-tông cần nhặt, đâu là biển báo dừng, hay đâu là đôi chân của một người đang bước tới. Đưa **Camera (RGB / RGB-D)** vào đường ống ROS 2 bổ sung đôi mắt ngữ nghĩa cho robot — nhưng cũng đòi hỏi hiểu rõ hình học phép chiếu camera và ngân sách xử lý thời gian thực trên SBC.
 
-## Kiến thức cần nhớ: Ba trụ cột của Đường ống Thị giác Robot (ROS 2 Vision)
+## Kiến thức cần nhớ: Ba phần chính của Đường ống Thị giác Robot (ROS 2 Vision)
 
 1. **Mô hình Camera Lỗ kim (Pinhole Camera) & Hiệu chuẩn Nội tại (Intrinsic Matrix $$K$$)**:
    Biến đổi điểm 3D $$(X, Y, Z)$$ trong hệ camera thành tọa độ pixel $$(u, v)$$ qua tiêu cự $$(f_x, f_y)$$, tâm ảnh $$(c_x, c_y)$$ và hệ số méo ống kính (distortion) — phát kèm trên topic `/camera/camera_info`.

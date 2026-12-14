@@ -22,7 +22,7 @@ Bạn cần nắm định luật Ohm (bài 01), thói quen đo an toàn bằng �
 
 ---
 
-Khi mới học điện tử, thói quen phổ biến nhất là gõ Google tìm một sơ đồ nối dây vẽ sẵn trên blog rồi cắm theo y hệt — cho đến ngày bo mạch mua về có nhãn chân hơi khác, hoặc một cảm biến bốc khói mà không biết tại sao! **Datasheet** (tài liệu kỹ thuật chính hãng) là bản "hiến pháp" duy nhất đáng tin cậy 100% cho mọi con chip: bạn không cần đọc hết 800 trang, mà chỉ cần biết đúng **6 trang cốt lõi** chứa điện áp trần, sơ đồ chân và bảng sự thật.
+Khi mới học điện tử, thói quen phổ biến nhất là gõ Google tìm một sơ đồ nối dây vẽ sẵn trên blog rồi cắm theo y hệt — cho đến ngày bo mạch mua về có nhãn chân hơi khác, hoặc một cảm biến bốc khói mà không biết tại sao! **Datasheet** (tài liệu kỹ thuật chính hãng) là bản "hiến pháp" duy nhất đáng tin cậy 100% cho mọi con chip: bạn không cần đọc hết 800 trang, mà chỉ cần biết đúng **6 trang chính** chứa điện áp trần, sơ đồ chân và bảng sự thật.
 
 ## Kiến thức cần nhớ: Giải phẫu Một Tài liệu Kỹ thuật (Datasheet)
 

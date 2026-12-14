@@ -14,7 +14,7 @@ Thời lượng: **~70 phút**, tập trung đọc kỹ phần tóm tắt (abstr
 
 Nếu bạn huấn luyện một mạng nơ-ron đơn giản kiểu Hành vi Nhân bản (Behavioral Cloning) dự đoán **từng bước hành động một** ($$o_t \mapsto a_t$$), một căn bệnh chết người lập tức xuất hiện: **sai số cộng dồn (compounding errors)**. Chỉ cần tay máy lệch 2 mm ở giây thứ 3, nó rơi vào trạng thái chưa từng thấy trong dữ liệu mẫu, rồi lệch thành 1 cm ở giây thứ 4 và gắp trượt hoàn toàn! Kiến trúc **ACT (Action Chunking with Transformers)** giải quyết căn bệnh đó bằng một ý tưởng cực kỳ thông minh: thay vì dự đoán 1 bước, hãy dự đoán hẳn **một khối $$k$$ bước hành động liên tiếp** và làm mượt bằng tổ hợp thời gian.
 
-## Kiến thức cần nhớ: Ba trụ cột của Chính sách ACT (Action Chunking with Transformers)
+## Kiến thức cần nhớ: Ba phần chính của Chính sách ACT (Action Chunking with Transformers)
 
 1. **Phân khối Hành động (Action Chunking — dự đoán $$k$$ bước cùng lúc)**:
    Giảm độ dài hiệu dụng của bài toán xuống $$k$$ lần (ví dụ với $$k = 100$$ bước ở 50 Hz = 2 giây), cắt mạnh sai số tích lũy và xử lý mượt các đoạn dừng tạm tự nhiên của người trình diễn.
@@ -45,7 +45,7 @@ Một đầu hồi quy đơn giản huấn luyện bằng sai số bình phươn
 
 **Temporal ensemble** là kỹ thuật làm mượt ở giai đoạn phát lại: policy được gọi đủ dày sao cho nhiều chunk dự đoán chồng lấp lên cùng một thời điểm tương lai, và lệnh thực thi là trung bình có trọng số của các dự đoán đó (ưu tiên chunk mới hơn theo trọng số suy giảm). Mục đích là giảm giật cục khi hai lần suy luận liên tiếp hơi lệch nhau — không phải cơ chế dừng khẩn cấp, vì trung bình giữa "đang tiến" và "dừng" vẫn là "bò chậm về trước". Lệnh dừng thực sự phải là một giá trị `0` chủ động hoặc ngắt nguồn/timeout.
 
-Cần đặt rõ mối quan hệ giữa watchdog và chunk: watchdog chương 08 ngắt động cơ sau 300 ms không có khung serial hợp lệ (bảo vệ khi tuột cáp USB hoặc treo tiến trình). Nó **không** bảo vệ được tình huống tiến trình policy vẫn chạy khỏe và tiếp tục gửi các bước còn lại của một chunk đi thẳng ngay khi có người vừa bước vào trước mặt xe — vì dưới góc nhìn firmware, các khung truyền vẫn đều đặn. Do đó, cơ chế cắt chunk phải nằm ngay ở tầng phát lệnh: lập tức hủy các bước còn lại và xuất bản $$(0, 0)$$. Ngoài ra, tần suất lập kế hoạch lại cũng quyết định độ rủi ro: chỉ hỏi lại mạng khi hết chunk khiến toàn bộ chunk trở thành hở vòng, trong khi hỏi dày hơn giúp loại bỏ dự đoán cũ sớm hơn nhưng vẫn không thay thế được lệnh dừng tường minh `0`.
+Cần đặt rõ mối quan hệ giữa watchdog và chunk: watchdog chương 08 ngắt động cơ sau 300 ms không có khung serial hợp lệ (bảo vệ khi tuột cáp USB hoặc treo tiến trình). Nó **không** bảo vệ được tình huống tiến trình policy vẫn chạy khỏe và tiếp tục gửi các bước còn lại của một chunk đi thẳng ngay khi có người vừa bước vào trước mặt xe — vì dưới cách nhìn firmware, các khung truyền vẫn đều đặn. Do đó, cơ chế cắt chunk phải nằm ngay ở tầng phát lệnh: lập tức hủy các bước còn lại và xuất bản $$(0, 0)$$. Ngoài ra, tần suất lập kế hoạch lại cũng quyết định độ rủi ro: chỉ hỏi lại mạng khi hết chunk khiến toàn bộ chunk trở thành hở vòng, trong khi hỏi dày hơn giúp loại bỏ dự đoán cũ sớm hơn nhưng vẫn không thay thế được lệnh dừng tường minh `0`.
 
 ## Hình
 

@@ -28,7 +28,7 @@ Lesson 04-02’s identification sheet already has a row for “USB plug versus f
 
 ## Key ideas: Image Bandwidth, Pinhole Projection Geometry, and Vision Latency
 
-Three computer-vision and systems pillars govern cameras on mobile robots:
+Three computer-vision and systems main parts govern cameras on mobile robots:
 
 - **Interface Bandwidth (USB 2.0 vs. MIPI CSI-2):** Raw uncompressed video scales as $$\text{Width} \times \text{Height} \times \text{Bytes/pixel} \times \text{FPS}$$. USB 2.0 tops out around ~35 MB/s real payload (requiring MJPEG compression at high resolution), whereas MIPI CSI-2 streams directly into an SBC's Image Signal Processor (ISP) via DMA with lower CPU load and latency.
 - **Pinhole Camera Intrinsic Matrix $$\mathbf{K}$$:** Projects a 3D point $$(X, Y, Z)$$ in the camera frame onto pixel coordinates $$(u, v)$$ via focal lengths $$(f_x, f_y)$$ and optical center $$(c_x, c_y)$$:

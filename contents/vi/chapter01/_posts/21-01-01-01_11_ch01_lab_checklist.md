@@ -101,7 +101,7 @@ Khi dụng cụ đã có sẵn, việc bổ sung mỗi cổng trượt rất nha
 3. Đính kèm sơ đồ breadboard, bảng năm điện trở và kết quả xác định cực tính ở thang diode; sửa ngay bất kỳ mục nào không qua được tiêu chí đối chiếu.
 4. Chú thích rõ mã IC (`TB6612` hoặc `DRV8833`) lên ảnh mạch lái (hoặc ghi `dry-run` kèm ngày dự kiến nhận hàng).
 5. Xem kỹ lại ảnh mối hàn dưới ánh sáng tốt; nếu mối vo cục thì làm lại trước khi chấm, hoặc ghi ngày hẹn bù nếu chưa có mỏ hàn.
-6. Đọc lại đoạn phân tích sụt áp và kiểm tra chắc chắn có đủ ba từ khóa cốt lõi: "pin động cơ riêng", "mass chung" và "300 ms".
+6. Đọc lại đoạn phân tích sụt áp và kiểm tra chắc chắn có đủ ba từ khóa chính: "pin động cơ riêng", "mass chung" và "300 ms".
 7. Đánh dấu `đạt` hoặc `trượt` cho từng cổng, lưu trang với mã `ch01-11-audit` kèm ngày kiểm tra. Với mỗi cổng trượt, ghi rõ số thứ tự bài học sẽ mở lại để sửa.
 
 Toàn bộ buổi rà soát này không cấp nguồn quay bánh xe.

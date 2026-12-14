@@ -10,7 +10,7 @@ lesson_type: required
 draft: false
 ---
 
-In 1788, James Watt bolted two spinning brass balls onto a steam engine — the centrifugal flyball governor. When the engine sped up, the balls swung outward and pinched the steam valve shut; when it slowed down under load, they dropped and opened the valve wider. Without a single line of code, Watt had harnessed the most powerful idea in all of engineering: **negative feedback**. On your robot, open-loop PWM ("set duty = 50%") fails the instant the battery drains or the floor shifts from tile to carpet; **closed-loop control** (*sense → compute → act*) measures actual speed every 10 milliseconds and automatically compensates.
+In 1788, James Watt bolted two spinning brass balls onto a steam engine — the centrifugal flyball governor. When the engine sped up, the balls swung outward and pinched the steam valve shut; when it slowed down under load, they dropped and opened the valve wider. Without a single line of code, Watt had harnessed the most useful idea in all of engineering: **negative feedback**. On your robot, open-loop PWM ("set duty = 50%") fails the instant the battery drains or the floor shifts from tile to carpet; **closed-loop control** (*sense → compute → act*) measures actual speed every 10 milliseconds and automatically compensates.
 
 This culminating lab of Chapter 05 brings every chapter together — electronics, MCU timers, encoders, H-bridges, and feedback control — into one living closed-loop wheel controller.r
 
@@ -31,7 +31,7 @@ You need a range reading from the ultrasonic or time-of-flight lesson in Chapter
 
 ## Key ideas: Open-Loop vs. Closed-Loop Control, Proportional–Integral Action, and Anti-Windup
 
-Four control-theory pillars turn a spinning motor into a precision velocity actuator:
+Four control-theory main parts turn a spinning motor into a precision velocity actuator:
 
 - **Error-Driven Feedback ($$e_k = r_k - y_k$$):** At each discrete tick $$k$$ (period $$\Delta t$$), the controller compares desired wheel velocity $$r_k$$ against encoder-measured velocity $$y_k$$ and computes command $$u_k$$.
 - **Proportional (P) vs. Integral (I) Action:** Pure proportional control $$u_k = K_p e_k$$ responds instantly to error, yet **always leaves steady-state error** against constant friction or gravity (if $$e = 0$$, $$u = 0$$, so the wheel stops!). Adding an integral term $$I_k = I_{k-1} + K_i e_k \Delta t$$ accumulates persistent error until steady-state error reaches **exact zero**.

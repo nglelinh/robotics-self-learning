@@ -14,7 +14,7 @@ Thời lượng ước tính: **~60 phút**. Đây là bài tổng kết nghiệ
 
 Trong kỹ thuật robot, sự khác biệt giữa "chạy thử trên bàn thấy quay" và "nền tảng sẵn sàng cho ROS 2" nằm ở **kiểm thử có định lượng**. Trước khi bàn giao khung xe cấp thấp lên tầng phần mềm ROS 2 ở Chương 09, bạn cần một danh sách kiểm tra nghiêm ngặt xác nhận từng mắt xích: giao tiếp serial, encoder, PID, động học vi sai và cơ chế watchdog.
 
-## Kiến thức cần nhớ: Ba trụ cột nghiệm thu Nền tảng Cấp thấp (Chương 08)
+## Kiến thức cần nhớ: Ba phần chính nghiệm thu Nền tảng Cấp thấp (Chương 08)
 
 1. **Hợp đồng giao tiếp & An toàn phần cứng**:
    Mọi gói tin vận tốc giữa MCU và máy tính chủ phải có định dạng rõ ràng, kiểm tra checksum/biên giá trị và kích hoạt Watchdog dừng động cơ khi mất tín hiệu.

@@ -25,7 +25,7 @@ You can set a meter to DC volts, and you know a GPIO is a pin the chip can drive
 
 ## Key ideas: CPU Architecture, Hardware Peripherals, and Real-Time Determinism
 
-Evaluating an MCU for Capstone A rests on three technical pillars:
+Evaluating an MCU for Capstone A rests on three technical main parts:
 
 - **Core Architecture & Floating-Point Support:** 8-bit AVR chips (ATmega328P) emulate 32-bit floats slowly in software, whereas 32-bit Xtensa (ESP32) and ARM Cortex-M0+/M4 (RP2040, STM32F4) execute 32-bit math natively — with hardware FPU on ESP32 and STM32F4 cutting PID and trigonometry cycle counts by 10×.
 - **Dedicated Robotics Peripherals:** Hardware timers for glitch-free PWM, hardware quadrature decoder / PIO state machines for zero-CPU-overhead encoder counting, and DMA-backed I2C/SPI/UART buses free the CPU for control and estimation.

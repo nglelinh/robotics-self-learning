@@ -26,7 +26,7 @@ You can tell a diode's cathode by its band, and you can use diode mode on an unp
 
 ## Key ideas: Semiconductor Switching, Linear vs. Buck Regulation, and Thermal Resistance
 
-Three pillars tie active semiconductors to reliable robot hardware:
+Three main parts tie active semiconductors to reliable robot hardware:
 
 - **BJT (Current-Controlled) vs. MOSFET (Voltage-Controlled):** A Bipolar Junction Transistor (e.g., `2N2222`) requires continuous base current $$I_B \approx I_C / \beta_{\text{sat}}$$ and drops $$V_{\text{CE(sat)}} \approx 0.2\text{ V}$$. A logic-level N-channel MOSFET (e.g., `IRLZ44N`, `AO3400`) draws essentially zero steady-state gate current and behaves like a tiny resistor $$R_{\text{DS(on)}}$$ once $$V_{\text{GS}} > V_{\text{GS(th)}}$$ fully enhances the channel.
 - **Linear (LDO) vs. Switching (Buck) Regulators:** An LDO (like `AMS1117-3.3` or `7805`) regulates voltage by burning excess voltage directly as heat: $$P_{\text{heat}} = (V_{\text{in}} - V_{\text{out}}) I_{\text{load}}$$. A buck converter switches rapidly through an inductor to convert voltage at $$85\text{–}95\%$$ efficiency.

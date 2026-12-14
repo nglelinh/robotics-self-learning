@@ -25,7 +25,7 @@ You can use `ros2 topic info` and you know a transform tree is named frames, not
 
 ## Key ideas: Occupancy Grids, Bayesian Log-Odds Updates, and Pose-Graph Loop Closure
 
-Modern 2D LiDAR SLAM (such as ROS 2 `slam_toolbox`) stands on three mathematical pillars:
+Modern 2D LiDAR SLAM (such as ROS 2 `slam_toolbox`) stands on three mathematical main parts:
 
 - **Occupancy Grid Mapping (Log-Odds Bayes Filter):** The world is discretized into cells $$m_i \in \{0, 1\}$$ (free vs. occupied). Storing each cell's belief as **log-odds** $$l_i = \log\frac{p(m_i = 1)}{1 - p(m_i = 1)}$$ turns recursive Bayesian updates into fast addition: $$l_i^{(t)} = l_i^{(t-1)} + l_{\text{obs}} - l_0$$.
 - **Scan Matching (Front-End Odometry Correction):** Wheel odometry drifts continuously. Matching each incoming LiDAR scan against the local map (via ICP or correlative scan matching) computes the small $$SE(2)$$ correction $$(\Delta x, \Delta y, \Delta\theta)$$ that snaps walls into sharp alignment.

@@ -45,7 +45,7 @@ Dưới đây là ba hướng đi để bạn chọn một cho kế hoạch thá
 
 **Hướng B — Cánh tay robot và dữ liệu LeRobot.** Khi bạn muốn thực hành học bắt chước trong không gian khớp, LeRobot (bài 12-01) là điểm xuất phát với các mẫu phần cứng như SO-100/SO-101, Koch và LeKiwi. Chọn hướng này đồng nghĩa bạn hoàn thiện dataset card (tên khóa, đơn vị, `fps`) trước khi chi tiền. Cánh tay là nhánh tùy chọn có chi phí cao (một bộ kit leader-follower đầy đủ gồm servo và vận chuyển thường ở mức nhiều triệu đồng); không nên mua dồn dập cùng lúc cả cánh tay, lidar lẫn máy tính phụ khi chưa chốt rõ vector hành động cần thu thập.
 
-**Hướng C — Củng cố nền tảng lý thuyết.** Giáo trình [Modern Robotics](https://hades.mech.northwestern.edu/index.php/Modern_Robotics) (Lynch và Park) được phát hành miễn phí trực tuyến. Trong một tháng, hãy chọn đúng một chương liên kết trực tiếp với xe bánh (nơi phân tích rõ $$v$$ và $$\omega$$) và chép chính xác tiêu đề từ trang web vào kế hoạch. Nửa còn lại là [Khóa manipulation của MIT](https://manipulation.csail.mit.edu/) giúp hiểu sâu về thao tác tay máy, tiếp xúc cơ học và lập kế hoạch — lý giải vì sao các bài báo VLA tập trung nhiều vào tay kẹp. Hãy đọc theo hướng lý thuyết thuần túy, tránh lấy lý do học hướng C để mua phần cứng của hướng B.
+**Hướng C — Củng cố nền tảng lý thuyết.** Giáo trình [Modern Robotics](https://hades.mech.northwestern.edu/index.php/Modern_Robotics) (Lynch và Park) được phát hành miễn phí trực tuyến. Trong một tháng, hãy chọn một chương liên kết trực tiếp với xe bánh (nơi phân tích rõ $$v$$ và $$\omega$$) và chép chính xác tiêu đề từ trang web vào kế hoạch. Nửa còn lại là [Khóa manipulation của MIT](https://manipulation.csail.mit.edu/) giúp hiểu sâu về thao tác tay máy, tiếp xúc cơ học và lập kế hoạch — lý giải vì sao các bài báo VLA tập trung nhiều vào tay kẹp. Hãy đọc theo hướng lý thuyết thuần túy, tránh lấy lý do học hướng C để mua phần cứng của hướng B.
 
 Sai lầm phổ biến nhất ở giai đoạn này là đặt mua cùng lúc cánh tay 6 bậc, lidar và mạch Jetson trong một tuần — dàn trải ngân sách ra ba hướng trong khi chưa khai thác hết chiếc Capstone sẵn có. Những thói quen an toàn bắt buộc phải giữ trên mọi hướng gồm:
 
@@ -144,7 +144,7 @@ Mỗi câu hỏi tương ứng với một hướng cụ thể (không viết c�
 
 ## Tài liệu tuyển
 
-Tổng hợp các liên kết cốt lõi của khóa học để tra cứu dài hạn (chỉ mở sâu các mục khớp với hướng bạn chọn):
+Tổng hợp các liên kết phần chính của khóa học để tra cứu dài hạn (chỉ mở sâu các mục khớp với hướng bạn chọn):
 
 **Ngăn xếp kỹ thuật đã thực hành**
 

@@ -25,7 +25,7 @@ You can read a millimeter ruler. You know a DC gearmotor turns a wheel (Chapter 
 
 ## Key ideas: Planar Rigid-Body Kinematics, Static Stability, and Geometric Calibration
 
-Understanding differential-drive anatomy connects three classical engineering pillars directly to modern robotics software:
+Understanding differential-drive anatomy connects three classical engineering main parts directly to modern robotics software:
 
 - **Planar Rigid-Body Kinematics ($$SE(2)$$):** A mobile base on a flat floor has three pose coordinates $$(x, y, \theta)$$, yet only two wheel inputs $$(\omega_L, \omega_R)$$. Because rubber tires resist sideways sliding, the chassis obeys a *nonholonomic constraint* ($$\dot{y}_{\text{body}} = 0$$), mapping wheel velocities linearly to body speed $$v$$ and yaw rate $$\omega$$ via track width $$b$$ and rolling radius $$r$$.
 - **Static Stability & Support Polygon:** A chassis remains upright without tipping if and only if the vertical projection of its center of mass (CoM) falls strictly inside the convex hull of its ground contact points (the support triangle formed by the two drive patches and the caster). Placing the battery low and near the axle maximizes tipping margin during hard braking.

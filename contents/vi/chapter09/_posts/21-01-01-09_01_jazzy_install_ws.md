@@ -12,9 +12,9 @@ draft: false
 
 Thời lượng: **~90 phút** (có thể lâu hơn nếu bạn vừa cài mới Ubuntu).
 
-Một lỗi kinh điển của người mới học ROS 2 là gõ `ros2 run ...` rồi nhận thông báo `Package not found` dù vừa biên dịch xong không một lỗi nào. Nguyên nhân gần như luôn nằm ở một khái niệm cốt lõi: **chuỗi chồng lớp không gian làm việc (underlay / overlay workspace)** và cách `colcon` nạp biến môi trường vào shell hiện tại.
+Một lỗi kinh điển của người mới học ROS 2 là gõ `ros2 run ...` rồi nhận thông báo `Package not found` dù vừa biên dịch xong không một lỗi nào. Nguyên nhân gần như luôn nằm ở một khái niệm chính: **chuỗi chồng lớp không gian làm việc (underlay / overlay workspace)** và cách `colcon` nạp biến môi trường vào shell hiện tại.
 
-## Kiến thức cần nhớ: Ba trụ cột Cài đặt ROS 2 Jazzy & Workspace `colcon`
+## Kiến thức cần nhớ: Ba phần chính Cài đặt ROS 2 Jazzy & Workspace `colcon`
 
 1. **Kiến trúc Underlay vs. Overlay**:
    `/opt/ros/jazzy/setup.bash` là lớp nền (*underlay*) chứa các gói chuẩn của hệ thống; `~/ros2_ws/install/setup.bash` là lớp phủ (*overlay*) chứa mã nguồn của riêng bạn. Luôn source underlay trước khi build và source overlay trước khi chạy.

@@ -144,7 +144,7 @@ Thực hiện toàn bộ các bước sau khi **đã tháo pin và chưa gắn �
 <details>
 <summary>Gợi ý đáp án</summary>
 
-1. Cầu MOSFET: $7{,}4 - 0{,}3 = 7{,}1\ \mathrm{V}$; cầu Darlington: $7{,}4 - 2{,}0 = 5{,}4\ \mathrm{V}$. Động cơ TT (dải 3–9 V) chạy khỏe và nhanh hơn rõ rệt ở 7,1 V; cùng giá bán nhưng hiệu suất điện áp khác nhau hoàn toàn nên TB6612 là lựa chọn đúng.
+1. Cầu MOSFET: $7{,}4 - 0{,}3 = 7{,}1\ \mathrm{V}$; cầu Darlington: $7{,}4 - 2{,}0 = 5{,}4\ \mathrm{V}$. Động cơ TT (dải 3–9 V) chạy khỏe và nhanh hơn rõ rệt ở 7,1 V; cùng giá bán nhưng hiệu suất điện áp khác nhau hoàn toàn nên TB6612 là lựa chọn phù hợp.
 2. Chip đã chạm giới hạn tản nhiệt của vỏ nhỏ gần trần dòng 1,5 A. Thông số tối đa là giới hạn chịu đựng đỉnh chứ không phải dòng vận hành liên tục cho hai động cơ mắc song song trên một kênh.
 3. Dây Dupont phù hợp cho các chân tín hiệu như AIN1, AIN2, PWMA và STBY; không nên dùng lâu dài cho đường nguồn động cơ VM.
 4. NodeMCU-32S có sẵn cổng USB để hiện cổng serial; cần chụp ảnh chip chuyển đổi USB-UART (CH340 hoặc CP2102) nằm cạnh cổng cắm. Module WROOM trần không có chip này.

@@ -22,13 +22,13 @@ Từ bài 00-01, bạn đã nắm được yêu cầu của bài teleop nhấc b
 
 ---
 
-Rất nhiều người mới tự học robot vội vã mua ngay một bộ kit hàng chục triệu gồm máy tính nhúng đắt tiền và cảm biến LiDAR quay vù vù — rồi chỉ sau hai tuần cả bộ kit nằm phủ bụi vì chưa biết cách cấp nguồn 5 V ổn định cho vi điều khiển! Chọn đúng **lộ trình học và ngân sách** không phải chuyện tiết kiệm đơn thuần, mà là bài toán **kiến trúc hệ thống**: chọn đúng tầng phần cứng cho đúng bài toán điều khiển bạn cần giải.
+Rất nhiều người mới tự học robot vội vã mua ngay một bộ kit hàng chục triệu gồm máy tính nhúng đắt tiền và cảm biến LiDAR quay vù vù — rồi chỉ sau hai tuần cả bộ kit nằm phủ bụi vì chưa biết cách cấp nguồn 5 V ổn định cho vi điều khiển! Chọn đúng **lộ trình học và ngân sách** không phải chuyện tiết kiệm đơn thuần, mà là bài toán **kiến trúc hệ thống**: chọn tầng phần cứng cho đúng bài toán điều khiển bạn cần giải.
 
 ## Kiến thức cần nhớ: Kiến trúc Vi điều khiển (MCU) vs. Máy tính nhúng (SBC / ROS)
 
 1. **Lộ trình A — Vi điều khiển thuần (MCU như ESP32 / Pico):** Chạy mã sát phần cứng (bare-metal / RTOS), tiêu thụ điện cực thấp (~$$0.5\text{–}1\text{ W}$$), định thời chính xác tới micro-giây — lý tưởng cho điều khiển động cơ, đọc encoder, PID và máy trạng thái.
 2. **Lộ trình B — Máy tính nhúng + ROS 2 (SBC như Raspberry Pi + MCU):** Chạy Linux, có RAM hàng GB để xử lý bản đồ 2D/3D (SLAM), thị giác máy tính và lập kế hoạch đường đi — nhưng vẫn *cần* một MCU cấp thấp lo vòng lặp động cơ thời gian thực!
-3. **Ngân sách năng lượng & Tải trọng (SWaP — Size, Weight, and Power):** Tăng sức mạnh tính toán luôn kéo theo tăng dòng điện, nặng pin hơn và đòi hỏi động cơ khỏe hơn — một vòng xoắn thiết kế cốt lõi trong mọi dự án robot.
+3. **Ngân sách năng lượng & Tải trọng (SWaP — Size, Weight, and Power):** Tăng sức mạnh tính toán luôn kéo theo tăng dòng điện, nặng pin hơn và đòi hỏi động cơ khỏe hơn — một vòng xoắn thiết kế chính trong mọi dự án robot.
 
 ### Ví dụ làm từng bước: So sánh ngân sách điện năng giữa Lộ trình A (MCU) và Lộ trình B (SBC + LiDAR)
 

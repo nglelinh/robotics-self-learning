@@ -22,7 +22,7 @@ Bạn chỉ cần chuẩn bị sẵn công cụ ghi chép và quyết định ch
 
 ---
 
-Đi mua linh kiện robot lần đầu mà không có bảng vật tư (**BOM — Bill of Materials**) rất giống việc đi siêu thị khi đang đói mà không có danh sách: bạn mang về một túi đầy bo mạch và cảm biến lẻ tẻ, nhưng khi ngồi lắp mới phát hiện mạch lái động cơ làm tụt mất 2 volt của pin, còn đầu nối pin lại không khớp với công tắc! Đọc hiểu BOM bằng con mắt kỹ sư giúp bạn chọn đúng từng cụm linh kiện tương thích điện áp, dòng điện và cơ khí ngay từ đầu.
+Đi mua linh kiện robot lần đầu mà không có bảng vật tư (**BOM — Bill of Materials**) rất giống việc đi siêu thị khi đang đói mà không có danh sách: bạn mang về một túi đầy bo mạch và cảm biến lẻ tẻ, nhưng khi ngồi lắp mới phát hiện mạch lái động cơ làm tụt mất 2 volt của pin, còn đầu nối pin lại không khớp với công tắc! Đọc hiểu BOM bằng con mắt kỹ sư giúp bạn chọn từng cụm linh kiện tương thích điện áp, dòng điện và cơ khí ngay từ đầu.
 
 ## Kiến thức cần nhớ: Tư duy Hệ thống đằng sau một Bảng BOM Robot
 
@@ -169,7 +169,7 @@ Các đợt 1 đến 3 ở trên đã đủ để xe hoàn thành teleop. Nhữn
 | Mạch BMS đúng số cell và loại hóa học (nếu pack chưa có) | Mua cùng lúc với pin | Bảo vệ quá áp / dưới áp (không thay thế cầu chì) | Tìm `BMS 2S` trên [Shopee](https://shopee.vn/search?keyword=bms%202s) hoặc [Lazada](https://www.lazada.vn/catalog/?q=bms%202s); kiểm tra nhãn Li-ion hay LiFePO4 | |
 | Mạch hạ áp (buck) và cầu chì 2 A, 3 A | Chương 07 | Tạo nguồn 5,0 V cho ESP32 và lắp cầu chì trên dây dương | Xem bài pin Chương 07; tham khảo [Thế Giới IC](https://www.thegioiic.com/), [IC Đây Rồi](https://icdayroi.com/) | |
 
-Raspberry Pi 5 và Jetson Orin Nano là hai lựa chọn thay thế nhau cho một máy Ubuntu trên xe, không cần mua cả hai; tương tự, chỉ chọn một trong hai mẫu LiDAR LD06 hoặc A1. Bạn sẽ học cách tính chọn cầu chì ở bài [Pin, nguồn và an toàn]({% multilang_post_url contents/chapter07/07_00_batteries_power_safety %}) và cách chọn đúng ảnh hệ điều hành Ubuntu 24.04 ở bài [Linux trên SBC]({% multilang_post_url contents/chapter09/09_00_linux_on_sbc %}). Nguyên tắc không mua LiDAR sớm ở tuần đầu vẫn giữ nguyên cho đến Chương 11.
+Raspberry Pi 5 và Jetson Orin Nano là hai lựa chọn thay thế nhau cho một máy Ubuntu trên xe, không cần mua cả hai; tương tự, chỉ chọn một trong hai mẫu LiDAR LD06 hoặc A1. Bạn sẽ học cách tính chọn cầu chì ở bài [Pin, nguồn và an toàn]({% multilang_post_url contents/chapter07/07_00_batteries_power_safety %}) và cách chọn ảnh hệ điều hành Ubuntu 24.04 ở bài [Linux trên SBC]({% multilang_post_url contents/chapter09/09_00_linux_on_sbc %}). Nguyên tắc không mua LiDAR sớm ở tuần đầu vẫn giữ nguyên cho đến Chương 11.
 
 ## Kinh nghiệm đặt mua và kiểm hàng
 

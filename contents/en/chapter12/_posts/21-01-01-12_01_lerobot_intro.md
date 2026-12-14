@@ -25,7 +25,7 @@ You can open a browser and a terminal. The Capstone already takes a forward spee
 
 ## Key ideas: Visuomotor Policies, Synchronized Episode Datasets, and Control-Loop Inference
 
-Modern robot learning platforms like LeRobot rest on three engineering pillars:
+Modern robot learning platforms like LeRobot rest on three engineering main parts:
 
 - **Visuomotor Policy Abstraction ($$\pi_\theta(a_t \mid o_t)$$):** Instead of hand-crafting explicit object poses and waypoints, a learned policy maps raw observations $$o_t$$ (camera images + proprioceptive joint positions) directly to continuous action vectors $$a_t$$ (target joint angles or end-effector deltas).
 - **Standardized Episode Datasets:** Robot demonstrations are stored as time-indexed tables (`episode_index`, `frame_index`, `observation.state`, `action`, `timestamp`) paired with compressed video streams—ensuring exact temporal alignment between what the robot *saw* and what the human *commanded*.

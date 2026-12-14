@@ -97,7 +97,7 @@ Khi quá thời gian chờ (timeout) mà không nhận được xung phản hồ
 
 ## VL53L0X: đo trực tiếp theo milimét qua I2C
 
-VL53L0X đo thời gian bay của tia laser hồng ngoại 940 nm ngay bên trong cảm biến và trả kết quả theo milimét qua bus I2C tại địa chỉ mặc định `0x29`. Góc nhìn khoảng $$25^\circ$$; trên bề mặt trắng có thể đo được khoảng 1,2–2 m, nhưng hiệu năng giảm rõ trên vật liệu màu đen, mặt kính hoặc dưới ánh nắng mạnh (vì ánh sáng mặt trời chứa bức xạ hồng ngoại gây nhiễu).
+VL53L0X đo thời gian bay của tia laser hồng ngoại 940 nm ngay bên trong cảm biến và trả kết quả theo milimét qua bus I2C tại địa chỉ mặc định `0x29`. Cách nhìn khoảng $$25^\circ$$; trên bề mặt trắng có thể đo được khoảng 1,2–2 m, nhưng hiệu năng giảm rõ trên vật liệu màu đen, mặt kính hoặc dưới ánh nắng mạnh (vì ánh sáng mặt trời chứa bức xạ hồng ngoại gây nhiễu).
 
 Hai module VL53L0X mặc định đều dùng địa chỉ `0x29` nên sẽ xung đột nếu nối song song trực tiếp. Cần dành riêng một chân GPIO nối vào `XSHUT` để giữ một cảm biến ở trạng thái reset trong lúc đổi địa chỉ I2C cho cảm biến còn lại, sau đó mới bật lại cảm biến thứ nhất.
 

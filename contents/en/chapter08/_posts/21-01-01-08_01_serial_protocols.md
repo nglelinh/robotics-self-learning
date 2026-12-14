@@ -25,7 +25,7 @@ You can blink an LED and print a line from Chapter 02, and you have a Capstone A
 
 ## Key ideas: Byte-Stream Framing, Error Detection (XOR/CRC), and Finite-State Parsers
 
-Robust robot serial links rely on three pillars from computer networking and embedded software:
+Robust robot serial links rely on three main parts from computer networking and embedded software:
 
 - **Framing & Synchronization:** Because UART transmits raw bytes without packet boundaries, receivers must locate frame starts using either a unique delimiter (e.g., `\n` in ASCII or COBS zero-byte framing in binary) or a sync header (`0xAA 0x55`) paired with an explicit payload length byte.
 - **Integrity Verification (Checksum / CRC):** Electromagnetic noise from brushed DC motors can flip bits on a UART line. Appending an XOR checksum or 8-bit CRC (CRC-8) lets the receiver discard corrupted frames silently rather than feeding a bit-flipped `v = 255` into the motor driver.

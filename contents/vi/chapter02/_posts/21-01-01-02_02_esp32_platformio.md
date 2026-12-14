@@ -11,7 +11,7 @@ draft: false
 
 ## Mục tiêu
 
-Trong bài này, bạn sẽ cài đặt một bộ công cụ (toolchain) duy nhất cho ESP32 và tạm bỏ qua lựa chọn còn lại cho đến khi nạp thành công chương trình nháy LED ổn định. Với Arduino IDE 2, bạn thêm đường dẫn quản lý bo mạch của Espressif, cài gói `esp32` và chọn đúng mục ESP32 Dev Module hoặc NodeMCU-32S khớp với nhãn in trên mạch. Với PlatformIO, bạn cấu hình tệp `platformio.ini` với bo mạch `esp32dev` và tốc độ monitor 115200 baud. Bạn dùng macro `LED_BUILTIN` nếu gói phần mềm có định nghĩa sẵn, và chỉ dùng GPIO 2 sau khi đã xác minh bo mạch thực tế mắc đèn ở chân này. Bạn cũng nắm được cách nhận diện các lỗi phổ biến: không hiện cổng kết nối, cáp chỉ sạc, thiếu driver CH340 và sụt áp (brownout) do còn nối nguồn động cơ trong lúc nạp.
+Trong bài này, bạn sẽ cài đặt một bộ công cụ (toolchain) duy nhất cho ESP32 và tạm bỏ qua lựa chọn còn lại cho đến khi nạp thành công chương trình nháy LED ổn định. Với Arduino IDE 2, bạn thêm đường dẫn quản lý bo mạch của Espressif, cài gói `esp32` và chọn mục ESP32 Dev Module hoặc NodeMCU-32S khớp với nhãn in trên mạch. Với PlatformIO, bạn cấu hình tệp `platformio.ini` với bo mạch `esp32dev` và tốc độ monitor 115200 baud. Bạn dùng macro `LED_BUILTIN` nếu gói phần mềm có định nghĩa sẵn, và chỉ dùng GPIO 2 sau khi đã xác minh bo mạch thực tế mắc đèn ở chân này. Bạn cũng nắm được cách nhận diện các lỗi phổ biến: không hiện cổng kết nối, cáp chỉ sạc, thiếu driver CH340 và sụt áp (brownout) do còn nối nguồn động cơ trong lúc nạp.
 
 ## Cần gì trước khi học
 
@@ -60,7 +60,7 @@ Arduino IDE 2 phù hợp nếu bạn ưu tiên thao tác qua giao diện đồ h
 https://espressif.github.io/arduino-esp32/package_esp32_index.json
 ```
 
-Tiếp theo, mở Boards Manager, tìm từ khóa `esp32` và cài gói **esp32 by Espressif Systems**. Sau khi cài xong, mở danh sách bo mạch và chọn mục khớp với nhãn in trên mạch: các bản DevKit 30 chân hoặc 38 chân thông dụng chọn **ESP32 Dev Module**, còn bo mạch có nhãn NodeMCU-32S chọn **NodeMCU-32S** nếu có trong danh sách. Chọn đúng cổng serial vừa xuất hiện. Nếu lần nạp đầu báo lỗi đồng bộ (sync) hoặc quá thời gian chờ (timeout), hãy hạ Upload Speed xuống 115200 vì mức mặc định 921600 thường dễ rơi dữ liệu trên cáp dài hoặc một số bản mạch dùng chip CH340.
+Tiếp theo, mở Boards Manager, tìm từ khóa `esp32` và cài gói **esp32 by Espressif Systems**. Sau khi cài xong, mở danh sách bo mạch và chọn mục khớp với nhãn in trên mạch: các bản DevKit 30 chân hoặc 38 chân thông dụng chọn **ESP32 Dev Module**, còn bo mạch có nhãn NodeMCU-32S chọn **NodeMCU-32S** nếu có trong danh sách. Chọn cổng serial vừa xuất hiện. Nếu lần nạp đầu báo lỗi đồng bộ (sync) hoặc quá thời gian chờ (timeout), hãy hạ Upload Speed xuống 115200 vì mức mặc định 921600 thường dễ rơi dữ liệu trên cáp dài hoặc một số bản mạch dùng chip CH340.
 
 PlatformIO phù hợp khi bạn muốn quản lý cấu hình bằng tệp văn bản để dễ theo dõi thay đổi (diff). Cài Visual Studio Code, thêm tiện ích PlatformIO IDE và chờ quá trình tải các gói khởi đầu hoàn tất. Tạo dự án mới và cấu hình tệp `platformio.ini` như sau:
 
@@ -113,7 +113,7 @@ Cáp USB chỉ sạc không thể dùng để kết nối máy tính: đèn báo
 
 Ba nhóm lỗi sau chiếm phần lớn các trường hợp tưởng nhầm là "bo mạch hỏng" trong bài thực hành này:
 
-- **Chọn sai bo mạch:** Chọn nhầm mục ESP32-S3, C3 hoặc một biến thể khác như "ESP32 Pico Kit" không khớp với NodeMCU-32S sẽ khiến quá trình nạp báo lỗi, hoặc nạp xong nhưng chân điều khiển không đúng như mong đợi. Hãy chọn đúng ESP32 Dev Module, NodeMCU-32S hoặc `board = esp32dev` theo nhãn mạch.
+- **Chọn sai bo mạch:** Chọn nhầm mục ESP32-S3, C3 hoặc một biến thể khác như "ESP32 Pico Kit" không khớp với NodeMCU-32S sẽ khiến quá trình nạp báo lỗi, hoặc nạp xong nhưng chân điều khiển không đúng như mong đợi. Hãy chọn ESP32 Dev Module, NodeMCU-32S hoặc `board = esp32dev` theo nhãn mạch.
 - **Không hiện cổng kết nối:** Kiểm tra cáp trước tiên, sau đó kiểm tra driver CH340 trên Windows hoặc quyền nhóm `dialout` trên Linux. Cũng cần tránh chọn nhầm cổng còn sót lại từ thiết bị khác (chẳng hạn `/dev/ttyACM0` của Pico trong khi ESP32 là `/dev/ttyUSB0`).
 - **Chip tự reset trong lúc nạp:** Nếu động cơ hoặc chân VM của mạch cầu H vẫn đang nối vào chân 5 V của bo mạch, dòng tải đột ngột sẽ làm sụt nguồn và ngắt quá trình nạp giữa chừng. Hãy rút hoàn toàn dây VM cùng mọi dây động cơ, chỉ giữ lại cáp USB rồi nạp lại. Trong lúc chạy chương trình (bài nhịp tim), hiện tượng này sẽ làm chữ `hello` in lặp lại liên tục; còn trong lúc nạp, nó biểu hiện thành lỗi timeout.
 

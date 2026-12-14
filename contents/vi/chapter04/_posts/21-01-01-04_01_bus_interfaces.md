@@ -14,7 +14,7 @@ Thời lượng: **70–90 phút**, bao gồm một lần quét địa chỉ I2C
 
 ## Mục tiêu học
 
-Sau bài này, bạn có thể chọn đúng chuẩn giao tiếp I2C, SPI hay UART dựa trên datasheet của cảm biến thay vì chọn theo thói quen. Bạn hiểu khi nào bus cực thu hở (open-drain) cần điện trở kéo lên và luôn chạy quét địa chỉ (chẳng hạn thu được `0x68`) trước khi tin vào thư viện. Bạn cũng giải thích được vì sao điều khiển từ xa (teleop) của Capstone A sử dụng UART, trong khi IMU và cảm biến ToF trên cùng robot có thể dùng chung một bus I2C, và vì sao một topic ROS 2 không thể thay thế cho việc đấu nối phần cứng chính xác.
+Sau bài này, bạn có thể chọn chuẩn giao tiếp I2C, SPI hay UART dựa trên datasheet của cảm biến thay vì chọn theo thói quen. Bạn hiểu khi nào bus cực thu hở (open-drain) cần điện trở kéo lên và luôn chạy quét địa chỉ (chẳng hạn thu được `0x68`) trước khi tin vào thư viện. Bạn cũng giải thích được vì sao điều khiển từ xa (teleop) của Capstone A sử dụng UART, trong khi IMU và cảm biến ToF trên cùng robot có thể dùng chung một bus I2C, và vì sao một topic ROS 2 không thể thay thế cho việc đấu nối phần cứng chính xác.
 
 ## Kiến thức cần có
 
@@ -24,7 +24,7 @@ Bạn đã biết đo thông mạch và điện áp một chiều bằng đồng
 
 Một con robot hiện đại mang trên mình hàng loạt "giác quan": gia tốc kế–con quay hồi chuyển (IMU), cảm biến khoảng cách laser (ToF), màn hình OLED, bộ thu GPS, LiDAR... Nếu mỗi cảm biến đòi riêng 8 sợi dây song song thì bo vi điều khiển sẽ hết sạch chân ngay từ cảm biến thứ hai! Ba chuẩn truyền thông nối tiếp kinh điển — **I2C**, **SPI** và **UART** — ra đời để chia sẻ hàng chục thiết bị trên chỉ 2 đến 4 sợi dây mỏng, mỗi chuẩn tối ưu cho một bài toán tốc độ, khoảng cách và số lượng thiết bị khác nhau.
 
-## Kiến thức cần nhớ: Ba Chuẩn Bus Cảm biến Cốt lõi trên Robot
+## Kiến thức cần nhớ: Ba Chuẩn Bus Cảm biến Chính trên Robot
 
 1. **I2C (Inter-Integrated Circuit — 2 dây `SDA, SCL`):** Bus đồng bộ dùng chung cho nhiều cảm biến bằng **địa chỉ 7-bit** (ví dụ IMU `0x68`, OLED `0x3C`), tốc độ chuẩn 100 kHz hoặc 400 kHz. Vì là chuẩn cực máng hở (*open-drain*), bus I2C **bắt buộc phải có điện trở kéo lên** (thường $$4.7\text{ k}\Omega$$ lên 3,3 V).
 2. **SPI (Serial Peripheral Interface — 4 dây `MOSI, MISO, SCLK, CS`):** Bus đồng bộ song công toàn phần tốc độ cực cao (1–40 MHz!), không cần địa chỉ mà chọn từng thiết bị bằng chân riêng `CS` (Chip Select) — lý tưởng cho màn hình màu, thẻ nhớ SD và IMU tốc độ lấy mẫu kHz.

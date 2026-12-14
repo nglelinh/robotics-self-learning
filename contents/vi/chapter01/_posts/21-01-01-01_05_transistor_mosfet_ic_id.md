@@ -37,7 +37,7 @@ Giả sử bạn hạ nguồn pin Li-ion 2S đầy ($$V_{\text{in}} = 8.4\text{ 
 | **LDO tuyến tính (AMS1117-3.3)** | $$(8.4 - 3.3) \times 0.4 = \mathbf{2.04\text{ W}}$$ | $$\dfrac{3.3}{8.4} = \mathbf{39.3\%}$$ | Vỏ SOT-223 nóng vọt quá $$120^\circ\text{C}$$ → tự ngắt nhiệt hoặc cháy! |
 | **Mạch hạ áp xung Buck ($$\eta = 90\%$$)** | $$1.32 \times \left(\dfrac{1}{0.90} - 1\right) = \mathbf{0.147\text{ W}}$$ | **$$90\%$$** | Mát hơn **14 lần** — chạm tay chỉ hơi ấm nhẹ! |
 
-### Giải thích: 4 bước chọn đúng linh kiện bán dẫn cho robot
+### Giải thích: 4 bước chọn linh kiện bán dẫn cho robot
 
 1. **Bước 1 — Đọc kỹ dạng vỏ (TO-92, TO-220, SOT-23, SOT-223):** Dạng vỏ quyết định khả năng thoát nhiệt tối đa — cùng là ổn áp 3,3 V nhưng vỏ TO-220 chịu nhiệt tốt hơn vỏ SOT-23 gấp nhiều lần.
 2. **Bước 2 — Luôn tra $$R_{DS(\text{on})}$$ tại đúng điện áp GPIO (3,3 V):** Nếu datasheet chỉ ghi $$R_{DS(\text{on})}$$ tại $$V_{GS} = 10\text{ V}$$ (như IRF540N cổ điển), cắm vào ESP32 3,3 V sẽ làm MOSFET mở lửng, nóng rực và động cơ quay yếu.

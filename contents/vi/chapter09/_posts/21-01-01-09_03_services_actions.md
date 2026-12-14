@@ -25,7 +25,7 @@ Topic dạng dòng chảy liên tục rất tuyệt cho cảm biến LiDAR hay v
 
 ## Mục tiêu
 
-Sau bài học này, bạn sẽ gọi được một service cộng hai số để nhận phản hồi trực tiếp, đồng thời gửi mục tiêu (goal) cho action Fibonacci và phân biệt rõ phản hồi tiến độ (feedback) với kết quả cuối cùng (result). Bạn cũng sẽ chọn đúng cơ chế topic, service hoặc action cho bốn tác vụ phổ biến: truyền liên tục vận tốc bánh xe, đặt lại bộ đếm encoder, di chuyển tới một tư thế (pose) đích và xuất bản dữ liệu quét laser. Nhờ đó, khi gặp action `NavigateToPose` của Nav2 ở chương sau, bạn sẽ nhận ra nó có cùng cấu trúc với ví dụ Fibonacci nhưng được bổ sung thêm bản đồ.
+Sau bài học này, bạn sẽ gọi được một service cộng hai số để nhận phản hồi trực tiếp, đồng thời gửi mục tiêu (goal) cho action Fibonacci và phân biệt rõ phản hồi tiến độ (feedback) với kết quả cuối cùng (result). Bạn cũng sẽ chọn cơ chế topic, service hoặc action cho bốn tác vụ phổ biến: truyền liên tục vận tốc bánh xe, đặt lại bộ đếm encoder, di chuyển tới một tư thế (pose) đích và xuất bản dữ liệu quét laser. Nhờ đó, khi gặp action `NavigateToPose` của Nav2 ở chương sau, bạn sẽ nhận ra nó có cùng cấu trúc với ví dụ Fibonacci nhưng được bổ sung thêm bản đồ.
 
 ## Kiến thức cần trước
 
@@ -82,7 +82,7 @@ ros2 node list
 
 Ghi chú thêm về hệ quả đối với động cơ: hủy `NavigateToPose` chỉ làm action server ngừng gửi feedback mới, chứ không tự động đặt `Twist` cuối về 0 nếu bộ điều khiển hoặc cầu nối không chủ động làm việc đó. Watchdog 300 ms trên firmware (chương 08) đóng vai trò lưới an toàn cuối cùng. Một cầu nối thiết kế tốt sẽ chủ động xuất bản `Twist` bằng 0 cả khi nhận lệnh hủy *lẫn* khi mất luồng dữ liệu, tránh tình trạng xe vẫn tiếp tục trôi sau khi bạn bấm nút dừng trên RViz.
 
-### Giải thích: Chọn đúng mẫu giao tiếp cho 4 tình huống thực tế trên robot
+### Giải thích: Chọn mẫu giao tiếp cho 4 tình huống thực tế trên robot
 
 | Yêu cầu trên robot | Chọn mẫu nào? | Lý do kỹ thuật |
 | :--- | :---: | :--- |

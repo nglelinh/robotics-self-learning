@@ -19,7 +19,7 @@ Bài này tổng hợp kết quả từ bài 1 đến bài 5: câu quyết đị
 
 ---
 
-Trước khi viết các thuật toán điều khiển phức tạp như PWM động cơ, ngắt encoder hay máy trạng thái ở Chương 03, bạn cần chắc chắn 100% rằng nền móng vi điều khiển ở Chương 02 đã vững như bàn thạch: nạp code ổn định, không rớt cổng Serial, nhịp tim không chặn chạy đều tăm tắp và đường nguồn không bao giờ sụt áp. **Checklist Chương 02** là bài kiểm tra nghiệm thu nhanh giúp bạn bước sang Chương 03 không mang theo bất kỳ "quả bom nổ chậm" nào.
+Trước khi viết các thuật toán điều khiển phức tạp như PWM động cơ, ngắt encoder hay máy trạng thái ở Chương 03, bạn cần chắc chắn 100% rằng cơ sở vi điều khiển ở Chương 02 đã vững như bàn thạch: nạp code ổn định, không rớt cổng Serial, nhịp tim không chặn chạy đều tăm tắp và đường nguồn không bao giờ sụt áp. **Checklist Chương 02** là bài kiểm tra nghiệm thu nhanh giúp bạn bước sang Chương 03 không mang theo bất kỳ "quả bom nổ chậm" nào.
 
 ## Kiến thức cần nhớ: Nghiệm thu Tầng Vi điều khiển (MCU Bring-Up Verification)
 

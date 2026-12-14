@@ -17,7 +17,7 @@ Trong phòng lab robotics, khoảnh khắc căng thẳng nhất luôn là lúc c
 ## Kiến thức cần nhớ: Nghiệm thu hệ thống truyền động an toàn
 
 ### 1. Ngân sách dòng đỉnh (Peak Current Budget) và tách nhánh nguồn
-Động cơ và servo tiêu thụ dòng xung lớn hơn nhiều so với dòng trung bình khi khởi động hoặc đổi chiều đột ngột. Tính tổng dòng đỉnh của toàn hệ thống (động cơ + servo + vi điều khiển + cảm biến) và cộng thêm biên an toàn $$30\%$$ là bước bắt buộc để chọn đúng pin, cầu chì và mạch hạ áp (buck converter).
+Động cơ và servo tiêu thụ dòng xung lớn hơn nhiều so với dòng trung bình khi khởi động hoặc đổi chiều đột ngột. Tính tổng dòng đỉnh của toàn hệ thống (động cơ + servo + vi điều khiển + cảm biến) và cộng thêm biên an toàn $$30\%$$ là bước bắt buộc để chọn pin, cầu chì và mạch hạ áp (buck converter).
 
 ### 2. Vùng chết PWM (PWM Deadband) do ma sát tĩnh (Stiction)
 Động cơ DC kèm hộp số không bao giờ quay ngay ở mức PWM 1% hay 5%: lực ma sát tĩnh trong bánh răng giữ trục đứng im cho tới khi PWM vượt qua một ngưỡng (thường 12%–20%). Nếu không đo và bù vùng chết này trong firmware, bộ điều khiển vòng kín sẽ bị "khựng" mỗi khi robot chạy chậm hoặc đảo chiều.

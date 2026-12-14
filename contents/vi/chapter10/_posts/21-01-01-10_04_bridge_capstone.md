@@ -14,7 +14,7 @@ Thời lượng: **~90 phút**.
 
 Mục tiêu tối thượng của một kiến trúc phần mềm robot chuyên nghiệp là **tính trong suốt giữa mô phỏng và phần cứng thật (Sim/Real Parity)**: cùng một lệnh `ros2 topic pub /cmd_vel ...` hay cùng một ngăn xếp Nav2 phía trên phải chạy y hệt nhau mà *không cần biết* bên dưới là Gazebo Harmonic hay chiếc xe Capstone thật đặt trên sàn phòng lab. Bài học này xây dựng hoàn chỉnh tầng cầu nối (`bridge_capstone`) biến điều đó thành hiện thực.
 
-## Kiến thức cần nhớ: Ba trụ cột của Cầu nối Phần cứng Capstone
+## Kiến thức cần nhớ: Ba phần chính của Cầu nối Phần cứng Capstone
 
 1. **Hợp đồng Giao diện Đồng nhất (Identical Topic & TF Contract)**:
    Cả `sim_bringup` lẫn `real_bringup` đều nhận đúng `/cmd_vel` (`Twist`), xuất đúng `/odom` (`Odometry`) và phát đúng cây TF `odom → base_link` theo chuẩn REP-103/105.

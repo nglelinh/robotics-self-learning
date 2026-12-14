@@ -14,7 +14,7 @@ Thời lượng: **~65 phút**, dành để đọc trang dự án, phân tích p
 
 Trong bài toán đẩy một khối chữ T vào đúng vị trí mục tiêu (Push-T), nếu tay máy gặp góc vuông đối xứng, đi vòng sang trái hay đi vòng sang phải đều hoàn hảo — nhưng đi **chính giữa** (trung bình của trái và phải) thì lại đẩy hỏng! **Diffusion Policy** mang chính ý tưởng khử nhiễu dần từ mô hình sinh ảnh sang không gian hành động robot: thay vì đoán trực tiếp một điểm trung bình mờ nhạt, mạng học trường vector **khử nhiễu từng bước** để kéo một chuỗi hành động ngẫu nhiên về đúng một nhánh quỹ đạo sắc nét hợp lệ.
 
-## Kiến thức cần nhớ: Ba trụ cột của Diffusion Policy
+## Kiến thức cần nhớ: Ba phần chính của Diffusion Policy
 
 1. **Biểu diễn Phân phối Đa đỉnh (Multimodal Action Distribution)**:
    Mô hình hóa phân phối xác suất điều kiện $$p(\mathbf{A}_t \mid \mathbf{O}_t)$$ trên cả một khối hành động tương lai (action horizon $$T_p$$), giữ nguyên mọi nhánh rẽ hợp lệ thay vì bị sụp đổ về giá trị trung bình.
@@ -49,7 +49,7 @@ $$
 
 Trong đó $$x_t$$ là quỹ đạo còn nhiễu ở bước khử nhiễu thứ $$t$$ (lưu ý chỉ số $$t$$ đếm bước khử nhiễu chứ **không phải** bước thời gian điều khiển), còn $$f$$ đại diện cho bộ khử nhiễu đã học. Trong bài báo gốc, bước cập nhật đầy đủ bao gồm dự đoán thành phần nhiễu theo một lịch nhiễu (noise schedule) và cộng thêm nhiễu ngẫu nhiên để các lần lấy mẫu khác nhau có thể hội tụ về các nhánh hành động (mode) khác nhau.
 
-Đánh đổi của quá trình lặp là độ trễ tính toán cao hơn, nhưng lợi ích cốt lõi là mô hình học được phân phối xác suất trên toàn bộ các phương án hợp lệ: mỗi lần lấy mẫu sẽ rút ra một quỹ đạo nhất quán (hoặc vòng trái, hoặc vòng phải) thay vì trộn hai hướng lại thành cú đâm thẳng. Lưu ý rằng việc lấy trung bình hai mẫu đầu ra của Diffusion Policy sẽ tái tạo lại chính lỗi đâm vật cản mà phương pháp này muốn tránh.
+Đánh đổi của quá trình lặp là độ trễ tính toán cao hơn, nhưng lợi ích chính là mô hình học được phân phối xác suất trên toàn bộ các phương án hợp lệ: mỗi lần lấy mẫu sẽ rút ra một quỹ đạo nhất quán (hoặc vòng trái, hoặc vòng phải) thay vì trộn hai hướng lại thành cú đâm thẳng. Lưu ý rằng việc lấy trung bình hai mẫu đầu ra của Diffusion Policy sẽ tái tạo lại chính lỗi đâm vật cản mà phương pháp này muốn tránh.
 
 Tương tự khái niệm chunk ở ACT, Diffusion Policy thường áp dụng chiến lược **chân trời lùi** (receding horizon): do khử nhiễu quỹ đạo dài khá tốn kém và đoạn cuối quỹ đạo dễ lỗi thời khi môi trường thay đổi, hệ thống chỉ thực thi một đoạn ngắn ở đầu quỹ đạo rồi chạy khử nhiễu lại từ đầu. Nếu 10 bước khử nhiễu tốn 100 ms và bạn thực thi 8 bước hành động đầu ở tần số 50 Hz, cửa sổ hở vòng dài $$8/50 = 0.16$$ s — tương đương quy mô của ACT với $$k = 10$$. Do đó, watchdog 300 ms vẫn không tự ngắt nếu mô hình tiếp tục phát lệnh tiến khi có người bước vào trước xe; bạn vẫn cần lệnh dừng tường minh `0`.
 

@@ -26,7 +26,7 @@ Lessons 04-01 through 04-06 are the work being signed. You need your `lab-notes.
 
 ## Key ideas: Right-Handed Coordinate Frames (REP-103), Calibration, and Multi-Sensor Synchronization
 
-Three robotics standards make Chapter 04 sensor data seamlessly compatible with both Capstone A and ROS 2:
+Three robotics standards make Chapter 04 sensor data smoothly compatible with both Capstone A and ROS 2:
 
 - **ROS REP-103 Right-Handed Frame Convention:** `+X` forward, `+Y` left, `+Z` up; positive yaw `ω_z` rotates **counter-clockwise** (left turn). Checking sign conventions now prevents inverted steering bugs in Chapter 05 and SLAM.
 - **Scale & Bias Calibration:** Rolling the robot straight along a 1.00 m tape measure calibrates effective wheel circumference `m_per_count`; rotating 360° in place calibrates effective track width `L_eff` (accounting for tire scrub!); holding still calibrates IMU gyro bias.

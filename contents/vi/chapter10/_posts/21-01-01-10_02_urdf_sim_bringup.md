@@ -14,7 +14,7 @@ Thời lượng: **~90 phút**.
 
 Có tệp URDF hiển thị đẹp trong RViz2 mới chỉ là một nửa chặng đường: nếu ném thẳng URDF đó vào Gazebo Harmonic, chiếc robot sẽ nằm im bất động như một bức tượng nhựa vì nó chưa có **plugin động cơ vi sai**, chưa có **plugin cảm biến LiDAR/IMU** và chưa được nối qua cầu `ros_gz_bridge`. Bài học này hướng dẫn cách thổi "sự sống vật lý" vào mô hình URDF để tạo nên gói `sim_bringup` hoàn chỉnh.
 
-## Kiến thức cần nhớ: Ba trụ cột Đưa URDF vào Mô phỏng Gazebo
+## Kiến thức cần nhớ: Ba phần chính Đưa URDF vào Mô phỏng Gazebo
 
 1. **Thẻ mở rộng `<gazebo>` & Plugin hệ thống (`gz-sim-diff-drive-system`, `gz-sim-sensors-system`)**:
    Gắn bộ truyền động vi sai nhận lệnh `/cmd_vel` tác động lực lên khớp bánh trái/phải và xuất `/odom` + `/tf`, đồng thời gắn cảm biến LiDAR 2D/camera có **nhiễu Gaussian thực tế** thay vì dữ liệu lý tưởng 100%.
@@ -33,7 +33,7 @@ Hoàn thành bài 10-01: world trống chạy ổn định và `gz topic -l` hi�
 
 ## Vì sao bài này nằm trên lộ trình
 
-Ở chương 09, `xacro` mới chỉ cung cấp bản vẽ hình học và cây TF tĩnh; sang Harmonic, mô hình lần đầu tiên có khối lượng, va chạm vật lý và đồng hồ mô phỏng. Về sau, Nav2 sẽ xuất bản `geometry_msgs/Twist` lên `/cmd_vel`: trong mô phỏng, bộ nhận lệnh là plugin diff-drive của Gazebo, còn trên xe Capstone thật là cầu nối serial ở bài 10-04. Nếu thông số khoảng cách hai bánh hoặc bán kính trong plugin lệch với `xacro`, mọi dữ liệu bag ghi lại sau này đều bị sai tỷ lệ. Ngoài ra, thứ tự khởi chạy các tiến trình là kỹ năng cốt lõi vì việc bật ngược trình tự thường tạo ra hiện tượng giống hệt lỗi vật lý.
+Ở chương 09, `xacro` mới chỉ cung cấp bản vẽ hình học và cây TF tĩnh; sang Harmonic, mô hình lần đầu tiên có khối lượng, va chạm vật lý và đồng hồ mô phỏng. Về sau, Nav2 sẽ xuất bản `geometry_msgs/Twist` lên `/cmd_vel`: trong mô phỏng, bộ nhận lệnh là plugin diff-drive của Gazebo, còn trên xe Capstone thật là cầu nối serial ở bài 10-04. Nếu thông số khoảng cách hai bánh hoặc bán kính trong plugin lệch với `xacro`, mọi dữ liệu bag ghi lại sau này đều bị sai tỷ lệ. Ngoài ra, thứ tự khởi chạy các tiến trình là kỹ năng chính vì việc bật ngược trình tự thường tạo ra hiện tượng giống hệt lỗi vật lý.
 
 ![Thứ tự từ xacro tới mô hình lăn trong Harmonic]({{ site.imgurl }}/generated/ch10_sim_bringup.png)
 

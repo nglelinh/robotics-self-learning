@@ -25,7 +25,7 @@ Lesson 09-01 is done: Ubuntu 24.04, ROS 2 Jazzy debs, and a terminal where `prin
 
 ## Key ideas: Rigid-Body Physics Engines, Real-Time Factor, and `ros_gz_bridge`
 
-Running trustworthy robotics simulations rests on three computational pillars:
+Running trustworthy robotics simulations rests on three computational main parts:
 
 - **Discrete Physics Stepping (DART / Bullet):** Gazebo advances Newton–Euler equations in fixed discrete steps $$\Delta t_{\text{sim}}$$ (commonly $$1\ \text{ms} = 0.001\ \text{s}$$). Smaller steps improve contact stability on stiff wheel–floor joints but require more CPU per simulated second.
 - **Real-Time Factor (RTF) & Simulation Clock (`/clock`):** $$\text{RTF} = \Delta t_{\text{sim}} / \Delta t_{\text{wall}}$$. When $$\text{RTF} = 0.5$$, two wall-clock seconds pass for every one simulated second. Setting `use_sim_time:=true` forces every ROS 2 node (controllers, TF2, Nav2) to read `/clock` from Gazebo so timers stay physically synchronized.

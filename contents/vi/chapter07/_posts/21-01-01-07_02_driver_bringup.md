@@ -12,7 +12,7 @@ draft: false
 
 Mạch buck đã được chỉnh ổn định ở 5,0 V. Đây là lần đầu tiên bánh xe quay bằng nguồn điện: đặt xe lên giá kê sao cho bánh rời khỏi mặt bàn, chạy thử từng động cơ một cho tới khi lệnh PWM dương làm cả hai lốp quay tiến về phía mũi xe.
 
-Trong kỹ thuật nhúng và robotics, **bring-up** là nghệ thuật đưa một phần cứng mới lắp vào hoạt động từng bước nhỏ có kiểm soát — không bao giờ nạp ngay cả bộ firmware 1.000 dòng rồi cầu nguyện mọi thứ chạy đúng. Ở bài lab bring-up driver, bạn kiểm tra tách biệt từng kênh động cơ, xác nhận cực tính tiến–lùi, đo đối xứng hai bánh và kiểm chứng dấu xung encoder ngay trên bàn kê bánh để mọi tầng điều khiển phía trên đứng trên nền móng 100% tin cậy.
+Trong kỹ thuật nhúng và robotics, **bring-up** là nghệ thuật đưa một phần cứng mới lắp vào hoạt động từng bước nhỏ có kiểm soát — không bao giờ nạp ngay cả bộ firmware 1.000 dòng rồi cầu nguyện mọi thứ chạy đúng. Ở bài lab bring-up driver, bạn kiểm tra tách biệt từng kênh động cơ, xác nhận cực tính tiến–lùi, đo đối xứng hai bánh và kiểm chứng dấu xung encoder ngay trên bàn kê bánh để mọi tầng điều khiển phía trên đứng trên cơ sở 100% tin cậy.
 
 ## Kiến thức cần nhớ: Quy trình Bring-Up từng tầng và Chẩn đoán cực tính
 

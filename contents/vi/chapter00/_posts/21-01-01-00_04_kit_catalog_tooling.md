@@ -24,7 +24,7 @@ Bạn đã hoàn thiện thẻ quy trình cấp nguồn từ bài 00-03 (ít nh�
 
 Lập trình trên màn hình máy tính cho phép bạn đặt điểm dừng (breakpoint) để nhìn thấy mọi biến số. Nhưng khi mạch robot trên bàn không chạy, dòng điện vô hình và điện áp không hề phát sáng — **dụng cụ bàn lab** chính là "đôi mắt và đôi tay" giúp bạn nhìn thấy thế giới vật lý! Hiểu đúng chức năng và giới hạn đo của đồng hồ vạn năng, mỏ hàn, kìm tuốt dây và thước kẹp giúp bạn bắt bệnh phần cứng trong 2 phút thay vì đoán mò suốt buổi tối.
 
-## Kiến thức cần nhớ: Bốn nhóm dụng cụ cốt lõi trên bàn lab Robotics
+## Kiến thức cần nhớ: Bốn nhóm dụng cụ chính trên bàn lab Robotics
 
 1. **Nhóm Đo lường (Đồng hồ vạn năng, Thước kẹp):** Biến các đại lượng ẩn (điện áp, thông mạch, điện trở, dòng điện, kích thước cơ khí) thành con số định lượng có sai số xác định.
 2. **Nhóm Lắp ráp Điện (Breadboard, Mỏ hàn nhiệt độ ổn định, Dây jumper):** Tạo kết nối điện chắc chắn với điện trở tiếp xúc thấp — tách bạch giai đoạn thử nghiệm nhanh (breadboard) với giai đoạn chịu rung động trên xe chạy thật (hàn/cosse).
