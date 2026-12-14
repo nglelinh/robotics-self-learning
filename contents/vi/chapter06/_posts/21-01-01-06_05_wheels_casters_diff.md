@@ -133,7 +133,7 @@ Khi xoay robot đã lắp bằng tay, luôn ngắt kết nối pin để tránh 
 
 1. Đánh dấu trung điểm của đoạn nối hai tâm tiếp xúc mặt lốp — đây là tâm xoay dự đoán.
 2. Nếu khung xe đã lăn được, ngắt pin rồi xoay chậm khung tại chỗ bằng tay. Quan sát điểm đánh dấu: nếu đo $$b$$ chính xác và bánh không trượt, điểm dấu sẽ đứng yên tại một vị trí trên sàn.
-3. Kiểm tra khoảng đuôi của bánh caster từ cách nhìn ngang: vết tiếp xúc phải nằm sau chốt xoay theo chiều đẩy tiến. Nếu càng bị lắp ngược, ghi chú để xoay lại trước Chương 07.
+3. Kiểm tra khoảng đuôi của bánh caster theo cách nhìn ngang: vết tiếp xúc phải nằm sau chốt xoay theo chiều đẩy tiến. Nếu càng bị lắp ngược, ghi chú để xoay lại trước Chương 07.
 4. Nếu chưa có khung xe thực tế, vẽ ba sơ đồ nhìn từ trên xuống: đi thẳng (hai mũi tên tiến bằng nhau), xoay tại chỗ (hai mũi tên ngược chiều bằng nhau, có đánh dấu tâm xoay) và quẹo trái nhẹ (cả hai mũi tên tiến, mũi tên phải dài hơn). Ghi rõ $$v$$ và $$\omega$$ trên từng hình.
 5. Ghi quy ước dấu sẽ áp dụng trong firmware vào sổ tay: giá trị dương cho bánh trái và bánh phải đều đẩy robot tiến về phía trước.
 

@@ -20,7 +20,7 @@ Bạn cần đã có bo mạch in ra mốc thời gian mili giây tăng đều v
 
 ---
 
-Một câu hỏi kinh điển khiến nhiều kỹ sư robot trẻ tranh luận sôi nổi: *nên viết firmware robot bằng **C++** (Arduino/ESP-IDF) hay **MicroPython**?* Nếu chỉ nói chung chung "C++ nhanh hơn còn Python dễ viết hơn" thì vẫn quá mơ hồ — dưới cách nhìn điều khiển thời gian thực, sự khác biệt sinh tử nằm ở **tính tất định về thời gian (timing determinism)** và **độ trễ dọn rác bộ nhớ (garbage collection pause)**!
+Một câu hỏi kinh điển khiến nhiều kỹ sư robot trẻ tranh luận sôi nổi: *nên viết firmware robot bằng **C++** (Arduino/ESP-IDF) hay **MicroPython**?* Nếu chỉ nói chung chung "C++ nhanh hơn còn Python dễ viết hơn" thì vẫn quá mơ hồ — theo cách nhìn điều khiển thời gian thực, sự khác biệt sinh tử nằm ở **tính tất định về thời gian (timing determinism)** và **độ trễ dọn rác bộ nhớ (garbage collection pause)**!
 
 ## Kiến thức cần nhớ: Biên dịch Tĩnh (C++) vs. Thông dịch Quản lý Bộ nhớ Tự động (MicroPython)
 

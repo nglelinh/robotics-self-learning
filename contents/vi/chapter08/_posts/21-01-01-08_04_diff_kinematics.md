@@ -25,7 +25,7 @@ Một robot hai bánh không hề hiểu "rẽ trái với bán kính 0,5 m" là
 
 ## Mục tiêu
 
-Sau bài này, bạn đo chính xác khổ vết (khẩu độ bánh) của khung Capstone, chuyển đổi vận tốc thân robot $$(v, \omega)$$ thành tốc độ vành bánh trái và phải, rồi tính ngược lại để kiểm chứng. Bạn biết dự đoán bán kính quay của một lệnh điều khiển trước khi robot di chuyển và giải thích được vì sao cơ cấu vi sai không thể trượt ngang. Hai phương trình động học này là phần phần chính của mọi hàm xử lý `cmd_vel` từ Chương 10 trở đi.
+Sau bài này, bạn đo chính xác khổ vết (khẩu độ bánh) của khung Capstone, chuyển đổi vận tốc thân robot $$(v, \omega)$$ thành tốc độ vành bánh trái và phải, rồi tính ngược lại để kiểm chứng. Bạn biết dự đoán bán kính quay của một lệnh điều khiển trước khi robot di chuyển và giải thích được vì sao cơ cấu vi sai không thể trượt ngang. Hai phương trình động học này là phần chính của mọi hàm xử lý `cmd_vel` từ Chương 10 trở đi.
 
 ## Kiến thức cần trước
 
