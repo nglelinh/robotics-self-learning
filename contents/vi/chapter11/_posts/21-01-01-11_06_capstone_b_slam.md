@@ -39,7 +39,7 @@ Capstone A chứng minh xe di chuyển chính xác theo lệnh vận tốc, còn
 
 ## Khái niệm
 
-`slam_toolbox` yêu cầu hai đầu vào phần chính: dữ liệu `LaserScan` và odometry liên tục (không nhảy gián đoạn). Nó xuất bản bản đồ `/map` cùng phép biến đổi `map → odom`; robot (hoặc Gazebo) xuất bản `odom → base_link`; còn URDF xuất bản phép biến đổi tĩnh `base_link → khung laser`. Thiếu bất kỳ cạnh nào, toàn bộ tia quét sẽ dồn về gốc tọa độ.
+`slam_toolbox` yêu cầu hai đầu vào chính: dữ liệu `LaserScan` và odometry liên tục (không nhảy gián đoạn). Nó xuất bản bản đồ `/map` cùng phép biến đổi `map → odom`; robot (hoặc Gazebo) xuất bản `odom → base_link`; còn URDF xuất bản phép biến đổi tĩnh `base_link → khung laser`. Thiếu bất kỳ cạnh nào, toàn bộ tia quét sẽ dồn về gốc tọa độ.
 
 Cài đặt các gói cho Jazzy theo [tutorial Nav2 với SLAM](https://docs.nav2.org/jazzy/tutorials/general_tutorials/navigation2_with_slam/navigation2_with_slam/):
 
