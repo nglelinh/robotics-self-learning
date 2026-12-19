@@ -40,7 +40,7 @@ Trong hệ thống Capstone, cầu nối điều khiển là một node, `cmd_ve
 ### Minh hoạ: Tại sao dùng ROS 2 cho robot tự hành
 
 <div class="reel-video" style="text-align:center;margin:1.5rem 0;">
-<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/ros2-why-amr_vi.mp4"></video>
+<video controls playsinline preload="none" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/ros2-why-amr_vi.mp4"></video>
 </div>
 
 *Video khoảng 3 phút 56 giây (bản đầu chưa có lời).* Phần 1:35–1:57 là topic: `lidar_driver` đăng `sensor_msgs/LaserScan` lên `/scan`, `slam_toolbox` và `rviz2` cùng nghe mà người đăng không cần biết; `planner` gửi `geometry_msgs/Twist` lên `/cmd_vel`. Service và action ở [09_03 Service và action]({{ site.baseurl }}/contents/vi/chapter09/09_03_services_actions/), khung tọa độ ở [09_05 TF2 và hệ tọa độ]({{ site.baseurl }}/contents/vi/chapter09/09_05_tf2_frames/), SLAM và Nav2 ở [11_01 Tổng quan SLAM]({{ site.baseurl }}/contents/vi/chapter11/11_01_slam_overview/) và [11_02 Tour stack Nav2]({{ site.baseurl }}/contents/vi/chapter11/11_02_nav2_tour/).
