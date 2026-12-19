@@ -179,7 +179,7 @@ Trong bộ linh kiện thông dụng, bạn chọn 220 Ω hoặc 270 Ω. Nếu d
 Chỉ cấp nguồn cho bo mạch qua cổng USB; không nối pin và không để dây chạm vào chân 5 V.
 
 1. Rút cáp USB trước khi cắm dây. Nối một chân nút nhấn vào GPIO 4 và chân đối diện vào GND. Mắc nối tiếp LED và điện trở 180 Ω giữa GPIO 18 và GND (anode phía GPIO, cathode phía GND). Kiểm tra lại sơ đồ trước khi cắm USB.
-2. Nạp mã C++ hoặc chạy kịch bản MicroPython, mở Serial Monitor ở 115200 baud. Màn hình chỉ nên hiện một dòng `gpio edges` rồi đứng yên.
+2. Nạp mã C++ hoặc chạy trường hợp MicroPython, mở Serial Monitor ở 115200 baud. Màn hình chỉ nên hiện một dòng `gpio edges` rồi đứng yên.
 3. Nhấn và nhả nút chậm một lần: log phải hiện đúng một cặp `press` và `release`, đồng thời LED chỉ sáng khi đang giữ nút. Thử nhấn 5 lần và xác nhận thu được đúng 5 cặp.
 4. Thử tạm bỏ kéo lên nội (`INPUT` thay vì `INPUT_PULLUP`), chạy lại để quan sát hiện tượng chân nổi tạo ra các cạnh giả, ghi nhận vào sổ rồi khôi phục lại kéo lên.
 5. Ghi vào sổ số chân đã dùng, giá trị điện trở và dán một cặp `press`/`release` sạch (kèm ảnh chụp breadboard nếu có) để dùng cho checklist cuối chương.

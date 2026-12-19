@@ -17,7 +17,7 @@ Trong thế giới phần mềm, bạn viết unit test để biết code đúng
 ## Kiến thức cần nhớ: Kiểm thử thực địa, Ghi nhật ký đồng bộ và Tiêu chí nghiệm thu
 
 ### 1. Bộ 4 bài test thực địa kinh điển cho robot vi sai
-Một quy trình nghiệm thu chuẩn gồm 4 kịch bản lặp lại được: (1) **Chạy thẳng 3–5 m** đo độ lệch ngang (đánh giá cân bằng bánh & odometry); (2) **Quay tại chỗ $$360^\circ$$** đo sai số góc (đánh giá hiệu chuẩn khoảng cách hai bánh $$L$$); (3) **Test ngắt kết nối đột ngột** kiểm tra Watchdog dừng đúng ngưỡng; và (4) **Test chạy bền 10 phút** giám sát nhiệt độ driver và đường cong tụt áp pin.
+Một quy trình nghiệm thu chuẩn gồm 4 trường hợp lặp lại được: (1) **Chạy thẳng 3–5 m** đo độ lệch ngang (đánh giá cân bằng bánh & odometry); (2) **Quay tại chỗ $$360^\circ$$** đo sai số góc (đánh giá hiệu chuẩn khoảng cách hai bánh $$L$$); (3) **Test ngắt kết nối đột ngột** kiểm tra Watchdog dừng đúng ngưỡng; và (4) **Test chạy bền 10 phút** giám sát nhiệt độ driver và đường cong tụt áp pin.
 
 ### 2. Ghi log có dấu thời gian (Timestamped Telemetry CSV)
 Mắt thường rất dễ đánh lừa: bạn thấy xe "hơi giật", nhưng không biết do mất gói UART, do điện áp pin tụt, hay do encoder nhảy xung. Ghi log định dạng CSV gồm `(timestamp_ms, cmd_v, cmd_w, enc_L, enc_R, v_bat)` giúp bạn vẽ đồ thị phân tích hậu kiểm chính xác đến từng mili-giây.

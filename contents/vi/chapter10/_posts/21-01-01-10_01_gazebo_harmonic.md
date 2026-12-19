@@ -12,7 +12,7 @@ draft: false
 
 Thời lượng: **~70 phút**.
 
-Nếu mỗi lần sửa một dòng thuật toán tránh vật cản bạn lại phải nạp firmware, sạc pin, đặt robot xuống sàn và chạy theo đỡ khi xe lao vào chân bàn, tốc độ nghiên cứu sẽ chậm đi hàng chục lần. **Gazebo Harmonic** là phòng thí nghiệm vật lý số giúp bạn kiểm thử hàng trăm kịch bản va chạm, trơn trượt và cảm biến giả lập ngay trên máy tính trước khi chạm vào phần cứng thật.
+Nếu mỗi lần sửa một dòng thuật toán tránh vật cản bạn lại phải nạp firmware, sạc pin, đặt robot xuống sàn và chạy theo đỡ khi xe lao vào chân bàn, tốc độ nghiên cứu sẽ chậm đi hàng chục lần. **Gazebo Harmonic** là phòng thí nghiệm vật lý số giúp bạn kiểm thử hàng trăm trường hợp va chạm, trơn trượt và cảm biến giả lập ngay trên máy tính trước khi chạm vào phần cứng thật.
 
 ## Kiến thức cần nhớ: Ba phần chính của Mô phỏng Vật lý Gazebo Harmonic
 

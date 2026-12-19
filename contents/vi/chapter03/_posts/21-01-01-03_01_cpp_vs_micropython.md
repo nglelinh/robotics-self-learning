@@ -26,7 +26,7 @@ Một câu hỏi kinh điển khiến nhiều kỹ sư robot trẻ tranh luận 
 
 1. **Tốc độ Thực thi & Chi phí Runtime:** C++ biên dịch trực tiếp ra mã máy gốc (native machine code), chạy phép tính số thực dấu phẩy động trên FPU của ESP32 chỉ mất vài nano-giây; MicroPython chạy qua máy ảo bytecode nên chậm hơn khoảng $$10\text{–}50\times$$ trên các vòng lặp tính toán dày đặc.
 2. **Tính Tất định & Garbage Collector (GC):** C++ cấp phát biến tĩnh trên stack/static RAM nên thời gian chạy vòng lặp PID 100 Hz gần như **bất biến**; MicroPython định kỳ kích hoạt trình dọn rác GC (có thể đóng băng CPU từ **2 đến 10 ms** bất ngờ) nếu bạn cấp phát chuỗi/danh sách liên tục trong vòng lặp!
-3. **Tốc độ Tạo mẫu & Chiến lược Lai:** MicroPython cực mạnh để thử nhanh cảm biến qua REPL và viết kịch bản hành vi cấp cao; C++ là chuẩn vàng cho vòng lặp động cơ tốc độ cao, đọc encoder bằng ngắt và tích hợp micro-ROS.
+3. **Tốc độ Tạo mẫu & Chiến lược Lai:** MicroPython cực mạnh để thử nhanh cảm biến qua REPL và viết trường hợp hành vi cấp cao; C++ là chuẩn vàng cho vòng lặp động cơ tốc độ cao, đọc encoder bằng ngắt và tích hợp micro-ROS.
 
 ### Ví dụ làm từng bước: So sánh ngân sách thời gian vòng lặp PID 100 Hz ($$T = 10\text{ ms}$$) giữa C++ và MicroPython
 

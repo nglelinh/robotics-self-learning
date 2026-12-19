@@ -12,7 +12,7 @@ draft: false
 
 Thông số động cơ có hai mức dòng điện rất khác nhau: dòng không tải đo khi bánh quay tự do trên không, và dòng kẹt trục (stall) khi rô-to đứng yên khiến suất điện động ngược bằng 0. Bài này giúp bạn quy đổi dòng stall thành công suất tỏa nhiệt trên động cơ và mạch cầu H, chọn cỡ cầu chì phù hợp trên dây dương pin và xử lý tình huống sụt áp (brownout) như một lỗi điều khiển.
 
-Rất nhiều mạch driver và động cơ robot chết không phải vì quá áp, mà vì một kịch bản quen thuộc: bánh xe robot kẹt vào chân bàn, phần mềm vẫn vô tư đẩy PWM 100%, dòng điện vọt lên mức **dòng kẹt (stall current)** cao gấp 5–10 lần dòng chạy bình thường, và chỉ trong vài chục giây lớp sơn cách điện cuộn dây đồng nóng chảy bốc khói! Hiểu về **giới hạn dòng, dòng kẹt và mô hình nhiệt** là tấm khiên bắt buộc để bảo vệ cả phần cứng lẫn an toàn cháy nổ trong phòng lab.
+Rất nhiều mạch driver và động cơ robot chết không phải vì quá áp, mà vì một trường hợp quen thuộc: bánh xe robot kẹt vào chân bàn, phần mềm vẫn vô tư đẩy PWM 100%, dòng điện vọt lên mức **dòng kẹt (stall current)** cao gấp 5–10 lần dòng chạy bình thường, và chỉ trong vài chục giây lớp sơn cách điện cuộn dây đồng nóng chảy bốc khói! Hiểu về **giới hạn dòng, dòng kẹt và mô hình nhiệt** là tấm khiên bắt buộc để bảo vệ cả phần cứng lẫn an toàn cháy nổ trong phòng lab.
 
 ## Kiến thức cần nhớ: Định luật Joule, Mạch nhiệt tương đương và Cắt dòng bảo vệ
 
