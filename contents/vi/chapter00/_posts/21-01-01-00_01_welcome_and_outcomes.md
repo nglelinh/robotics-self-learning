@@ -62,6 +62,14 @@ Tổng thời gian tính toán là $$2.5 + 0.8 + 0.7 = \mathbf{4.0\text{ ms}} \l
 
 Chương 07 là mốc **Capstone A**: một xe dẫn động vi sai gồm hai bánh chủ động và một bánh đa hướng (caster), được bạn điều khiển thủ công khi bánh xe đang nhấc khỏi mặt bàn. Điều khiển từ xa (teleop) nghĩa là bạn trực tiếp gửi lệnh lái chứ chưa để robot tự tìm đường. Quy tắc an toàn chính là nếu không có lệnh mới trong hơn 300 ms, chu kỳ xung (duty PWM) phải tự động đưa về 0. ROS 2 Jazzy chỉ xuất hiện sau khi bạn vượt qua bài kiểm tra này. Về bản chất, một topic trong ROS 2 chỉ là một kênh truyền thông điệp có tên nằm phía trên phần cứng mà bạn đã kiểm chứng, chứ bản thân topic không tạo ra mô-men xoắn. Gazebo Harmonic và micro-ROS cũng tuân theo nguyên tắc đó ở tầng mô phỏng và vi điều khiển. Nếu ngay từ bây giờ bạn chưa nắm rõ quy tắc dừng 300 ms, mọi việc cài đặt phần mềm về sau rất dễ trở thành cách né tránh thực hành trên bàn lab.
 
+### Minh họa (2 phút 02 giây): Robot gắp 1 vật, có bao nhiêu toán học đang chạy?
+
+<div class="reel-video" style="text-align:center;margin:1.5rem 0;">
+<video controls playsinline preload="metadata" style="width:100%;max-width:360px;height:auto;aspect-ratio:9/16;border-radius:12px;background:#10121a;" src="{{ site.baseurl }}/public/videos/reels/robot-0001-pick-and-place-12-math-pillars_vi.mp4"></video>
+</div>
+
+*Video khoảng 2 phút 02 giây.* Chỉ một thao tác gắp–đặt vật tưởng chừng đơn giản nhưng phía sau là ít nhất **12 mảng toán học và điều khiển** chạy đồng thời: **cánh tay** (động học thuận/ngược, ma trận xoay), **cảm nhận** (phép đo tam giác, LiDAR, hợp nhất cảm biến *sensor fusion*), **di chuyển** (tìm đường A*, né vật cản, quỹ đạo bậc 5 đường cong chữ S), và **điều khiển – học máy** (PID, bộ lọc Kalman, học tăng cường *reinforcement learning*) — tất cả được ghép nối xuyên suốt 12 chương của khóa học này.
+
 ## Lộ trình chính của khóa học
 
 Khóa học được thiết kế theo một tuyến thống nhất, với một số chương mở rộng tùy chọn ở giai đoạn cuối.
