@@ -2,6 +2,60 @@
   "use strict";
   const STORAGE_KEY = "robo-explore-lang";
   const GROUPS = [
+{
+  "title": {
+    "vi": "Phòng thí nghiệm tích hợp (9)",
+    "en": "Built-in Interactive Labs (9)"
+  },
+  "items": [
+    {
+      "vi": "Động học & Động lực học",
+      "en": "Kinematics & Dynamics",
+      "url": "./labs/kinematics-dynamics.html"
+    },
+    {
+      "vi": "Cơ học Newton & Phân tích lực",
+      "en": "Newtonian Mechanics",
+      "url": "./labs/newtonian-mechanics.html"
+    },
+    {
+      "vi": "Cơ học Lagrange & Phương trình Euler–Lagrange",
+      "en": "Lagrangian Mechanics",
+      "url": "./labs/lagrangian-mechanics.html"
+    },
+    {
+      "vi": "Cơ học Hamilton & Không gian pha",
+      "en": "Hamiltonian Mechanics & Phase Space",
+      "url": "./labs/hamiltonian-mechanics.html"
+    },
+    {
+      "vi": "Động lực học Vật rắn & Tensor Quán tính",
+      "en": "Rigid Body Mechanics",
+      "url": "./labs/rigid-body-mechanics.html"
+    },
+    {
+      "vi": "Động lực học Phi tuyến & Hỗn loạn (Chaos)",
+      "en": "Nonlinear Dynamics & Chaos",
+      "url": "./labs/nonlinear-dynamics.html"
+    },
+    {
+      "vi": "Cơ học Thiên thể & Quỹ đạo Kepler",
+      "en": "Celestial Mechanics & Orbits",
+      "url": "./labs/celestial-mechanics.html"
+    },
+    {
+      "vi": "Cơ học Môi trường Liên tục (Ứng suất & Biến dạng)",
+      "en": "Continuum Mechanics",
+      "url": "./labs/continuum-mechanics.html"
+    },
+    {
+      "vi": "Điều khiển Robot Ballbot (LQR / PID)",
+      "en": "Ballbot Control (ROB311)",
+      "url": "./labs/ballbot-control-rob311.html"
+    }
+  ]
+},
+
   {
     "title": {
       "vi": "Nền tảng Robot & Điều khiển",
