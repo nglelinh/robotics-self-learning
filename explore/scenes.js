@@ -17,7 +17,7 @@ window.EXPLORE_SCENES = {};
     K.block(svg, "sensor-iot", 66, 212, 104, 92, { label: "IMU / LiDAR", targetId: "perception-slam", go: go });
     K.block(svg, "bayes-update", 188, 212, 104, 92, { label: "Kalman Filter", targetId: "perception-slam", go: go });
     K.block(svg, "graph-network", 94, 344, 170, 108, { label: "Pose Graph", targetId: "perception-slam", go: go });
-    K.mathPill(svg, 179, 498, 224, "Predict \u2192 Measure \u2192 Update", { accent: "#10b981" });
+    K.mathPill(svg, 67, 498, 224, "Predict \u2192 Measure \u2192 Update", { accent: "#10b981" });
     const c2 = K.card(svg, 343, 102, 274, 466, {
       accent: "#2563eb",
       badge: L === "en" ? "BLOCK 2 \u00b7 PLAN" : "KH\u1ed0I 2 \u00b7 PLAN",
@@ -29,7 +29,7 @@ window.EXPLORE_SCENES = {};
     K.block(svg, "matrix-grid", 367, 212, 104, 92, { label: "Transform SE(3)", targetId: "kinematics-planning", go: go });
     K.block(svg, "eigen-transform", 489, 212, 104, 92, { label: "Jacobian J", targetId: "kinematics-planning", go: go });
     K.block(svg, "binary-tree", 395, 344, 170, 108, { label: "RRT* / A*", targetId: "kinematics-planning", go: go });
-    K.mathPill(svg, 480, 498, 224, "SE(3): [R, p; 0, 1]", { accent: "#2563eb" });
+    K.mathPill(svg, 368, 498, 224, "SE(3): [R, p; 0, 1]", { accent: "#2563eb" });
     const c3 = K.card(svg, 644, 102, 274, 466, {
       accent: "#7c3aed",
       badge: L === "en" ? "BLOCK 3 \u00b7 ACT" : "KH\u1ed0I 3 \u00b7 ACT",
@@ -41,7 +41,7 @@ window.EXPLORE_SCENES = {};
     K.block(svg, "ode-phase-plane", 668, 212, 104, 92, { label: "PID Loop", targetId: "control-rl", go: go });
     K.block(svg, "optimization-valley", 790, 212, 104, 92, { label: "MPC Opt", targetId: "control-rl", go: go });
     K.block(svg, "rl-agent-env", 696, 344, 170, 108, { label: "RL Policy", targetId: "control-rl", go: go });
-    K.mathPill(svg, 781, 498, 224, "MPC optimizes over horizon H", { accent: "#7c3aed" });
+    K.mathPill(svg, 669, 498, 224, "MPC optimizes over horizon H", { accent: "#7c3aed" });
     K.connector(svg, [[316, 330], [343, 330]], { arrow: true, flow: true, color: "#10b981" });
     K.connector(svg, [[617, 330], [644, 330]], { arrow: true, flow: true, color: "#2563eb" });
     const steps = [
@@ -95,7 +95,7 @@ window.EXPLORE_SCENES = {};
       formula: "z = h(x) + v"
     });
     K.block(svg, "sensor-iot", 102, 256, 140, 118, { label: "Sensors" });
-    K.mathPill(svg, 172, 428, 208, "Noisy streams", { accent: "#10b981" });
+    K.mathPill(svg, 68, 420, 208, "Noisy streams", { accent: "#10b981" });
     const s2 = K.card(svg, 356, 134, 248, 360, {
       accent: "#2563eb",
       badge: "STEP 02",
@@ -104,7 +104,7 @@ window.EXPLORE_SCENES = {};
       formula: "K = PH\u1d40(HPH\u1d40+R)\u207b\u00b9"
     });
     K.block(svg, "bayes-update", 410, 256, 140, 118, { label: "EKF / Bayes" });
-    K.mathPill(svg, 480, 428, 208, "Optimal fusion", { accent: "#2563eb" });
+    K.mathPill(svg, 376, 420, 208, "Optimal fusion", { accent: "#2563eb" });
     const s3 = K.card(svg, 664, 134, 248, 360, {
       accent: "#7c3aed",
       badge: "STEP 03",
@@ -113,10 +113,10 @@ window.EXPLORE_SCENES = {};
       formula: "min \u2211 \u2016e\u1d62\u2c7c\u2016\u00b2"
     });
     K.block(svg, "graph-network", 718, 256, 140, 118, { label: "SLAM Graph" });
-    K.mathPill(svg, 788, 428, 208, "Consistent map", { accent: "#7c3aed" });
+    K.mathPill(svg, 684, 420, 208, "Consistent map", { accent: "#7c3aed" });
     K.connector(svg, [[296, 314], [356, 314]], { arrow: true, flow: true, color: "#10b981" });
     K.connector(svg, [[604, 314], [664, 314]], { arrow: true, flow: true, color: "#2563eb" });
-    K.mathPill(svg, 480, 540, 560, "SLAM builds the map while localizing inside it", { accent: "#10b981" });
+    K.mathPill(svg, 200, 540, 560, "SLAM builds the map while localizing inside it", { accent: "#10b981" });
     const steps = [
       {
             "ch": "01",
@@ -168,7 +168,7 @@ window.EXPLORE_SCENES = {};
       formula: "T = T\u2081T\u2082...T\u2099"
     });
     K.block(svg, "matrix-grid", 102, 256, 140, 118, { label: "SE(3)" });
-    K.mathPill(svg, 172, 428, 208, "DH parameters", { accent: "#10b981" });
+    K.mathPill(svg, 68, 420, 208, "DH parameters", { accent: "#10b981" });
     const s2 = K.card(svg, 356, 134, 248, 360, {
       accent: "#2563eb",
       badge: "STEP 02",
@@ -177,7 +177,7 @@ window.EXPLORE_SCENES = {};
       formula: "\u0394q = J\u207a\u0394x"
     });
     K.block(svg, "eigen-transform", 410, 256, 140, 118, { label: "Jacobian" });
-    K.mathPill(svg, 480, 428, 208, "Avoid singularity", { accent: "#2563eb" });
+    K.mathPill(svg, 376, 420, 208, "Avoid singularity", { accent: "#2563eb" });
     const s3 = K.card(svg, 664, 134, 248, 360, {
       accent: "#7c3aed",
       badge: "STEP 03",
@@ -186,10 +186,10 @@ window.EXPLORE_SCENES = {};
       formula: "Collision-free"
     });
     K.block(svg, "binary-tree", 718, 256, 140, 118, { label: "RRT* / A*" });
-    K.mathPill(svg, 788, 428, 208, "Smooth trajectory", { accent: "#7c3aed" });
+    K.mathPill(svg, 684, 420, 208, "Smooth trajectory", { accent: "#7c3aed" });
     K.connector(svg, [[296, 314], [356, 314]], { arrow: true, flow: true, color: "#10b981" });
     K.connector(svg, [[604, 314], [664, 314]], { arrow: true, flow: true, color: "#2563eb" });
-    K.mathPill(svg, 480, 540, 560, "IK: \u0394q = J\u207a \u0394x  (damped least squares)", { accent: "#2563eb" });
+    K.mathPill(svg, 200, 540, 560, "IK: \u0394q = J\u207a \u0394x  (damped least squares)", { accent: "#2563eb" });
     const steps = [
       {
             "ch": "02",
@@ -241,7 +241,7 @@ window.EXPLORE_SCENES = {};
       formula: "e = ref - pos"
     });
     K.block(svg, "ode-phase-plane", 102, 256, 140, 118, { label: "PID" });
-    K.mathPill(svg, 172, 428, 208, "Fast damping", { accent: "#10b981" });
+    K.mathPill(svg, 68, 420, 208, "Fast damping", { accent: "#10b981" });
     const s2 = K.card(svg, 356, 134, 248, 360, {
       accent: "#2563eb",
       badge: "STEP 02",
@@ -250,7 +250,7 @@ window.EXPLORE_SCENES = {};
       formula: "min \u2211 (x\u1d40Qx + u\u1d40Ru)"
     });
     K.block(svg, "optimization-valley", 410, 256, 140, 118, { label: "MPC" });
-    K.mathPill(svg, 480, 428, 208, "Respects limits", { accent: "#2563eb" });
+    K.mathPill(svg, 376, 420, 208, "Respects limits", { accent: "#2563eb" });
     const s3 = K.card(svg, 664, 134, 248, 360, {
       accent: "#7c3aed",
       badge: "STEP 03",
@@ -259,10 +259,10 @@ window.EXPLORE_SCENES = {};
       formula: "\u03c0(a | s)"
     });
     K.block(svg, "rl-agent-env", 718, 256, 140, 118, { label: "RL Agent" });
-    K.mathPill(svg, 788, 428, 208, "Agile locomotion", { accent: "#7c3aed" });
+    K.mathPill(svg, 684, 420, 208, "Agile locomotion", { accent: "#7c3aed" });
     K.connector(svg, [[296, 314], [356, 314]], { arrow: true, flow: true, color: "#10b981" });
     K.connector(svg, [[604, 314], [664, 314]], { arrow: true, flow: true, color: "#2563eb" });
-    K.mathPill(svg, 480, 540, 560, "RL: max E[\u2211 \u03b3\u1d57 r\u209c]  (Sim2Real)", { accent: "#7c3aed" });
+    K.mathPill(svg, 200, 540, 560, "RL: max E[\u2211 \u03b3\u1d57 r\u209c]  (Sim2Real)", { accent: "#7c3aed" });
     const steps = [
       {
             "ch": "03",
