@@ -54,26 +54,7 @@
       "url": "./labs/ballbot-control-rob311.html"
     }
   ]
-},
-
-  {
-    "title": {
-      "vi": "Nền tảng Robot & Điều khiển",
-      "en": "Robotics Foundations"
-    },
-    "items": [
-      {
-        "vi": "Interactive Math — Linear Algebra",
-        "en": "Interactive Math — Linear Algebra",
-        "url": "https://github.com/nglelinh/interactive_math/tree/main/linear-algebra"
-      },
-      {
-        "vi": "Interactive Math — Mechanics",
-        "en": "Interactive Math — Mechanics",
-        "url": "https://github.com/nglelinh/interactive_math/tree/main/mechanics"
-      }
-    ]
-  }
+}
 ];
   const btn = document.getElementById("btn-labs");
   const dialog = document.getElementById("labs-dialog");
